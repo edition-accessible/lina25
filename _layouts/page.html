@@ -4,7 +4,6 @@
 
     <body>
         {%- include nav.html -%}
-        {%- include ariane.html -%}
         <img
             src="{{ site.baseurl }}/assets/images/Banners/SVG/{{ page.banner | default: page.title }}.svg"
             alt=""
@@ -67,6 +66,7 @@
             <section>{{ content }}</section>
         </main>
 
+        {%- include ariane.html -%}
         {%- include footer.html -%}
 
         <script>
