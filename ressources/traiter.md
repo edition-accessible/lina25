@@ -5,7 +5,7 @@ date: 2024-07-01
 subtitle: 
 orientation: 
 audience: services de production
-previous: ./produire.html
+previous: ../pages/produire.html
 # next: ./collecter.html
 # titleNext: Renseigner
 titlePrev: Produire
@@ -61,9 +61,7 @@ Il existe cependant des possibilités pour traiter certains problèmes à grande
 
 <a href="https://www.abelab.eu/activities/tools/" class="link color_orange">Liste des outils de remédiation testés dans le cadre du projet ABELab (en anglais)</a>
 
-<a href="https://ec.europa.eu/eusurvey/runner/7355fb1b-91cf-c7dd-4b27-18f33ad87d04" class="link color_orange">Enquête sur les outils de remédiation (en anglais)</a>
-
-<a href="https://ec.europa.eu/eusurvey/runner/7355fb1b-91cf-c7dd-4b27-18f33ad87d04" class="link color_orange">Vidéo de la présentation <span lang="en">High impact action items for your accessibility workflow</span> (en anglais)</a>
+<a href="https://www.edrlab.org/events/digital-publishing-summit-2024/#1709112159380-98033590-4250" class="link color_orange">Vidéo de la présentation <span lang="en">High impact action items for your accessibility workflow</span> (en anglais)</a>
 
 <a href="https://github.com/readium/go-toolkit" class="link color_orange">Dépot Readium Go Toolkit (en anglais)</a>
 
