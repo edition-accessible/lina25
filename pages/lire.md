@@ -61,7 +61,7 @@ Les liseuses sont des appareils grand public sans clavier, de basse consommation
 </li>
 
 <li>
-<a href="https://edition-accessible.github.io/lina25/ressources/accessibilite_lecture" class="link color_orange"><cite >Tour d'horizon de l'accessibilité des systèmes de lecture.</cite> Adaptation française de l'article <cite >Reading Systems Accessibility Support Roundup.</cite> Inclusive publishing, 2022.</a>
+<a href="../ressources/accessibilite_lecture" class="link color_orange"><cite >Tour d'horizon de l'accessibilité des systèmes de lecture.</cite> Adaptation française de l'article <cite >Reading Systems Accessibility Support Roundup.</cite> Inclusive publishing, 2022.</a>
 </li>
 
 <li>
