@@ -78,7 +78,7 @@ Consortium pour des livres accessibles (ABC)</a></li>
 
 <li><a href="https://qualebook.edrlab.org/fr/" class ="link color_orange">Qualebook, liste de contrôle qualité pour les livres numériques (SNE et EDRLab)</a></li>
 
-+<li><a href="https://thinkpub.eu/" class ="link color_orange"><span lang="en">ThinkPub</span>, formations pour les professionnels de l'édition (en anglais)</a></li>
+<li><a href="https://thinkpub.eu/" class ="link color_orange"><span lang="en">ThinkPub</span>, formations pour les professionnels de l'édition (en anglais)</a></li>
 </ul>
 
 ### Alternatives aux images
