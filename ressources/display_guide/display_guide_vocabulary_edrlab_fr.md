@@ -2,7 +2,7 @@
 layout: document
 date: 2025-08-18
 title: "Vocabulaire recommandé pour l'affichage des informations d'accessibilité"
-previous: ../pages/diffuser.html
+previous: ../../pages/diffuser.html
 titlePrev: Informer
 draft: false
 ---
@@ -23,7 +23,7 @@ Pour les besoins des développeurs, le vocabulaire présenté ici, ainsi que les
 
  <section hidden="hidden">
  <select id="json-source-select">
- <option value="https://w3c.github.io/publ-a11y-display-guide-localizations/lang/fr-FR/display_guide_vocabulary_edrlab.json">EDRLab fr-FR</option>
+ <option value="https://w3c-cg.github.io/publ-a11y-display-guide-localizations/lang/fr-FR/display_guide_vocabulary_edrlab.json">EDRLab fr-FR</option>
  </select>
  </section>
  <section id="tables-container"></section>
