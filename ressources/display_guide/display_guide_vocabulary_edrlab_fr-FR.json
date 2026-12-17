@@ -11,7 +11,7 @@
         "ways-of-reading-title": "Lisibilité",
         "ways-of-reading-nonvisual-reading-alt-text": {
             "compact": "Images décrites",
-            "descriptive": "Les images dont décrites par un texte"
+            "descriptive": "Les images sont décrites par un texte"
         },
         "ways-of-reading-nonvisual-reading-no-metadata": {
             "compact": "Aucune information sur les possibilités de lecture en voix de synthèse ou en braille",
@@ -184,8 +184,8 @@
             "descriptive": "Des sous titres sont disponibles pour les vidéos"
         },
         "rich-content-extended": {
-            "compact": "Information-rich images are described by extended descriptions",
-            "descriptive": "Information-rich images are described by extended descriptions"
+            "compact": "Descriptions longues pour les images",
+            "descriptive": "Les images porteuses d'informations complexes sont décrites par des descriptions longues"
         },
         "rich-content-open-captions": {
             "compact": "Sous-titres incrustés dans les vidéos",
