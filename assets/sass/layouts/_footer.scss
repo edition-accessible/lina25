@@ -13,20 +13,10 @@ footer ul {
     }
     @include breakpoint-mobile_small {
         display: grid;
-        grid-template-columns: 40% 60%;
-        grid-template-rows: 50% 50%;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px 10px;
         width: 100%;
         text-align: left;
-        #GH {
-            grid-column: 2;
-            grid-row: 2;
-            text-align: left;
-        }
-        #RSS {
-            grid-column: 2;
-            grid-row: 2;
-            text-align: center;
-        }
         span {
             display: none;
         }

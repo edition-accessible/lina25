@@ -3,6 +3,7 @@ layout: document
 title: "DIRECTIVE (UE) 2019/882 DU PARLEMENT EUROPÉEN ET DU CONSEIL"
 previous: ../pages/loi.html
 titlePrev: Ce que dit la loi
+description: "Version accessible adaptée de la directive (UE) 2019/882 relative aux exigences d'accessibilité des produits et services."
 ---
 
 <p class="doc-ti">du 17 avril 2019 relative aux exigences en matière d’accessibilité applicables aux produits et services. Journal officiel de l'Union européenne 7 juin 2019 </p>
@@ -33,7 +34,7 @@ titlePrev: Ce que dit la loi
  <li id="consideration8">Considération 8 <p>Il est donc nécessaire de rapprocher les mesures nationales à l’échelle de l’Union pour assurer le bon fonctionnement du marché intérieur et mettre un terme à la fragmentation du marché des produits et services accessibles, pour réaliser des économies d’échelle, pour faciliter les échanges et la mobilité transfrontières, ainsi que pour aider les opérateurs économiques à concentrer des ressources sur l’innovation plutôt qu’à les utiliser pour faire face aux dépenses découlant de la fragmentation des législations à travers l’Union.</p>
  </li>
  <li id="consideration9">Considération 9 <p>Les avantages d’une harmonisation des exigences en matière d’accessibilité pour le marché intérieur ont été mis en évidence par l’application de la directive 2014/33/UE du Parlement européen et du Conseil <a id="ntc3-L_2019151FR.01007001-E0003" href="#ntr3-L_2019151FR.01007001-E0003">Article <span class="super note-tag">3</span>
-</a> concernant les ascenseurs et du règlement (CE) n<span class="super">o</span> 661/2009 du Parlement européen et du Conseil <a id="ntc4-L_2019151FR.01007001-E0004" href="#ntr4-L_2019151FR.01007001-E0004">Article <span class="super note-tag">4</span>
+</a> concernant les ascenseurs et du règlement (<abbr title="Communauté européenne">CE</abbr>) n<span class="super">o</span> 661/2009 du Parlement européen et du Conseil <a id="ntc4-L_2019151FR.01007001-E0004" href="#ntr4-L_2019151FR.01007001-E0004">Article <span class="super note-tag">4</span>
 </a> dans le domaine des transports.</p>
  </li>
  <li id="consideration10">Considération 10 <p>Dans la déclaration n<span class="super">o</span> 22 relative aux personnes handicapées, annexée au traité d’Amsterdam, la Conférence des représentants des gouvernements des États membres est convenue que, lors de l’élaboration de mesures en vertu de l’article 114 du traité sur le fonctionnement de l’Union européenne, les institutions de l’Union doivent tenir compte des besoins des personnes handicapées. </p>
@@ -72,7 +73,7 @@ titlePrev: Ce que dit la loi
  </li>
  <li id="consideration27">Considération 27 <p>Il convient cependant d’exclure du champ d’application de la présente directive certains terminaux en libre-service interactifs fournissant des informations installés en tant que parties intégrantes de véhicules, d’aéronefs, de navires ou de matériel roulant dans la mesure où ces terminaux font partie de véhicules, d’aéronefs, de navires ou de matériel roulant ne relevant pas de la présente directive.</p>
  </li>
- <li id="consideration28">Considération 28 <p>La présente directive devrait également s’appliquer aux services de communications électroniques, y compris les communications d’urgence tels qu’elles sont définies dans la directive (UE) 2018/1972 du Parlement européen et du Conseil <a id="ntc5-L_2019151FR.01007001-E0005" href="#ntr5-L_2019151FR.01007001-E0005">Article <span class="super note-tag">5</span>
+ <li id="consideration28">Considération 28 <p>La présente directive devrait également s’appliquer aux services de communications électroniques, y compris les communications d’urgence tels qu’elles sont définies dans la directive (<abbr title="Union européenne">UE</abbr>) 2018/1972 du Parlement européen et du Conseil <a id="ntc5-L_2019151FR.01007001-E0005" href="#ntr5-L_2019151FR.01007001-E0005">Article <span class="super note-tag">5</span>
 </a>. Actuellement, les mesures prises par les États membres pour assurer l’accès des personnes handicapées sont divergentes et ne sont pas harmonisées dans l’ensemble du marché intérieur. Veiller à ce que les mêmes exigences en matière d’accessibilité s’appliquent dans l’ensemble de l’Union entraînera des économies d’échelle pour les opérateurs économiques qui exercent leurs activités dans plusieurs États membres et contribuera à l’accès effectif des personnes handicapées dans leur propre État membre et lorsqu’elles voyagent dans d’autres États membres. Pour que les services de communications électroniques, y compris les communications d’urgence, soient accessibles, les prestataires devraient, en plus de la communication vocale, fournir du texte en temps réel, et des services de conversation totale lorsqu’ils proposent de la vidéo, en assurant la synchronisation de tous ces moyens de communication. Outre les exigences de la présente directive, les États membres devraient, conformément à la directive (UE) 2018/1972, être en mesure de déterminer un fournisseur de services de relais que les personnes handicapées pourraient utiliser.</p>
  </li>
  <li id="consideration29">Considération 29 <p>La présente directive harmonise les exigences en matière d’accessibilité applicables aux services de communications électroniques et aux produits connexes et complète la directive (UE) 2018/1972, laquelle fixe des exigences en matière d’équivalence d’accès et de choix pour les utilisateurs finals handicapés. La directive (UE) 2018/1972 fixe également des exigences relevant des obligations de service universel en ce qui concerne le caractère abordable des services d’accès à l’internet et de communications vocales, ainsi que la disponibilité et le caractère abordable des équipements terminaux connexes, des équipements spécifiques et des services spécifiques pour les consommateurs handicapés.</p>
@@ -983,7 +984,7 @@ Exigences en matière d’accessibilité</h3>
  <a id="ntr1-L_2019151FR.01007001-E0001" href="#ntc1-L_2019151FR.01007001-E0001">
  <span class="notenumber">Note 1</span>
  </a> 
- <a href="https://eur-lex.europa.eu/legal-content/FR/AUTO/?uri=OJ:C:2016:303:TOC">JO C 303 du 19.8.2016, p. 103</a>. 
+ <a href="https://eur-lex.europa.eu/legal-content/FR/AUTO/?uri=OJ:C:2016:303:TOC"><abbr title="Journal officiel">JO</abbr> C 303 du 19.8.2016, p. 103</a>. 
  </p>
  <p class="note">
  <a id="ntr2-L_2019151FR.01007001-E0002" href="#ntc2-L_2019151FR.01007001-E0002">
@@ -1012,7 +1013,7 @@ Exigences en matière d’accessibilité</h3>
  <p class="note">
  <a id="ntr8-L_2019151FR.01007001-E0008" href="#ntc8-L_2019151FR.01007001-E0008">
 <span class="notenumber">Note 8</span>
-</a> Règlement (CE) n<span class="super">o</span> 261/2004 du Parlement européen et du Conseil du 11 février 2004 établissant des règles communes en matière d’indemnisation et d’assistance des passagers en cas de refus d’embarquement et d’annulation ou de retard important d’un vol, et abrogeant le règlement (CEE) n<span class="super">o</span> 295/91 (<a href="https://eur-lex.europa.eu/legal-content/FR/AUTO/?uri=OJ:L:2004:046:TOC">JO L 46 du 17.2.2004, p. 1</a>). </p>
+</a> Règlement (CE) n<span class="super">o</span> 261/2004 du Parlement européen et du Conseil du 11 février 2004 établissant des règles communes en matière d’indemnisation et d’assistance des passagers en cas de refus d’embarquement et d’annulation ou de retard important d’un vol, et abrogeant le règlement (<abbr title="Communauté économique européenne">CEE</abbr>) n<span class="super">o</span> 295/91 (<a href="https://eur-lex.europa.eu/legal-content/FR/AUTO/?uri=OJ:L:2004:046:TOC">JO L 46 du 17.2.2004, p. 1</a>). </p>
  <p class="note">
  <a id="ntr9-L_2019151FR.01007001-E0009" href="#ntc9-L_2019151FR.01007001-E0009">
 <span class="notenumber">Note 9</span>

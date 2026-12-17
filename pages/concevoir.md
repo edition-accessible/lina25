@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Concevoir
-date: 2025-08-18
+date: 2026-12-17
 subtitle: des contenus complets
 orientation: fournir des contenus permettant la production de livres numériques accessibles.
 audience: auteurs et éditeurs.
@@ -9,12 +9,13 @@ previous: ../index.html
 next: ./produire.html
 titleNext: Produire
 titlePrev: Accueil
+description: "Auteurs et éditeurs : préparer des contenus complets, dont les descriptions d'images, pour produire des livres numériques accessibles."
 ---
 
 <div markdown="1" id="principes">
 {%- include principes.html -%}
 
-L'accessibilité est une démarche d'amélioration continue, pour se tenir informer, le Consortium pour des Livres Accessibles (<span lang="en">Accessible Book Consortium</span>, ABC) et le consortium DAISY sont des sources d'information fiables.
+L'accessibilité est une démarche d'amélioration continue, pour se tenir informer, le Consortium pour des Livres Accessibles (<span lang="en">Accessible Book Consortium</span>, ABC) et le consortium <abbr title="système d'information numérique accessible (Digital Accessible Information System)">DAISY</abbr> sont des sources d'information fiables.
 
 La grande majorité des livres ont ou auront une version numérique, et cette version numérique doit sauf exception être nativement accessible. Dès l’écriture d’un ouvrage, il est donc nécessaire que ses auteurs et éditeurs préparent le matériel qui permettra de produire facilement un livre numérique accessible.
 
@@ -22,7 +23,7 @@ Les objets éditoriaux sont divers, chaque collection peut nécessiter une liste
 
 ### Alternatives aux images
 
-Les personnes aveugles ne peuvent pas voir les images. Elles lisent des livres numériques à l’aide de technologies d'assistance qui reproduisent le contenu textuel en audio ou en braille. Cela concerne aussi les personnes qui vont utiliser les fonctionnalités de lecture audio (<abbr title="text to speech">TTS</abbr>) de leur lecteur pour lire en pratiquant une autre activité comme du sport, de la cuisine ou de la conduite.
+Les personnes aveugles ne peuvent pas voir les images. Elles lisent des livres numériques à l’aide de technologies d'assistance qui reproduisent le contenu textuel en audio ou en braille. Cela concerne aussi les personnes qui vont utiliser les fonctionnalités de lecture audio (<abbr title="synthèse vocale (text to speech)">TTS</abbr>) de leur lecteur pour lire en pratiquant une autre activité comme du sport, de la cuisine ou de la conduite.
 
 Pour ces cas d’usages il est nécessaire de proposer des alternatives textuelles aux images porteuses d’information. L’auteur d’un livre est la personne la mieux placée pour écrire ces alternatives et s’assurer qu’elles font sens et s’intègrent parfaitement dans l'œuvre.
 
@@ -34,7 +35,7 @@ Le guide <i>Comment décrire les images</i> produit par le Diagram Center et tra
 
 Les diagrammes, graphiques et autre images d’illustration issues de données ne sont pas accessibles. Pour que des alternatives textuelles puissent être rédigées facilement pendant la phase de production numérique, il est nécessaire que les données - éventuellement simplifiées pour mieux s’intégrer à l’expérience de lecture - soient remises aux services de production de l’éditeur en même temps que le manuscrit.
 
-<span class="exergue">Ces données peuvent être délivrées dans un format CSV, Excel ou XML en fonction des capacitées des services de production.</span>
+<span class="exergue">Ces données peuvent être délivrées dans un format <abbr title="valeurs séparées par des virgules (comma-separated values)">CSV</abbr>, Excel ou <abbr title="langage de balisage extensible (Extensible Markup Language)">XML</abbr> en fonction des capacitées des services de production.</span>
 
 ### Formes longues des abréviations et des sigles
 
@@ -51,7 +52,7 @@ Voici une liste non exhaustive des situations que vous pouvez rencontrer et auxq
 -   Les médias temporels (audio, vidéo) doivent disposer d’une alternative textuelle comme une transcription ou des sous-titres non incrustés.
 -   Les médias temporels (audio, vidéo) ne doivent pas se déclencher sans action de l’utilisateur, et l’utilisateur doit toujours avoir la possibilité de les stopper.
 -   Le langage utilisé doit correspondre aux personnes qui utilisent le support. Adapter au mieux le vocabulaire et les formulations de phrases permet d’éviter la double tâche ou des tâches complexes qui entraîneraient une surcharge cognitive.
--   Les contenus complexes comme les mathématiques ou les formules chimiques devraient être fournis dans un langage informatique adapté (LaTeX, MathJax ou MathML par exemple) pour permettre leur conversion.
+-   Les contenus complexes comme les mathématiques ou les formules chimiques devraient être fournis dans un langage informatique adapté (LaTeX, MathJax ou <abbr title="langage de balisage mathématique (Mathematical Markup Language)">MathML</abbr> par exemple) pour permettre leur conversion.
 -   Si votre ouvrage propose des indications qui reposent sur une discrimination visuelle, une seconde méthode d’identification doit être proposée.
 -   Les conséquences des actions de l’utilisateur doivent être clairement identifiées (par exemple si cliquer sur un lien déclenche le téléchargement d’un document ou redirige vers un site en ligne).
 
@@ -75,17 +76,21 @@ Consortium pour des livres accessibles (ABC)</a></li>
 <li><a href="https://inclusivepublishing.org/" class ="link color_orange" lang="en">Inclusive publishing <span lang="fr">(en anglais)</span></a></li>
 
 <li><a href="https://daisy.org/webinar-series/" class ="link color_orange">Webinaires du consortium Daisy <span lang="fr">(en anglais)</span></a></li>
+
+<li><a href="https://qualebook.edrlab.org/fr/" class ="link color_orange">Qualebook, liste de contrôle qualité pour les livres numériques (SNE et <abbr title="laboratoire européen de la lecture numérique (European Digital Reading Lab)">EDRLab</abbr>)</a></li>
+
+<li><a href="https://thinkpub.eu/" class ="link color_orange"><span lang="en">ThinkPub</span>, formations pour les professionnels de l'édition (en anglais)</a></li>
 </ul>
 
 ### Alternatives aux images
 
 <ul>
 
-<li><a href="https://edition-accessible.github.io/ePubAccessibleCharteSNE/charte-image.html" class ="link color_orange"><cite>Mise en accessibilité des images dans les EPUB - Groupe normes et standard du SNE.</cite> Août 2025.</a></li>
+<li><a href="https://edition-accessible.github.io/ePubAccessibleCharteSNE/charte-image.html" class ="link color_orange"><cite>Mise en accessibilité des images dans les <abbr title="format de publication numérique (electronic publication)">EPUB</abbr> - Groupe normes et standard du SNE.</cite> Août 2025.</a></li>
 
-<li><a href="https://github.com/benetech/AccessibleImageSampleBook/blob/master/AccessibleImageSampleBookFrench/DIAGRAM_Image-Description-Guidelines_FR.epub?raw=true" class ="link color_orange"><cite>Comment décrire les images&#8239;?</cite> DIAGRAM Center&#8239;; NCAM&#8239;; Association BrailleNet (EPUB, 7.7 Mo) </a></li>
+<li><a href="https://github.com/benetech/AccessibleImageSampleBook/blob/master/AccessibleImageSampleBookFrench/DIAGRAM_Image-Description-Guidelines_FR.epub?raw=true" class ="link color_orange"><cite>Comment décrire les images&#8239;?</cite> <abbr title="ressources graphiques et images numériques pour des documents accessibles (Digital Image And Graphic Resources for Accessible Materials)">DIAGRAM</abbr> Center&#8239;; <abbr title="centre américain pour les médias accessibles (National Center for Accessible Media)">NCAM</abbr>&#8239;; Association BrailleNet (EPUB, 7.7 Mo) </a></li>
 
-<li class="color_orange"><a href="http://diagramcenter.org/" class ="link color_orange" lang="en">Diagram Center <span lang="fr">(en anglais)</span></a></li>
+<li class="color_orange"><a href="https://www.wgbh.org/ncam-resources/2026-08-19/image-description-guidelines" class ="link color_orange" lang="en">Image Description Guidelines, DIAGRAM Center &amp; NCAM <span lang="fr">(en anglais)</span></a></li>
 
 <li class="color_orange"><a href="https://poet.diagramcenter.org/" class ="link color_orange" lang="en">Poet training tool <span lang="fr">(en anglais)</span></a></li>
 

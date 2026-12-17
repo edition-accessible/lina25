@@ -33,10 +33,23 @@ plugins:
     - jekyll-sitemap
 sass:
     sass_dir: ./assets/sass
+    style: compressed
+    sourcemap: never
 
 feed:
   collections:
     - pages
+
+# Brouillons de traduction non liés depuis le site : exclus du sitemap
+defaults:
+  - scope:
+      path: "ressources/display_guide/Display_guide_technique_onix.html"
+    values:
+      sitemap: false
+  - scope:
+      path: "ressources/display_guide/display_guide_principes.html"
+    values:
+      sitemap: false
     
 # Exclude from processing.
 # The following items will not be processed, by default.

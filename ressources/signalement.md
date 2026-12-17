@@ -5,13 +5,14 @@ title: "Méthodologie et prototype de l'étude de signalisation française (2021
 previous: ../pages/diffuser.html
 titlePrev: Informer
 draft: false
+description: "Méthodologie, résultats et prototype de l'étude française sur le signalement de l'accessibilité des livres numériques, 2021-2024."
 ---
 
-<p>Entre 2021 et 2024 EDRLAB, financé par le ministère français de la culture, a mené étude sur le sujet des informations sur l'accessibilité des livres numériques par la librairie en ligne afin de rendre les efforts des éditeurs visibles et de s'assurer que les gens trouvent le livre qui correspond à ses besoins.</p>
-<p>L'étude s'est déroulée dans le contexte français, mais parce qu'un lecteur peut acheter un ebook n'importe où sur la planète, elle a impliqué un suivi des projets dans d'autres contextes nationaux et une participation aux efforts internationaux de normalisation, principalement chez W3C.</p>
+<p>Entre 2021 et 2024 <abbr title="laboratoire européen de la lecture numérique (European Digital Reading Lab)">EDRLAB</abbr>, financé par le ministère français de la culture, a mené étude sur le sujet des informations sur l'accessibilité des livres numériques par la librairie en ligne afin de rendre les efforts des éditeurs visibles et de s'assurer que les gens trouvent le livre qui correspond à ses besoins.</p>
+<p>L'étude s'est déroulée dans le contexte français, mais parce qu'un lecteur peut acheter un ebook n'importe où sur la planète, elle a impliqué un suivi des projets dans d'autres contextes nationaux et une participation aux efforts internationaux de normalisation, principalement chez <abbr title="consortium qui élabore les normes du Web (World Wide Web Consortium)">W3C</abbr>.</p>
 
 <p>
-En pratique, nous avons créé des <a href="signpostingprototypefr.html">prototypes de pages d'information sur les livres sous forme de pages web HTML entièrement accessibles</a>. Nous avons basé ces prototypes sur le guide existant, proposé par le World Wide Web Consortium (W3C).</p>
+En pratique, nous avons créé des <a href="signpostingprototypefr.html">prototypes de pages d'information sur les livres sous forme de pages web <abbr title="langage de balisage des pages Web (HyperText Markup Language)">HTML</abbr> entièrement accessibles</a>. Nous avons basé ces prototypes sur le guide existant, proposé par le World Wide Web Consortium (W3C).</p>
 
 <p>
 Une invitation a été envoyée à 70 personnes sélectionnées parmi tous les acteurs de l'écosystème du livre numérique, y compris les organisations représentant les personnes handicapées (aveugles, malvoyants et dys), les bibliothèques desservant les personnes incapables de lire les imprimés et les bibliothèques publiques. 51 personnes ont répondu Il leur a été demandé de manipuler les prototypes et de participer à deux ateliers pour discuter et répondre aux deux questions suivantes&nbsp;: 
@@ -23,7 +24,7 @@ Une invitation a été envoyée à 70 personnes sélectionnées parmi tous les a
 <section>
 <h2 id="projet_diffusions">Présentations publiques</h2> 
 <ul>
-<li><span lang="en"><a href="https://www.loc.gov/nls/ifla-lpd-2024/"><i>Unleash the Power of Digital Reading: Inform the reader!</i> Presentation during 2024 IFLA Libraries Serving Persons with Print Disabilities Seminar</a></span></li>
+<li><span lang="en"><a href="https://www.loc.gov/nls/ifla-lpd-2024/"><i>Unleash the Power of Digital Reading: Inform the reader!</i> Presentation during 2024 <abbr title="Fédération internationale des associations et institutions de bibliothèques" lang="fr">IFLA</abbr> Libraries Serving Persons with Print Disabilities Seminar</a></span></li>
 <li><span lang="en"><a href="https://lpd-satellite.h5mag.com/schiedam-2023/meeting#popup-19"><i>Will this book fit my reading needs?</i> Presentation during Let's library for All. IFLA LPDsatellite meeting, 18 - 19 august, Schiedam, The Netherlands.</a></span></li>
 <li><span lang="en"><a href="https://www.edrlab.org/events/digital-publishing-summit-2023/#1683894624188-5d726daf-c20d"><i>Informing the user about book accessibility and features</i> Presentation during the Digital Publishing Summit 2023</a></span></li>
 <li><a href="https://www.sne.fr/evenement_sne/assises-du-livre-numerique-2023/#16h40_%e2%80%93_signalement_des_livres_numeriques_accessibles"><i>Signalement des livres numériques accessibles</i> Présentation durant les Assises du livre numérique 2023</a></li>
@@ -68,7 +69,7 @@ s'achever en juin 2025</figcaption>
 <li>Janvier à octobre 2021&nbsp;: analyse du contexte et définition des enjeux (phase 1).
 </li>
 <li>
-Octobre 2021&nbsp;: organisation du colloque AFNOR BNF (phase 1).</li>
+Octobre 2021&nbsp;: organisation du colloque <abbr title="Association française de normalisation">AFNOR</abbr> <abbr title="Bibliothèque nationale de France">BNF</abbr> (phase 1).</li>
 <li>
 Novembre 2021&nbsp;: traduction des guides W3C et création de prototypes (phase 2).</li>
 <li>

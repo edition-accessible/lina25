@@ -5,9 +5,10 @@ subtitle:
 date: 2023-02-10
 previous: ../index.html
 titlePrev: Accueil
+description: "Déclaration d'accessibilité du site LINA25 : niveau de conformité, limites connues, alternatives et moyens de contact."
 ---
 
-Le contenu du site Web LINA 25 publié depuis février 2023 est conforme aux directives d'accessibilité aux contenus Web (WCAG) 2.1 au niveau AA. 
+Le contenu du site Web LINA 25 publié depuis février 2023 est conforme aux directives d'accessibilité aux contenus Web (<abbr title="règles pour l'accessibilité des contenus Web (Web Content Accessibility Guidelines)">WCAG</abbr>) 2.1 au niveau AA. 
 
 ## Limites et alternatives
 
@@ -17,7 +18,7 @@ Plusieurs documents téléchargeables depuis le site web LINA 25 présentent des
 
 ## Politique d'accessibilité
 
-EDRLab prend les mesures suivantes pour garantir l'accessibilité du site Web LINA 25&nbsp;:
+<abbr title="laboratoire européen de la lecture numérique (European Digital Reading Lab)">EDRLab</abbr> prend les mesures suivantes pour garantir l'accessibilité du site Web LINA 25&nbsp;:
 * Inclure l'accessibilité comme une exigence pour tout le contenu Web. Le contenu doit répondre à la norme WCAG 2.1 AA, et devrait répondre à la norme AAA dans la mesure du possible.
 * Attribuer des objectifs et des responsabilités clairs en matière d'accessibilité.
 * S'assurer que les auteurs de contenu ont des connaissances et des compétences en matière d'accessibilité.
@@ -41,8 +42,8 @@ Dans des navigateurs plus anciens, certains aspects du site Web peuvent ne pas s
 
 ## Spécifications techniques
 Ce site Web s'appuie sur les technologies suivantes pour être conforme aux WCAG 2.1&nbsp;:
-* HTML
-* WAI-ARIA
-* CSS
-* SVG
+* <abbr title="langage de balisage des pages Web (HyperText Markup Language)">HTML</abbr>
+* <abbr title="applications Web riches accessibles (Web Accessibility Initiative – Accessible Rich Internet Applications)">WAI-ARIA</abbr>
+* <abbr title="feuilles de style en cascade (Cascading Style Sheets)">CSS</abbr>
+* <abbr title="graphiques vectoriels adaptables (Scalable Vector Graphics)">SVG</abbr>
 

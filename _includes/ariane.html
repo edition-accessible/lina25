@@ -1,0 +1,14 @@
+{%- comment -%}
+Fil d'Ariane : Accueil > [page parente] > page courante.
+La page parente (previous / titlePrev) n'est affichée que pour les documents du dossier ressources.
+{%- endcomment -%}
+{%- assign ariane_dossier = page.path | slice: 0, 11 -%}
+<nav class="ariane" aria-label="Fil d'Ariane">
+    <ol>
+        <li><a href="{{ '/index.html' | relative_url }}" target="_self">Accueil</a></li>
+        {%- if ariane_dossier == "ressources/" and page.titlePrev and page.titlePrev != "Accueil" %}
+        <li><a href="{{ page.previous }}" target="_self">{{ page.titlePrev | capitalize | escape }}</a></li>
+        {%- endif %}
+        <li><span aria-current="page">{{ page.fullTitle | default: page.title | escape }}</span></li>
+    </ol>
+</nav>

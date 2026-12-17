@@ -1,14 +1,16 @@
 ---
 layout: page
-title: Informer
+title: Informer & conseiller
+banner: Informer
 date: 2025-05-05
-subtitle: et conseiller au plus près des besoins
+subtitle: au plus près des besoins
 orientation: informer le lecteur avant achat ou emprunt.
 audience: libraires et bibliothèques
 previous: ./collecter.html
 next: ./distribuer.html
 titleNext: Distribuer
 titlePrev: Renseigner
+description: "Libraires et bibliothèques : informer les lecteurs de l'accessibilité d'un livre numérique avant l'achat ou l'emprunt."
 ---
 
 <div markdown="1" id="principes">
@@ -18,7 +20,7 @@ Trouver, acheter et lire un livre est une expérience personnelle. Pour certaine
 
 Les lecteurs peuvent utiliser différents services en ligne que ce soient les sites des librairies indépendantes, des portails reliés à un dispositif de lecture ou encore des bibliothèques publiques ou spécialisées. La recherche d’un ouvrage particulier peut aussi amener le lecteur à consulter des sites internationaux ou localisés dans d’autres pays. Les mêmes informations devraient être retrouvées dans ces différents cas de figure afin de garantir une expérience utilisateur équivalente sans avoir à comprendre un nouveau mode de fonctionnement pour trouver l’information pertinente.
 
-Pour homogénéiser cette expérience utilisateur, une discussion internationale a eu lieu au sein du W3C, notamment portée par EDRLab dans le cadre d’une mission confiée par le comité de pilotage interministériel qui s'est déroulé entre 2020 et 2025 et a impliqué 54 personnes de 30 organisations.  
+Pour homogénéiser cette expérience utilisateur, une discussion internationale a eu lieu au sein du <abbr title="consortium qui élabore les normes du Web (World Wide Web Consortium)">W3C</abbr>, notamment portée par <abbr title="laboratoire européen de la lecture numérique (European Digital Reading Lab)">EDRLab</abbr> dans le cadre d’une mission confiée par le comité de pilotage interministériel qui s'est déroulé entre 2020 et 2025 et a impliqué 54 personnes de 30 organisations.  
 
 Le guide d'affichage des métadonnées d'accessibilité du W3C est désormais la référence à mettre en oeuvre. La ressource en français *"Afficher les informations d'accessibilité"* donne les grandes lignes et indique comment utiliser ce guide.
 
@@ -52,10 +54,10 @@ Lorsqu’ils choisissent de recourir à des mesures techniques de protection des
 
 Les techniques de marquage par filigrane ne posent aucun problème d'accessibilité. En revanche des techniques plus robustes faisant appel au chiffrement des données peuvent avoir un impact non négligeable si elles empêchent l'extraction du texte dont les technologies d'assistance ont besoin pour restituer le contenu en audio ou en braille.
 
-Les deux solutions actuellement disponibles pour le chiffrement des fichiers sont Adobe Adopt et Readium LCP. Leur usage implique une restriction des dispositifs utilisables par le lecteur.
+Les deux solutions actuellement disponibles pour le chiffrement des fichiers sont Adobe Adopt et Readium <abbr title="protection des contenus sous licence (Licensed Content Protection)">LCP</abbr>. Leur usage implique une restriction des dispositifs utilisables par le lecteur.
 
--   Adobe Adopt permet la lecture sur le logiciel Adobe Digital Edition. Cette DRM nécessite aussi la création d'un compte et son usage est soumis au Règlement Général pour la Protection des Données (RGPD).
--   Readium LCP permet la lecture sur un grand nombre d'applications comme Aldiko Next, Thorium Reader et d'autres applications basées sur Readium SDK&#8239;; mais permet aussi la lecture sur des dispositifs matériels comme les Pocketbook e-ink readers (dont les liseuses Vivlio). Readium LCP ne collecte aucune information sur les lecteurs qui l'utilisent.
+-   Adobe Adopt permet la lecture sur le logiciel Adobe Digital Edition. Cette <abbr title="mesures techniques de protection (Digital Rights Management)">DRM</abbr> nécessite aussi la création d'un compte et son usage est soumis au Règlement Général pour la Protection des Données (RGPD).
+-   Readium LCP permet la lecture sur un grand nombre d'applications comme Aldiko Next, Thorium Reader et d'autres applications basées sur Readium <abbr title="kit de développement logiciel (Software Development Kit)">SDK</abbr>&#8239;; mais permet aussi la lecture sur des dispositifs matériels comme les Pocketbook e-ink readers (dont les liseuses Vivlio). Readium LCP ne collecte aucune information sur les lecteurs qui l'utilisent.
 
 </div>
 
@@ -70,7 +72,7 @@ Les deux solutions actuellement disponibles pour le chiffrement des fichiers son
 <a href="../ressources/Informer" class="link color_orange" target="_self">Afficher les informations d'accessibilité</a>
 </li>
 <li>
-<a href="https://www.w3.org/publishing/a11y/metadata-display-guide/guidelines/" class="link color_orange" target="_self" lang="en">Accessibility Metadata Display Guide for Digital Publications 2.0 </a>(en anglais)
+<a href="https://www.w3.org/publishing/a11y/metadata-display-guide/guidelines/" class="link color_orange" target="_self" lang="en">Accessibility Metadata Display Guide for Digital Publications 2.1 </a>(en anglais)
 </li>
 <li>
 <a href="../ressources/signpostingprototypefr" class="link color_orange">Prototype d'affichage des informations d'accessibilité</a>

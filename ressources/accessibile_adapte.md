@@ -5,15 +5,14 @@ date:  2025-03-31
 draft: false
 previous: ../pages/lire.html
 titlePrev: lire
+description: "Édition nativement accessible et édition adaptée : différences, avantages et complémentarité des deux approches."
 ---
-
-# Édition accessible et adaptée, une approche complémentaire
 
 Dans le domaine de l'édition numérique, l'accessibilité est devenue une priorité pour garantir que tous les lecteurs, y compris ceux ayant des handicaps, puissent accéder aux contenus de manière équitable. Deux approches principales se distinguent et se complètent&nbsp;: l'édition nativement accessible et l'édition adaptée. Bien que ces deux méthodes visent à améliorer l’offre de lecture disponible aux personnes empêchées de lire le texte imprimé, elles diffèrent dans leur approche et leur mise en œuvre. Cet article explore les différences entre ces deux types d'édition et examine leur interopérabilité.
 
 ## L'édition nativement accessible
 
-L'édition nativement accessible consiste à créer des contenus numériques conçus pour satisfaire le plus grand nombre. Ces publications permettent aux personnes de personnaliser leur expérience de lecture, dans la limite des capacités des logiciels utilisés. Cette approche repose sur l'utilisation de formats de fichiers modernes, tels que l'EPUB (Electronic PUBlication), et de règles internationales reconnues sur l'intégration de fonctionnalités d'accessibilité ([WCAG](https://www.w3.org/Translations/WCAG22-fr/)).
+L'édition nativement accessible consiste à créer des contenus numériques conçus pour satisfaire le plus grand nombre. Ces publications permettent aux personnes de personnaliser leur expérience de lecture, dans la limite des capacités des logiciels utilisés. Cette approche repose sur l'utilisation de formats de fichiers modernes, tels que l'<abbr title="format de publication numérique (electronic publication)">EPUB</abbr> (Electronic PUBlication), et de règles internationales reconnues sur l'intégration de fonctionnalités d'accessibilité ([<abbr title="règles pour l'accessibilité des contenus Web (Web Content Accessibility Guidelines)">WCAG</abbr>](https://www.w3.org/Translations/WCAG22-fr/)).
 
 Les avantages de l'édition nativement accessible sont nombreux&nbsp;:
 
@@ -42,13 +41,13 @@ Pour ce faire, il est essentiel de&nbsp;:
 
 * Adopter des normes d'accessibilité communes et reconnues, telles que les WCAG, pour garantir une certaine cohérence entre les contenus nativement accessibles et adaptés, et éviter dans la mesure du possible que les personnes aient à apprendre à manipuler de nouveaux formats.  
 * Les créateurs d’adaptations doivent être formés aux principes de l'accessibilité et aux outils disponibles pour créer et adapter des contenus.  
-* Utiliser un format pivot comme l'EPUB 3, qui repose sur des contenus HTML5, permet de générer d'autres formats adaptés, facilitant ainsi la conversion et la distribution des contenus dans des formes au plus proche des besoins.  
+* Utiliser un format pivot comme l'EPUB 3, qui repose sur des contenus <abbr title="langage de balisage des pages Web (HyperText Markup Language)">HTML5</abbr>, permet de générer d'autres formats adaptés, facilitant ainsi la conversion et la distribution des contenus dans des formes au plus proche des besoins.  
 * Effectuer des tests réguliers permet de s'assurer que les contenus restent accessibles, même après des modifications ou des mises à jour.
 
 ## Nécessaire convergence entre outils de lecture mainstream et spécialisés
 
 Pour garantir un accès à la lecture étendu, il est indispensable que les outils de lecture mainstream et spécialisés convergent. Les formats tels que l'EPUB 3, qui intègrent des fonctionnalités d'accessibilité avancées, doivent être pris en charge par tous les types de lecteurs. 
 
-À l’inverse, il est bienvenu que certains logiciels de lecture grand public, tels que Thorium, prennent en charge le format Daisy. De plus, l'adoption de la DRM LCP (Licensed Content Protection) permet de protéger les contenus tout en garantissant leur accessibilité. Les catalogues OPDS (Open Publication Distribution System) jouent également un rôle crucial en facilitant la distribution de contenus accessibles, permettant un parcours de lecture complet depuis une seule interface. 
+À l’inverse, il est bienvenu que certains logiciels de lecture grand public, tels que Thorium, prennent en charge le format Daisy. De plus, l'adoption de la <abbr title="mesures techniques de protection (Digital Rights Management)">DRM</abbr> <abbr title="protection des contenus sous licence (Licensed Content Protection)">LCP</abbr> (Licensed Content Protection) permet de protéger les contenus tout en garantissant leur accessibilité. Les catalogues <abbr title="format de catalogue de publications en ligne (Open Publication Distribution System)">OPDS</abbr> (Open Publication Distribution System) jouent également un rôle crucial en facilitant la distribution de contenus accessibles, permettant un parcours de lecture complet depuis une seule interface. 
 
 Cette convergence permet de créer un écosystème où les lecteurs, qu'ils utilisent des outils mainstream ou spécialisés, peuvent accéder aux mêmes contenus de manière fluide et inclusive.

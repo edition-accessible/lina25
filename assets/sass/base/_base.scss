@@ -22,3 +22,8 @@ span {
     font-style: italic;
     padding-left: 2em;
 }
+
+// Sauts vers une ancre : compense l'en-tête collant, qui passe de 200 à 75 px au défilement
+[id] {
+    scroll-margin-top: 220px;
+}

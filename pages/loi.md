@@ -1,7 +1,9 @@
 ---
 layout: page
 title: Ce que dit
-date: 2023-11-16
+fullTitle: Ce que dit la loi
+banner: Loi
+date: 2026-12-17
 subtitle: la loi
 orientation: appréhender les cadres juridiques européen et national en termes d’accessibilité du livre numérique
 audience: tous les métiers du livre
@@ -9,6 +11,7 @@ previous: ./lire.html
 next: ../index.html
 titleNext: Accueil
 titlePrev: Lire
+description: "Directive européenne, loi et décrets français : ce que la réglementation impose aux métiers du livre numérique, exemptions comprises."
 ---
 
 <div markdown="1" id="principes">
@@ -37,7 +40,7 @@ spécialisés<sup id="fnref:5" role="doc-noteref"><a href="#fn:5" class="footnot
 
   <p>Un décret et un arrêté d’application, en date du 14 août 2023, et relatifs à l’accessibilité aux personnes handicapées des livres numériques et logiciels nécessaires à leur utilisation, ont parachevé la transposition de la directive 2019/882 dans le droit interne français. Ces deux textes détaillent les exigences spécifiques relatives aux livres numériques nativement accessibles ainsi que les exemptions possibles pour l’ensemble des opérateurs économiques de la chaîne du livre numérique, incluant les éditeurs, ainsi que les distributeurs, diffuseurs et détaillants restituant les fichiers et leurs métadonnées (en vertu de l’article 2 du décret d’application).</p>
 
-  <p>Les exigences d’accessibilité entreront en vigueur le 28 juin 2025 pour les livres numériques édités dès cette date, et devront en particulier, le cas échéant, faire l’objet d’évaluation par les éditeurs pour justifier d’une exemption pour modification fondamentale ou charge disproportionnée auprès de l’ARCOM. Les livres numériques édités avant le 28 juin 2025, toujours disponibles sur le marché à cette date, ne devront répondre aux exigences d’accessibilité qu’à compter du 28 juin 2030, faisant bénéficier les éditeurs d’un délai de 5 ans supplémentaires pour la remédiation de leurs catalogues.</p>
+  <p>Les exigences d’accessibilité sont en vigueur depuis le 28 juin 2025 pour les livres numériques édités à compter de cette date. Le cas échéant, les éditeurs doivent réaliser une évaluation pour justifier, auprès de l’<abbr title="Autorité de régulation de la communication audiovisuelle et numérique">ARCOM</abbr>, d’une exemption pour modification fondamentale ou charge disproportionnée. Les livres numériques édités avant le 28 juin 2025 et toujours disponibles sur le marché ne devront répondre aux exigences d’accessibilité qu’à compter du 28 juin 2030, ce qui laisse aux éditeurs un délai supplémentaire de cinq ans pour la remédiation de leurs catalogues.</p>
 
 <h3 id="autorit-en-charge-du-contrle">Autorité en charge du contrôle </h3>
 
@@ -83,7 +86,24 @@ spécialisés<sup id="fnref:5" role="doc-noteref"><a href="#fn:5" class="footnot
 
   <p>Il reviendra aux opérateurs concernés du secteur du livre numérique, notamment aux éditeurs, en raison de la connaissance détaillée qu’ils ont du processus de conception et de production, d’apporter la preuve, à travers une évaluation, que l’application d’une exemption est justifiée.  Il revient aussi à ces opérateurs d’informer l’ARCOM lorsqu’ils font usage de l’une de ces exemptions, conformément à l’article 3 du décret d’application. Sont reconnues comme illégitimes devant l’autorité de contrôle l’absence de priorité de l’éditeur, le manque de temps ou de connaissances de ses obligations.</p>
 
+  <p>Aucune exemption n’est accordée automatiquement en fonction du genre du livre, à une exception près : par une délibération du 28 janvier 2026, l’ARCOM accorde une exemption automatique pour modification fondamentale aux mangas, compte tenu de l’état actuel des technologies. Cette position pourra évoluer.</p>
+
   <p>Ces exemptions s’appliquent par livre numérique et doivent être renouvelées lorsque le livre numérique est modifié, à la demande de l’autorité chargée du contrôle et, enfin, au moins tous les cinq ans.</p>
+
+<h3 id="declarer-une-exemption">Déclarer une exemption</h3>
+
+  <p>Les éditeurs de livres numériques déclarent chaque titre concerné sur le portail en ligne de l’ARCOM, lors de deux campagnes annuelles&nbsp;:</p>
+
+  <ul>
+    <li>en janvier, pour les livres numériques édités au second semestre de l’année précédente&nbsp;;</li>
+    <li>en juillet, pour les livres numériques édités au premier semestre de l’année en cours.</li>
+  </ul>
+
+  <p>Les éditeurs de logiciels de lecture peuvent déclarer une exemption à tout moment, par courriel. Les microentreprises n’ont aucune démarche à effectuer. L’ARCOM fournit des modèles de déclaration et d’évaluation sur demande à l’adresse <a href="mailto:accessibilite.livresnumeriques@arcom.fr">accessibilite.livresnumeriques@arcom.fr</a>. La procédure est détaillée sur la <a href="https://www.arcom.fr/nous-connaitre-nos-missions/garantir-le-pluralisme-et-la-cohesion-sociale/accessibilite-du-livre">page de l’ARCOM consacrée à l’accessibilité du livre</a>.</p>
+
+<h3 id="signaler-un-defaut">Signaler un défaut d’accessibilité</h3>
+
+  <p>Toute personne qui rencontre un problème d’accessibilité avec un livre numérique ou un logiciel de lecture peut le signaler à l’ARCOM, par le <a href="https://www.arcom.fr/signaler-ou-alerter/probleme-accessibilite">formulaire de signalement</a> ou à l’adresse <a href="mailto:accessibilite.livresnumeriques@arcom.fr">accessibilite.livresnumeriques@arcom.fr</a>.</p>
 
 <h3 id="dispositif-dexception-au-droit-dauteur">Dispositif d’exception au droit d’auteur </h3>
 
@@ -93,8 +113,8 @@ spécialisés<sup id="fnref:5" role="doc-noteref"><a href="#fn:5" class="footnot
 de l’<a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043975029">article L.122-5 du code de la propriété intellectuelle</a>.
 Ce dispositif permet à des organismes habilités d’adapter toute œuvre de l’esprit protégée par le droit d’auteur pour répondre aux besoins d’accessibilité d’une personne en situation de handicap, sans avoir ni à demander l’autorisation des titulaires de droits, ni à les rémunérer.</p>
 
-<p>Plus d’informations sur ce dispositif sont disponibles sur <a href="https://www.culture.gouv.fr/Thematiques/Livre-et-lecture/Les-politiques-de-soutien-a-l-economie-du-livre/L-exception-au-droit-d-auteur-en-faveur-des-personnes-handicapees/Les-principes-de-l-exception-handicap-au-droit-d-auteur">le site</a>
-du ministère de la culture.</p>
+<p>Plus d’informations sur ce dispositif sont disponibles sur <a href="https://www.culture.gouv.fr/thematiques/livre-et-lecture/le-livre-et-la-lecture-en-france2/accessibilite-du-livre-et-de-la-lecture2/l-acces-aux-livres-pour-les-personnes-en-situation-de-handicap">le site</a>
+du ministère de la culture. Les obligations des éditeurs liées à la plateforme <abbr title="plateforme sécurisée de transfert des ouvrages numériques aux organismes habilités">PLATON</abbr> de la <abbr title="Bibliothèque nationale de France">BnF</abbr> sont présentées sur <a href="https://www.arcom.fr/nous-connaitre-nos-missions/garantir-le-pluralisme-et-la-cohesion-sociale/accessibilite-du-livre">le site de l’ARCOM</a>.</p>
 
 <hr/>
 <section>
@@ -141,6 +161,32 @@ du ministère de la culture.</p>
 <li><a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047293285" class="link color_orange" target="_self">Article 48 de la Loi n° 2005-102 du 11 février 2005 pour l'égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées</a></li>
 <li><a href="https://www.legifrance.gouv.fr/loda/id/JORFTEXT000047968744" class="link color_orange" target="_self">Décret n° 2023-778 du 14 août 2023 relatif à l'accessibilité aux personnes handicapées des livres numériques et logiciels nécessaires à leur utilisation</a></li>
 <li><a href="https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047984432?init=true&page=1&query=MICB2321805A&searchField=ALL&tab_selection=all" class="link color_orange" target="_self">Arrêté du 14 août 2023 relatif aux exigences d'accessibilité applicables aux livres numériques et logiciels spécialisés</a></li>
+
+</ul>
+<h3>Application et contrôle</h3>
+<ul>
+
+<li>
+<a href="https://www.arcom.fr/nous-connaitre-nos-missions/garantir-le-pluralisme-et-la-cohesion-sociale/accessibilite-du-livre" class="link color_orange">Accessibilité du livre&#8239;: obligations, exemptions et questions fréquentes (ARCOM)</a>
+</li>
+<li>
+<a href="https://www.arcom.fr/se-documenter/etudes-et-donnees/etudes-bilans-et-rapports-de-larcom/lignes-directrices-relatives-laccessibilite-des-livres-numeriques-et-des-logiciels-necessaires-leur-utilisation" class="link color_orange">Lignes directrices relatives à l'accessibilité des livres numériques et des logiciels nécessaires à leur utilisation (ARCOM, janvier 2025)</a>
+</li>
+<li>
+<a href="https://www.arcom.fr/se-documenter/etudes-et-donnees/etudes-bilans-et-rapports-de-larcom/etat-des-lieux-de-laccessibilite-des-livres-numeriques-parus-en-2025" class="link color_orange">État des lieux de l'accessibilité des livres numériques parus en 2025 (ARCOM, juillet 2026)</a>
+</li>
+<li>
+<a href="https://www.arcom.fr/se-documenter/etudes-et-donnees/etudes-bilans-et-rapports-de-larcom/etat-des-lieux-de-laccessibilite-des-livres-numeriques-parus-en-2024-et-au-premier-trimestre-2025" class="link color_orange">État des lieux de l'accessibilité des livres numériques parus en 2024 et au premier trimestre 2025 (ARCOM)</a>
+</li>
+<li>
+<a href="https://www.vie-publique.fr/rapport/305651-arcom-rapport-annuel-2025" class="link color_orange">L’accessibilité des contenus audiovisuels et numériques aux personnes en situation de handicap, exercice 2025 (ARCOM, décembre 2026)</a>
+</li>
+<li>
+<a href="https://www.arcom.fr/signaler-ou-alerter/probleme-accessibilite" class="link color_orange">Signaler un problème d’accessibilité (ARCOM)</a>
+</li>
+<li>
+<a href="https://www.monparcourshandicap.gouv.fr/actualite/zoom-sur-laccessibilite-des-livres-numeriques" class="link color_orange">Zoom sur l’accessibilité des livres numériques, pour les lecteurs (Mon Parcours Handicap)</a>
+</li>
 
 </ul>
 

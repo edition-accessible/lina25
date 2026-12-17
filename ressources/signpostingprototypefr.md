@@ -5,6 +5,7 @@ title: "Prototypes d'affichage des informations d'accessibilité"
 previous: ../pages/diffuser.html
 titlePrev: Informer
 draft: false
+description: "Exemples de pages de livres numériques affichant clairement leurs informations d'accessibilité, issus de l'étude française."
 ---
 
 <section id="p3_L1">
@@ -24,8 +25,8 @@ draft: false
     drogues pour s'occuper, ainsi qu'à diverses activités ennuyeuses, sous le regard de
     son colocataire, le docteur John Watson.</p>
     <ul>
-    <li class="prototype">Publié en 2020 par le SNE</li>
-    <li class="prototype">Format EPUB Protégé par LCP</li>
+    <li class="prototype">Publié en 2020 par le <abbr title="Syndicat national de l'édition">SNE</abbr></li>
+    <li class="prototype">Format <abbr title="format de publication numérique (electronic publication)">EPUB</abbr> Protégé par <abbr title="protection des contenus sous licence (Licensed Content Protection)">LCP</abbr></li>
     <li class="prototype">ISBN 9780000000000</li>
     <li class="prototype">318 pages</li>
     <li class="prototype">Disponible</li>
@@ -116,7 +117,7 @@ draft: false
     puissance.</p>
     <summary>Détails du produit</summary>
     <ul>
-    <li class="prototype">Format MP3</li>
+    <li class="prototype">Format <abbr title="format audio compressé (MPEG-1/2 Audio Layer III)">MP3</abbr></li>
     <li class="prototype">Temps d'écoute&nbsp;: 18 h 45 min</li>
     <li class="prototype">Ce livre numérique audio n'est pas protégé</li>
     <li class="prototype">Publié en 2021 par Audiolib</li>
@@ -152,7 +153,7 @@ draft: false
     <ul>
     <li class="prototype">Format EPUB</li>
     <li class="prototype">Protégé par LCP</li>
-    <li class="prototype">Publié en 2003 par la BNF</li>
+    <li class="prototype">Publié en 2003 par la <abbr title="Bibliothèque nationale de France">BNF</abbr></li>
     <li class="prototype">ISBN 9780000000000</li>
     </ul>
     <p>Aucune information d'accessibilité n'est disponible.</p>
