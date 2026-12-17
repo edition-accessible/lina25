@@ -1,6 +1,6 @@
 ---
 layout: document
-date:  2025-08-18
+date:  2026-12-17
 title: "Recommandations pour l'affichage des informations d'accessibilité"
 previous: ../pages/diffuser.html
 titlePrev: Informer
@@ -9,9 +9,9 @@ draft: false
 
 <div markdown="1" id="principes">
 
-Depuis le 28 juin 2025, les sites et portails proposant des livres numériques en prêt ou à la vente doivent informer les personnes des caractéristiques d’accessibilité des livres numériques qui leur sont proposés. Afin de faciliter la compréhension, mais aussi la tache des équipes qui doivent mettre en place l'affichage de ces informations, la communauté des éditeurs au W3C (<a href="https://www.w3.org/community/publishingcg/"><span lang="en">Publishing community group</span></a>, un espace ouvert et public auquel il est possible de participer sans adhérer au W3C) propose un Guide d'affichage des métadonnées d’accessibilité <a href="https://www.w3.org/publishing/a11y/metadata-display-guide/guidelines/"><span lang="en">(Accessibility Metadata Display Guide for Digital Publications 2.0)</span></a> accompagné de documents techniques pour faciliter l’implémentation, ainsi que d’une série de fichiers de formulations en différentes langues pour permettre la localisation du vocabulaire au plus proche des réalités culturelles et, potentiellement, des audiences spécifiques.
+Depuis le 28 juin 2025, les sites et portails proposant des livres numériques en prêt ou à la vente doivent informer les personnes des caractéristiques d’accessibilité des livres numériques qui leur sont proposés. Afin de faciliter la compréhension, mais aussi la tache des équipes qui doivent mettre en place l'affichage de ces informations, la communauté des éditeurs au W3C (<a href="https://www.w3.org/community/publishingcg/"><span lang="en">Publishing community group</span></a>, un espace ouvert et public auquel il est possible de participer sans adhérer au W3C) propose un Guide d'affichage des métadonnées d’accessibilité <a href="https://www.w3.org/publishing/a11y/metadata-display-guide/guidelines/"><span lang="en">(Accessibility Metadata Display Guide for Digital Publications 2.1)</span></a> accompagné de documents techniques pour faciliter l’implémentation, ainsi que d’une série de fichiers de formulations en différentes langues pour permettre la localisation du vocabulaire au plus proche des réalités culturelles et, potentiellement, des audiences spécifiques.
 
-Il est disponible en anglais, de précédentes versions étaient traduites pour faciliter les retours, mais la dernière version n'a pas été traduite. Cette page résume les informations à connaître pour utiliser au mieux ce guide.
+La version de référence est en anglais. Une <a href="displayguide20fr" target="_self">traduction française non officielle de la version 2.1</a> est disponible sur ce site. Cette page résume les informations à connaître pour utiliser au mieux ce guide.
 
 <h3>Métadonnées généralistes</h3>
 
@@ -39,12 +39,15 @@ Le guide du W3C identifie huit catégories clés pour informer sur l'accessibili
 * Considérations juridiques (<span lang="en">Legal considerations</span>)&nbsp;: Le livre respecte-t-il les exigences légales en matière d'accessibilité&nbsp;?
 * Informations complémentaires (<span lang="en">Additional accessibility information</span>)&nbsp;: D'autres fonctionnalités d'accessibilité sont-elles disponibles&nbsp;?
 
-<h3>Trois informations clés à toujours afficher</h3>
+<h3>Les informations à toujours afficher</h3>
 
-Parmi ces catégories, trois informations sont jugées essentielles et devraient toujours être présentées aux lecteurs&nbsp;:
-* Lisibilité (<span lang="en">Ways of reading</span>)&nbsp;: Par exemple, "L'apparence du texte et la mise en page peuvent être modifiées."
-* Points de repère (<span lang="en">Navigation</span>)&nbsp;: Par exemple, "Le livre contient une table des matières navigable."
-* Règles d'accessibilité (<span lang="en">Conformance</span>)&nbsp;: Par exemple, "Ce livre respecte les normes WCAG 2.1 Level AA."
+Parmi ces catégories, le guide recommande d'en afficher toujours deux, même en l'absence de métadonnées&nbsp;:
+* Lisibilité (<span lang="en">Ways of reading</span>), en particulier&nbsp;:
+  * les ajustements visuels&nbsp;: par exemple, «&nbsp;L'affichage peut être adapté&nbsp;»&nbsp;;
+  * la lecture non visuelle&nbsp;: par exemple, «&nbsp;Entièrement lisible en voix de synthèse ou en braille&nbsp;».
+* Règles d'accessibilité (<span lang="en">Conformance</span>)&nbsp;: par exemple, «&nbsp;Cette publication répond aux règles d'accessibilité reconnues&nbsp;».
+
+Les autres catégories apportent des précisions utiles pour choisir un livre. Elles peuvent être masquées lorsque les métadonnées sont absentes.
 
 <h3>Flexibilité</h3>
 

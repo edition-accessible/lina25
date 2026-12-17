@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Renseigner
-date: 2025-09-04
+date: 2026-12-17
 subtitle: et référencer des informations précises
 orientation: assurer la présence d’informations de qualité sur l’accessibilité des livres numériques
 audience: personnes en charge de produire, renseigner ou améliorer les métadonnées auprès des distributeurs, organismes de référencement et agences bibliographiques
@@ -46,7 +46,9 @@ Les exemptions prévues par l'EAA peuvent être renseignées sous la forme de m�
 
 ### La conformité
 
-La meilleure façon d’assurer que les informations sont juste consiste à pratiquer des tests de contrôle pour s’assurer que le document est conforme à EPUB accessibility AA (<a href="https://ns.editeur.org/onix/en/196/03">liste 196 code 03</a>) ou A (<a href="https://ns.editeur.org/onix/en/196/02">liste 196 code 02</a>). Dans ce dernier cas il faudra aussi assurer que la mise en forme est modifiable (<a href="https://ns.editeur.org/onix/en/175/E200">Liste 175 Code E200&#8239;: Redimensionnable</a>) pour rester dans les conditions acceptables de la directive européenne.
+<p>La meilleure façon d’assurer que les informations sont justes consiste à pratiquer des tests de contrôle pour s’assurer que le document est conforme à EPUB Accessibility 1.1 (<a href="https://ns.editeur.org/onix/fr/196/04">liste 196 code 04</a>). Ce code doit être accompagné d’un code pour la version des WCAG (<a href="https://ns.editeur.org/onix/fr/196/80">80</a> pour WCAG 2.0, <a href="https://ns.editeur.org/onix/fr/196/81">81</a> pour WCAG 2.1, <a href="https://ns.editeur.org/onix/fr/196/82">82</a> pour WCAG 2.2) et d’un code pour le niveau atteint (<a href="https://ns.editeur.org/onix/fr/196/84">84</a> pour A, <a href="https://ns.editeur.org/onix/fr/196/85">85</a> pour AA, <a href="https://ns.editeur.org/onix/fr/196/86">86</a> pour AAA). Si le niveau atteint est A, il faudra aussi assurer que la mise en forme est modifiable (<a href="https://ns.editeur.org/onix/en/175/E200">Liste 175 Code E200&#8239;: Redimensionnable</a>) pour rester dans les conditions acceptables de la directive européenne.</p>
+
+<p>Pour les fichiers déclarés selon la version 1.0 d’EPUB Accessibility, on utilise à la place le <a href="https://ns.editeur.org/onix/en/196/03">code 03</a> pour le niveau AA ou le <a href="https://ns.editeur.org/onix/en/196/02">code 02</a> pour le niveau A. Dans ce dernier cas, la même condition de mise en forme modifiable (Liste 175 Code E200) s’applique.</p>
 
 ### Addenda et résumé d'accessibilité 
 
@@ -73,11 +75,19 @@ Les codes 196 94 à 99 permettent de renseigner les utilisateurs sur la démarch
 <a href="../ressources/Informer" class="link color_orange" target="_self">Étude française sur l'affichage des informations d'accessibilité</a>
 </li>
 <li>
-<a href="https://w3c.github.io/publ-a11y/a11y-meta-display-guide/2.0/draft/guidelines/" class="link color_orange" target="_self" lang="en">Accessibility Metadata Display Guide for Digital Publications 2.0 </a>(en anglais)
+<a href="https://www.w3.org/publishing/a11y/metadata-display-guide/guidelines/" class="link color_orange" target="_self" lang="en">Accessibility Metadata Display Guide for Digital Publications 2.1</a> (en anglais)
 </li>
 
 <li>
-<span lang="en"><a href="https://w3c.github.io/publ-a11y/epub-a11y-meta-guide/1.0/draft/index.html" class="link color_orange">
+<a href="https://www.w3.org/publishing/a11y/metadata-display-guide/techniques/onix/" class="link color_orange" lang="en">Display Techniques for ONIX Accessibility Metadata 2.1</a> (en anglais)
+</li>
+
+<li>
+<a href="https://www.w3.org/publishing/a11y/metadata-display-guide/techniques/epub/" class="link color_orange" lang="en">Display Techniques for EPUB Accessibility Metadata 2.1</a> (en anglais)
+</li>
+
+<li>
+<span lang="en"><a href="https://w3c-cg.github.io/publ-a11y/package-metadata-authoring-guide/latest/" class="link color_orange">
 Expressing Accessibility Metadata in the EPUB Package Document</a></span>
 </li>
 
@@ -90,7 +100,7 @@ Expressing Accessibility Metadata in the EPUB Package Document</a></span>
 </li> -->
 
 <li>
-<a href="https://w3c.github.io/publ-a11y/drafts/a11y-crosswalk-MARC/" class="link color_orange">Tableau de correspondances schema.org, ONIX, MARC21 et UNIMARC en Anglais</a>
+<a href="https://www.w3.org/community/reports/publishingcg/CG-FINAL-crosswalk-20260326/" class="link color_orange">Tableau de correspondances schema.org, ONIX, MARC21 et UNIMARC en Anglais</a>
 </li>
 
 </ul>
