@@ -5,6 +5,8 @@ subtitle:
 date: 2026-12-17
 previous: index.html
 titlePrev: Accueil
+recherche: false
+description: "Plan du site LINA25 : liste de toutes les fiches thématiques et de tous les documents sur l'accessibilité du livre numérique."
 ---
 
 <section>
@@ -24,8 +26,10 @@ titlePrev: Accueil
 <li><a href="pages/loi.html" target="_self">Ce que dit la loi</a></li>
 <li><a href="pages/faq.html" target="_self">Questions fréquentes</a></li>
 <li><a href="pages/faq.html#glossaire" target="_self">Glossaire</a></li>
+<li><a href="recherche.html" target="_self">Rechercher sur le site</a></li>
 <li><a href="pages/apropos" target="_self">À propos de ce site</a></li>
 <li><a href="pages/accessibilite" target="_self">Accessibilité de ce site</a></li>
+<li><a href="pages/mentions-legales.html" target="_self">Mentions légales</a></li>
 </ul>
 </section>
 <section>
