@@ -73,11 +73,11 @@ Les codes 196 94 à 99 permettent de renseigner les utilisateurs sur la démarch
 <a href="../ressources/Informer" class="link color_orange" target="_self">Étude française sur l'affichage des informations d'accessibilité</a>
 </li>
 <li>
-<a href="https://w3c.github.io/publ-a11y/a11y-meta-display-guide/2.0/draft/guidelines/" class="link color_orange" target="_self" lang="en">Accessibility Metadata Display Guide for Digital Publications 2.0 </a>(en anglais)
+<a href="https://www.w3.org/publishing/a11y/metadata-display-guide/guidelines/" class="link color_orange" target="_self" lang="en">Accessibility Metadata Display Guide for Digital Publications 2.0 </a>(en anglais)
 </li>
 
 <li>
-<span lang="en"><a href="https://w3c.github.io/publ-a11y/epub-a11y-meta-guide/1.0/draft/index.html" class="link color_orange">
+<span lang="en"><a href="https://w3c-cg.github.io/publ-a11y/package-metadata-authoring-guide/latest/" class="link color_orange">
 Expressing Accessibility Metadata in the EPUB Package Document</a></span>
 </li>
 
@@ -90,7 +90,7 @@ Expressing Accessibility Metadata in the EPUB Package Document</a></span>
 </li> -->
 
 <li>
-<a href="https://w3c.github.io/publ-a11y/drafts/a11y-crosswalk-MARC/" class="link color_orange">Tableau de correspondances schema.org, ONIX, MARC21 et UNIMARC en Anglais</a>
+<a href="https://w3c-cg.github.io/publ-a11y/metadata-crosswalk/" class="link color_orange">Tableau de correspondances schema.org, ONIX, MARC21 et UNIMARC en Anglais</a>
 </li>
 
 </ul>
