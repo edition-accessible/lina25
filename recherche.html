@@ -1,0 +1,121 @@
+---
+layout: default
+title: "Rechercher"
+description: "Moteur de recherche interne de LINA25 : retrouvez une fiche métier, un document ou une définition sur l'accessibilité du livre numérique."
+recherche: false
+---
+
+<div class="page_recherche">
+<h1>Rechercher</h1>
+
+<form id="recherche" class="recherche" role="search" action="{{ '/recherche.html' | relative_url }}" method="get">
+    <label for="q">Mots à rechercher</label>
+    <div class="recherche_champ">
+        <input type="search" id="q" name="q" autocomplete="off" />
+        <button type="submit">Rechercher</button>
+    </div>
+</form>
+
+<noscript>
+    <p>La recherche nécessite JavaScript. Vous pouvez aussi consulter la <a href="{{ '/cartesite.html' | relative_url }}" target="_self">carte du site</a>.</p>
+</noscript>
+
+<p id="recherche_etat" role="status"></p>
+<ol id="recherche_resultats" class="recherche_resultats"></ol>
+</div>
+
+<script>
+    (function () {
+        const champ = document.getElementById("q");
+        const etat = document.getElementById("recherche_etat");
+        const liste = document.getElementById("recherche_resultats");
+        const decodeur = document.createElement("textarea");
+        let index = null;
+
+        // Minuscules, sans accents ; conserve la longueur du texte pour situer les extraits
+        const simplifier = (texte) =>
+            Array.from(texte.replace(/[’‘]/g, "'"), (c) => {
+                const s = c.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+                return s.length === c.length ? s : c;
+            }).join("");
+
+        const charger = async () => {
+            if (!index) {
+                const reponse = await fetch("{{ '/recherche.json' | relative_url }}");
+                if (!reponse.ok) throw new Error(reponse.status);
+                index = (await reponse.json()).map((p) => {
+                    // Retire les balises Liquid des pages que Jekyll n'avait pas encore rendues
+                    // et décode les entités HTML (&nbsp; etc.)
+                    decodeur.innerHTML = p.texte.replace(/\x7b%.*?%\x7d/g, "").replace(/</g, "&lt;");
+                    const texte = decodeur.value.trim();
+                    return {
+                        ...p,
+                        texte,
+                        t: simplifier(p.titre),
+                        d: simplifier(p.description),
+                        x: simplifier(texte),
+                    };
+                });
+            }
+            return index;
+        };
+
+        const extrait = (page, mots) => {
+            const positions = mots.map((m) => page.x.indexOf(m)).filter((i) => i >= 0);
+            if (!positions.length) return page.description;
+            const debut = Math.max(0, Math.min(...positions) - 80);
+            const fin = Math.min(page.texte.length, debut + 240);
+            return (debut ? "… " : "") + page.texte.slice(debut, fin).trim() + (fin < page.texte.length ? " …" : "");
+        };
+
+        const chercher = async (requete) => {
+            liste.replaceChildren();
+            const mots = simplifier(requete).split(/\s+/).filter(Boolean);
+            if (!mots.length) {
+                etat.textContent = "Saisissez au moins un mot.";
+                return;
+            }
+            etat.textContent = "Recherche en cours…";
+            try {
+                const pages = await charger();
+                const resultats = pages
+                    .filter((p) => mots.every((m) => (p.t + " " + p.d + " " + p.x).includes(m)))
+                    .map((p) => ({
+                        p,
+                        score: mots.reduce(
+                            (n, m) =>
+                                n +
+                                (p.t.includes(m) ? 100 : 0) +
+                                (p.d.includes(m) ? 20 : 0) +
+                                Math.min(p.x.split(m).length - 1, 15),
+                            0
+                        ),
+                    }))
+                    .sort((a, b) => b.score - a.score);
+
+                for (const { p } of resultats) {
+                    const li = document.createElement("li");
+                    const lien = document.createElement("a");
+                    lien.href = p.url;
+                    lien.textContent = p.titre;
+                    const texte = document.createElement("p");
+                    texte.textContent = extrait(p, mots);
+                    li.append(lien, texte);
+                    liste.append(li);
+                }
+                const n = resultats.length;
+                etat.textContent = n
+                    ? `${n} page${n > 1 ? "s" : ""} pour « ${requete} ».`
+                    : `Aucun résultat pour « ${requete} ». Essayez un autre mot ou consultez la carte du site.`;
+            } catch (erreur) {
+                etat.textContent = "La recherche est momentanément indisponible. Vous pouvez consulter la carte du site.";
+            }
+        };
+
+        const requete = (new URLSearchParams(location.search).get("q") || "").trim();
+        if (requete) {
+            champ.value = requete;
+            chercher(requete);
+        }
+    })();
+</script>

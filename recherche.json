@@ -1,0 +1,16 @@
+---
+layout: null
+sitemap: false
+---
+[
+{%- assign virgule = false -%}
+{%- for p in site.pages -%}
+{%- if p.layout == "page" or p.layout == "document" or p.layout == "prototype" -%}
+{%- unless p.sitemap == false or p.draft == true or p.recherche == false -%}
+{%- if virgule -%},{%- endif -%}
+{%- assign virgule = true %}
+{"titre": {{ p.fullTitle | default: p.title | normalize_whitespace | jsonify }}, "url": {{ p.url | relative_url | jsonify }}, "description": {{ p.description | default: p.orientation | default: "" | normalize_whitespace | jsonify }}, "texte": {{ p.content | markdownify | replace: "<", " <" | strip_html | normalize_whitespace | jsonify }}}
+{%- endunless -%}
+{%- endif -%}
+{%- endfor %}
+]
