@@ -1,6 +1,8 @@
 ---
 layout: page
 title: Ce que dit
+fullTitle: Ce que dit la loi
+banner: Loi
 date: 2023-11-16
 subtitle: la loi
 orientation: appréhender les cadres juridiques européen et national en termes d’accessibilité du livre numérique
@@ -93,7 +95,7 @@ spécialisés<sup id="fnref:5" role="doc-noteref"><a href="#fn:5" class="footnot
 de l’<a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043975029">article L.122-5 du code de la propriété intellectuelle</a>.
 Ce dispositif permet à des organismes habilités d’adapter toute œuvre de l’esprit protégée par le droit d’auteur pour répondre aux besoins d’accessibilité d’une personne en situation de handicap, sans avoir ni à demander l’autorisation des titulaires de droits, ni à les rémunérer.</p>
 
-<p>Plus d’informations sur ce dispositif sont disponibles sur <a href="https://www.culture.gouv.fr/Thematiques/Livre-et-lecture/Les-politiques-de-soutien-a-l-economie-du-livre/L-exception-au-droit-d-auteur-en-faveur-des-personnes-handicapees/Les-principes-de-l-exception-handicap-au-droit-d-auteur">le site</a>
+<p>Plus d’informations sur ce dispositif sont disponibles sur <a href="https://www.culture.gouv.fr/thematiques/livre-et-lecture/le-livre-et-la-lecture-en-france2/accessibilite-du-livre-et-de-la-lecture2/l-acces-aux-livres-pour-les-personnes-en-situation-de-handicap">le site</a>
 du ministère de la culture.</p>
 
 <hr/>
