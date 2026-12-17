@@ -3,7 +3,7 @@ layout: page
 title: Ce que dit
 fullTitle: Ce que dit la loi
 banner: Loi
-date: 2023-11-16
+date: 2026-12-17
 subtitle: la loi
 orientation: appréhender les cadres juridiques européen et national en termes d’accessibilité du livre numérique
 audience: tous les métiers du livre
@@ -39,7 +39,7 @@ spécialisés<sup id="fnref:5" role="doc-noteref"><a href="#fn:5" class="footnot
 
   <p>Un décret et un arrêté d’application, en date du 14 août 2023, et relatifs à l’accessibilité aux personnes handicapées des livres numériques et logiciels nécessaires à leur utilisation, ont parachevé la transposition de la directive 2019/882 dans le droit interne français. Ces deux textes détaillent les exigences spécifiques relatives aux livres numériques nativement accessibles ainsi que les exemptions possibles pour l’ensemble des opérateurs économiques de la chaîne du livre numérique, incluant les éditeurs, ainsi que les distributeurs, diffuseurs et détaillants restituant les fichiers et leurs métadonnées (en vertu de l’article 2 du décret d’application).</p>
 
-  <p>Les exigences d’accessibilité entreront en vigueur le 28 juin 2025 pour les livres numériques édités dès cette date, et devront en particulier, le cas échéant, faire l’objet d’évaluation par les éditeurs pour justifier d’une exemption pour modification fondamentale ou charge disproportionnée auprès de l’ARCOM. Les livres numériques édités avant le 28 juin 2025, toujours disponibles sur le marché à cette date, ne devront répondre aux exigences d’accessibilité qu’à compter du 28 juin 2030, faisant bénéficier les éditeurs d’un délai de 5 ans supplémentaires pour la remédiation de leurs catalogues.</p>
+  <p>Les exigences d’accessibilité sont en vigueur depuis le 28 juin 2025 pour les livres numériques édités à compter de cette date. Le cas échéant, les éditeurs doivent réaliser une évaluation pour justifier, auprès de l’ARCOM, d’une exemption pour modification fondamentale ou charge disproportionnée. Les livres numériques édités avant le 28 juin 2025 et toujours disponibles sur le marché ne devront répondre aux exigences d’accessibilité qu’à compter du 28 juin 2030, ce qui laisse aux éditeurs un délai supplémentaire de cinq ans pour la remédiation de leurs catalogues.</p>
 
 <h3 id="autorit-en-charge-du-contrle">Autorité en charge du contrôle </h3>
 
