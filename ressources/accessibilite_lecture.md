@@ -133,6 +133,6 @@ L'hypothèse de base de cette approche est que les applications doivent permettr
 - lire le texte avec un lecteur d'écran ou une fonction de lecture à haute voix intégrée, et
 - lire le texte sur un dispositif braille éphémére.
 
-Les applications sont évaluées en utilisant différentes combinaisons, avec et sans technologie d'assistance. Toutes les applications de lecture sont testées à l'aide des mêmes titres de tests standardisés, afin de garantir la cohérence. Les [fichiers de test sont disponibles sur epubtest](http://www.epubtest.org/testbooks).
+Les applications sont évaluées en utilisant différentes combinaisons, avec et sans technologie d'assistance. Toutes les applications de lecture sont testées à l'aide des mêmes titres de tests standardisés, afin de garantir la cohérence. Les [fichiers de test sont disponibles sur epubtest](https://epubtest.org/test-books).
 
 L'utilisation du protocole d'évaluation est gratuite et tout le monde peut évaluer un système de lecture. Si vous êtes un développeur d'applications, vous pouvez nous demander d'examiner votre application, et nous vous communiquerons les résultats.
