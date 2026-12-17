@@ -12,10 +12,10 @@ Cette page présente, pour information, le vocabulaire en français proposé pou
 La méthode pour déterminer quelles valeurs déclenchent un affichage déterminée est décrite par le document du W3C <a href="https://www.w3.org/publishing/a11y/metadata-display-guide/guidelines/" target="_self" lang="en">Accessibility Metadata Display Guide for Digital Publications 2.0 </a>(en anglais) et détaillée par les documents techniques &nbsp;:
 <ul>
 				<li>
-					<p><a href="https://www.w3.org/publishing/a11y/metadata-display-guide/techniques/epub/" spellcheck="false" lang="en">Display Techniques for EPUB Accessibility Metadata 2.0</a> (en anglais)</p>
+					<p><a href="https://www.w3.org/publishing/a11y/metadata-display-guide/techniques/epub/" spellcheck="false" lang="en">Display Techniques for EPUB Accessibility Metadata 2.1</a> (en anglais)</p>
 				</li>
 				<li>
-					<p><a href="https://www.w3.org/publishing/a11y/metadata-display-guide/techniques/onix/" lang="en">Display Techniques for ONIX Accessibility Metadata 2.0</a> (en anglais)</p>
+					<p><a href="https://www.w3.org/publishing/a11y/metadata-display-guide/techniques/onix/" lang="en">Display Techniques for ONIX Accessibility Metadata 2.1</a> (en anglais)</p>
 				</li>
 			</ul>
 
