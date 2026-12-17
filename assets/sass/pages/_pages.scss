@@ -438,3 +438,83 @@ img {
         padding: 0 0.2em;
     }
 }
+
+// Refus de la mesure d'audience (pages/mentions-legales.md)
+.matomo_refus button {
+    padding: 10px 16px;
+    border: 2px solid $color-primary;
+    border-radius: 6px;
+    background-color: $color-primary;
+    color: white;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    &:focus-visible {
+        outline: 3px solid $color-tertiary;
+        outline-offset: 2px;
+    }
+}
+
+// Recherche interne (recherche.html)
+.page_recherche {
+    width: 80%;
+    min-height: 40vh;
+    margin: auto;
+    h1 {
+        color: $color-primary;
+        font-size: 2em;
+    }
+}
+.recherche {
+    margin: 1em 0;
+    label {
+        display: block;
+        margin-bottom: 0.4em;
+        font-weight: 700;
+    }
+    &_champ {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    input,
+    button {
+        padding: 10px 16px;
+        border: 2px solid $color-primary;
+        border-radius: 6px;
+        font: inherit;
+    }
+    input {
+        flex: 1 1 240px;
+        min-width: 0;
+    }
+    button {
+        background-color: $color-primary;
+        color: white;
+        font-weight: 700;
+        cursor: pointer;
+    }
+    input:focus-visible,
+    button:focus-visible {
+        outline: 3px solid $color-tertiary;
+        outline-offset: 2px;
+    }
+}
+.recherche_resultats {
+    padding: 0;
+    text-align: left;
+    li {
+        margin: 0 0 1.5em;
+        list-style: none;
+    }
+    a {
+        font-size: 1.1em;
+        text-decoration: underline;
+    }
+    p {
+        margin: 0.3em 0 0;
+        color: black;
+        font-family: "Poppins", sans-serif;
+        font-weight: 400;
+    }
+}

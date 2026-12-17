@@ -27,12 +27,15 @@
         height: 150px;
     }
     .menu {
+        padding-left: 0;
         li {
             display: inline;
-            padding-left: 30px;
+            padding-left: 24px;
+            font-size: 21px;
             font-weight: 700;
             a {
-                font-size: 25px;
+                font-size: 21px;
+                white-space: nowrap;
             }
             @include breakpoint-tablet {
                 padding: 15px;
@@ -67,10 +70,18 @@
         display: block;
     }
     .dropdown_btn {
-        width: 60px;
-        text-align: end;
+        padding: 5px;
+        text-align: center;
         background-color: transparent;
         border: 0;
+        cursor: pointer;
+        .menu_label {
+            display: block;
+            margin: 4px 0 0;
+            font-family: "Montserrat", sans-serif;
+            font-size: 14px;
+            font-weight: 700;
+        }
         @include breakpoint-laptop {
             display: block;
             flex-grow: 0;
@@ -229,6 +240,36 @@
     margin: 0;
     li {
         list-style: none;
+    }
+}
+
+// Fil d'Ariane (_includes/ariane.html)
+.ariane {
+    padding: 12px 5%;
+    ol {
+        display: flex;
+        flex-wrap: wrap;
+        margin: 0;
+        padding: 0;
+    }
+    li,
+    li a,
+    li span {
+        margin: 0;
+        font-family: "Poppins", sans-serif;
+        font-size: 16px;
+        font-weight: 400;
+    }
+    li a {
+        text-decoration: underline;
+    }
+    li span {
+        color: black;
+    }
+    li + li::before {
+        content: "\203A";
+        padding: 0 0.6em;
+        color: black;
     }
 }
 
