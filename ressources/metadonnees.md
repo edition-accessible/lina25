@@ -73,7 +73,7 @@ ONIX 175 - E201&nbsp;: Format fixe</a>
 
 <a href="https://ns.editeur.org/onix/fr/196/39">196 - 39&nbsp;: Accessibilité d’un matériel complémentaire à un livre audio</a>
 
-*Plusieurs autres cas de figure existent pour ce qui concerne la présence d'audios pré enregistrés. Il peut s'agir d'audios synchronisés avec le texte ou d'audios complémentaires, parfois inclus dans une vidéo. À ce jour et à notre connaissance, peu de fichiers numériques commercialisés correspondent à ces cas de figure, c'est pourquoi ils ne sont pas détaillés ici. Il est cependant possible de les exprimer en utilisant les codes de la liste 81, et leur prise en charge est assurée dans les recommandations d'affichage. Pour des exemples techniques, voir la [section Audio pré enregistré des techniques d'affichage ONIX (en anglais)](https://w3c.github.io/publ-a11y/UX-Guide-Metadata/2.0/techniques/onix-metadata/index.html#pre-recorded-audio)*
+*Plusieurs autres cas de figure existent pour ce qui concerne la présence d'audios pré enregistrés. Il peut s'agir d'audios synchronisés avec le texte ou d'audios complémentaires, parfois inclus dans une vidéo. À ce jour et à notre connaissance, peu de fichiers numériques commercialisés correspondent à ces cas de figure, c'est pourquoi ils ne sont pas détaillés ici. Il est cependant possible de les exprimer en utilisant les codes de la liste 81, et leur prise en charge est assurée dans les recommandations d'affichage. Pour des exemples techniques, voir la [section Audio pré enregistré des techniques d'affichage ONIX (en anglais)](https://www.w3.org/publishing/a11y/metadata-display-guide/techniques/onix/#prerecorded-audio)*
 
 
 ### Autres modes de lecture
@@ -158,7 +158,7 @@ ONIX permet d'informer sur ces éditions. Si la liste 196 est dédiée à l'acce
 <td><a href="https://ns.editeur.org/onix/en/196/26">196 26 Usage du contraste</a></td></tr>
 <tr><td>La publication contient des formules mathématiques</td>
 <td>Les formules sont lisibles par la voix de synthèse et il est possible de les copier en conservant leur structure (elles sont balisées grâce au langage MathML) </td>
-<td> <a href="https://ns.editeur.org/onix/en/196/17) ">196 17 Contenu mathématique accessible</a></td></tr>
+<td> <a href="https://ns.editeur.org/onix/en/196/17">196 17 Contenu mathématique accessible</a></td></tr>
 <tr><td>La publication contient des formules chimiques</td>
 <td>Les formules sont lisibles par la voix de synthèse et il est possible de les copier en conservant leur structure (elles sont balisées grâce au langage ChemML) </td>
 <td> <a href="https://ns.editeur.org/onix/en/196/18">196 18 Contenu chimique accessible</a></td>
