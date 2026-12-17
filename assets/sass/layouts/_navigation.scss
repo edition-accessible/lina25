@@ -132,7 +132,14 @@
     > nav {
         visibility: collapse;
         position: absolute;
-        top: 200px;
+        // --menu-top : bas de l'en-tête, mis à jour au défilement dans _includes/nav.html
+        --menu-top: 200px;
+        top: var(--menu-top);
+        max-height: calc(100vh - var(--menu-top));
+        max-height: calc(100dvh - var(--menu-top));
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        box-sizing: border-box;
         right: 0;
         background-color: white;
         text-align: center;
@@ -161,7 +168,7 @@
         }
 
         @include breakpoint-mobile {
-            top: 150px;
+            --menu-top: 150px;
         }
         @include breakpoint-mobile_small {
             width: 100%;
@@ -212,6 +219,54 @@
         span {
             display: contents;
             visibility: visible;
+        }
+    }
+}
+
+// Sous-entrée du menu mobile (ex. Traiter le fonds sous Produire)
+#dropdown_button .dropdown_sous {
+    padding-left: 1.5em;
+    margin: 0;
+    li {
+        list-style: none;
+    }
+}
+
+// Bandeau « À la une » (contenu dans _data/alaune.yml)
+.alaune {
+    background-color: $color-primary;
+    color: white;
+    padding: 12px 5%;
+    p {
+        margin: 0;
+        font-size: 16px;
+        line-height: 1.5;
+        color: white;
+    }
+    span {
+        color: white;
+    }
+    .alaune_titre {
+        display: inline-block;
+        margin-right: 0.6em;
+        padding: 0 0.5em;
+        border: 1px solid white;
+        border-radius: 3px;
+        font-size: 13px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+    }
+    a {
+        color: white;
+        font-weight: 700;
+        text-decoration: underline;
+        margin-left: 0.3em;
+        &:hover,
+        &:focus-visible {
+            text-decoration-thickness: 3px;
+            outline: 2px solid white;
+            outline-offset: 2px;
         }
     }
 }

@@ -420,3 +420,21 @@ img {
 .fa-align-left {
     transform: translateX(18px);
 }
+
+// Glossaire
+.glossaire {
+    dt {
+        font-weight: 700;
+        color: $color-primary;
+        margin-top: 1.5em;
+    }
+    dd {
+        margin: 0.4em 0 0 0;
+    }
+}
+.glossaire_lettres {
+    font-weight: 700;
+    a {
+        padding: 0 0.2em;
+    }
+}

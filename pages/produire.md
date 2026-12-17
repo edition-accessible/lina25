@@ -1,8 +1,9 @@
 ---
 layout: page
-title: Produire
+title: Produire & corriger
+banner: Produire
 date:  2026-12-17
-subtitle: des structures sémantiques riches
+subtitle: un titre et des collections
 orientation: assurer la qualité des fichiers produits et leur conformité avec les exigences de la directive européenne.
 audience: services de production et prestataires techniques des éditeurs
 previous: ./concevoir.html
@@ -79,6 +80,19 @@ Dans ce cas, il est recommandé de prévoir une version accessible de l'ouvrage 
 
 Le format fixe n'est pas interdit, mais un livre numérique doit respecter l'ensemble des exigences d'accessibilité pour être considéré comme accessible. Si ce n'est pas possible, l'éditeur doit évaluer puis déclarer une exemption auprès de l'ARCOM, titre par titre. Les conditions et le calendrier sont présentés dans la page <a href="./loi.html#declarer-une-exemption">Ce que dit la loi</a>.
 
+### Traiter le fonds
+
+Les livres numériques édités avant le 28 juin 2025 et toujours commercialisés doivent être rendus accessibles **au plus tard le 28 juin 2030**. Pour la plupart des éditeurs, c'est le principal chantier des années à venir.
+
+Un fonds se traite mieux par lots que titre par titre&nbsp;:
+
+1. analyser les fichiers pour mesurer ce qu'ils contiennent (métadonnées, images, tableaux, langues), par exemple avec l'outil libre Readium CLI&nbsp;;
+2. répartir le fonds en lots de titres aux besoins semblables&nbsp;;
+3. appliquer à tout le fonds les corrections à fort impact, à commencer par des métadonnées d'accessibilité exactes&nbsp;;
+4. corriger les titres restants un par un, par ordre de priorité, et vérifier chaque fichier.
+
+<a href="../ressources/traiter" class="link color_orange" target="_self">Lire la démarche détaillée pour traiter le fonds</a>
+
 </div>
 
 <section  class="ressources" markdown="1">
@@ -106,7 +120,7 @@ Le format fixe n'est pas interdit, mais un livre numérique doit respecter l'ens
   <a href="https://qualebook.edrlab.org/fr/" class="link color_orange">Qualebook, liste de contrôle qualité pour les livres numériques (SNE et EDRLab)</a>
 </li>
 <li>
-  <a href="../ressources/traiter" class="link color_orange" target="_self">Traiter le fond, éviter la disparition d’un grand nombre de livres numériques</a>
+  <a href="../ressources/traiter" class="link color_orange" target="_self">Traiter le fonds, éviter la disparition d’un grand nombre de livres numériques</a>
 </li>
 <li>
   <a href="../ressources/soliman" class="link color_orange">Retour d'expérience de l'analyse du corpus FeniXX (projet Soliman)</a>

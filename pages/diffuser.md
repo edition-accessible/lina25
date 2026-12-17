@@ -1,8 +1,9 @@
 ---
 layout: page
-title: Informer
+title: Informer & conseiller
+banner: Informer
 date: 2025-05-05
-subtitle: et conseiller au plus près des besoins
+subtitle: au plus près des besoins
 orientation: informer le lecteur avant achat ou emprunt.
 audience: libraires et bibliothèques
 previous: ./collecter.html
