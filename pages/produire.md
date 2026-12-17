@@ -84,7 +84,7 @@ Dans ce cas, il est recommandé de prévoir une version accessible de l'ouvrage 
 <h2>Ressources</h2>
 <ul>
 <li>
-<a href="https://w3c.github.io/publ-a11y/" class="link color_orange"><span lang="en">Publishing Community Group</span></a>
+<a href="https://w3c-cg.github.io/publ-a11y/" class="link color_orange"><span lang="en">Publishing Community Group</span></a>
 </li>
 <li>
   <a href="https://edition-accessible.github.io/ePubAccessibleCharteSNE/charte.html#charte-1-1" class="link color_orange">Charte technique pour la production d’EPUBs “textuels” nativement accessibles (SNE)</a>
@@ -174,8 +174,8 @@ Dans ce cas, il est recommandé de prévoir une version accessible de l'ouvrage 
 </li>
 
 <li>
-<span lang="en"><a href="https://w3c.github.io/publ-a11y/epub-a11y-meta-guide/1.0/draft/index.html" class="link color_orange">
-Expressing Accessibility Metadata in the EPUB Package Document - draft <span lang="fr">(en anglais)</span></a></span></li>
+<span lang="en"><a href="https://w3c-cg.github.io/publ-a11y/package-metadata-authoring-guide/latest/" class="link color_orange">
+Expressing Accessibility Metadata in the EPUB Package Document <span lang="fr">(en anglais)</span></a></span></li>
 
 </ul>
 
