@@ -1,6 +1,9 @@
 ---
 permalink: /404.html
 layout: default
+title: Page introuvable
+description: La page demandée n'existe pas ou a été déplacée. Retrouvez les ressources de LINA25 depuis l'accueil, la carte du site ou la recherche.
+sitemap: false
 ---
 
 <style type="text/css" media="screen">
@@ -21,5 +24,11 @@ layout: default
     <h1>404</h1>
 
     <p><strong>Cette page n'existe pas.</strong></p>
+
+    <p>
+        Vous pouvez revenir à l'<a href="{{ '/index.html' | relative_url }}" target="_self">accueil</a>,
+        consulter la <a href="{{ '/cartesite.html' | relative_url }}" target="_self">carte du site</a>
+        ou <a href="{{ '/recherche.html' | relative_url }}" target="_self">faire une recherche</a>.
+    </p>
 
 </div>
