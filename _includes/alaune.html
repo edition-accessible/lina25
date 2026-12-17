@@ -1,0 +1,12 @@
+{%- assign alaune = site.data.alaune -%}
+{%- assign alaune_cible = alaune.lien | remove: ".html" -%}
+{%- assign alaune_ici = page.url | remove: ".html" -%}
+{%- if alaune.actif and alaune_ici != alaune_cible -%}
+<section class="alaune" aria-labelledby="alaune_titre">
+    <p>
+        <span id="alaune_titre" class="alaune_titre">À la une</span>
+        <span class="alaune_texte">{{ alaune.texte }}</span>
+        <a href="{{ alaune.lien | relative_url }}" target="_self">{{ alaune.lien_texte }}</a>
+    </p>
+</section>
+{%- endif -%}

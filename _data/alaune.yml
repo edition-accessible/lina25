@@ -1,0 +1,8 @@
+# Bandeau « À la une », affiché sous l'en-tête de toutes les pages.
+# - Pour le masquer : actif: false
+# - Pour changer de sujet : modifier texte, lien et lien_texte, puis publier.
+# Le bandeau n'apparaît pas sur la page vers laquelle il renvoie.
+actif: true
+texte: "Votre fonds antérieur à juin 2025 doit être accessible en juin 2030."
+lien: /ressources/traiter
+lien_texte: Comment traiter votre fonds

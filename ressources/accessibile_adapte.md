@@ -7,8 +7,6 @@ previous: ../pages/lire.html
 titlePrev: lire
 ---
 
-# Édition accessible et adaptée, une approche complémentaire
-
 Dans le domaine de l'édition numérique, l'accessibilité est devenue une priorité pour garantir que tous les lecteurs, y compris ceux ayant des handicaps, puissent accéder aux contenus de manière équitable. Deux approches principales se distinguent et se complètent&nbsp;: l'édition nativement accessible et l'édition adaptée. Bien que ces deux méthodes visent à améliorer l’offre de lecture disponible aux personnes empêchées de lire le texte imprimé, elles diffèrent dans leur approche et leur mise en œuvre. Cet article explore les différences entre ces deux types d'édition et examine leur interopérabilité.
 
 ## L'édition nativement accessible

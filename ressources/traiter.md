@@ -1,40 +1,71 @@
 ---
-layout: document
-title: Traiter le fonds, éviter la disparition d’un grand nombre de livres numériques
-date: 2024-07-01
-subtitle: 
-orientation: 
-audience: services de production
-previous: ./produire.html
-# next: ./collecter.html
-# titleNext: Renseigner
+layout: page
+title: Traiter
+fullTitle: Traiter le fonds
+date: 2026-12-17
+subtitle: le fonds de livres numériques
+orientation: rendre accessibles, au plus tard le 28 juin 2030, les livres numériques édités avant le 28 juin 2025 et toujours commercialisés.
+audience: services de production et prestataires techniques des éditeurs, distributeurs
+previous: ../pages/produire.html
+next: ../pages/collecter.html
+titleNext: Renseigner
 titlePrev: Produire
-# draft: true
 ---
 
 <div markdown="1" id="principes">
 
 {%- include principes.html -%}
 
-Un problème se pose pour les livres électroniques publiés avant 2025, c'est-à-dire pour les quelque 3,5 millions de livres numériques disponibles en Europe.
+Les livres numériques édités avant le 28 juin 2025 et toujours commercialisés doivent répondre aux exigences d'accessibilité **au plus tard le 28 juin 2030**. Ce délai de cinq ans laisse aux éditeurs le temps de traiter leur fonds, mais la tâche est considérable&nbsp;: lors des travaux du projet européen ABELab, le nombre de livres numériques disponibles en Europe était estimé à 3,5 millions.
 
-Sur les plateformes de livres numériques, la "longue traîne" (titres anciens et de niche) est plus importante que dans le monde du livre physique, où les magasins ont tendance à promouvoir les best-sellers et les titres relativement nouveaux. Mais la plupart des titres de fond ne se vendent qu'à quelques exemplaires par an et de nombreux titres ont une structure assez complexe&#8239;: si l'accessibilité est nécessaire mais que rendre les titres accessibles implique des coûts élevés, il existe un risque de retrait du marché de nombreux livres électroniques.
+Sur les plateformes de livres numériques, la «&nbsp;longue traîne&nbsp;» (titres anciens et de niche) pèse plus lourd que dans le monde du livre imprimé, où les magasins mettent surtout en avant les nouveautés et les meilleures ventes. Or la plupart des titres du fonds ne se vendent qu'à quelques exemplaires par an, et beaucoup ont une structure complexe. Si leur mise en accessibilité coûte trop cher, ils risquent d'être retirés de la vente&nbsp;: un représentant de l'association des éditeurs néerlandais estimait qu'une obligation de rendre accessible tout le fonds pourrait conduire à retirer jusqu'à 80&nbsp;% de l'offre de livres numériques. Ce serait une perte pour la diversité culturelle comme pour les lecteurs en situation de handicap.
 
-Ce risque est particulièrement inquiétant lorsque la diversité culturelle du contenu et l'inclusion sociale des personnes souffrant de handicaps visuels et cognitifs sont en jeu. Selon un représentant de l'association des éditeurs néerlandais, une obligation légale de rendre accessibles tous les titres du catalogue pourrait potentiellement conduire à la suppression de 80 % de l'offre actuelle d'ebooks…
+Les retours d'expérience montrent qu'un fonds se traite mieux par lots que titre par titre. La démarche proposée ici s'appuie sur les résultats du projet ABELab et du projet SOLIMAN.
 
-Aucun pays n'a pleinement analysé les implications pour sa liste de livres électroniques. Même le volume des ebooks disponibles est à peine connu des fédérations nationales d'éditeurs. Le coût de la remédiation (c'est-à-dire la conversion en une forme accessible) des livres électroniques individuels n'est pas non plus connu avec précision.
+### Analyser le fonds avant d'agir
 
-<h3 id="abelab"> <span lang="en">Accessible Backlist Ebook Laboratory (ABELab)</span></h3>
+Un fonds de livres numériques n'est pas homogène&nbsp;: les fichiers ont été produits à des époques, avec des outils et des prestataires différents. Avant d'engager des moyens, il faut mesurer ce qu'il contient&nbsp;: versions d'EPUB, présence de métadonnées d'accessibilité, nombre et nature des images, tableaux, déclarations de langue, etc.
 
-Pour chiffrer le coût de la conversion des livres électroniques des fonds, il faut catégoriser les collections, analyser les deltas puis trouver les outils qui permettront d'automatiser ce qui peut l'être. Ce travail en amont peut-être mutualisé afin d'éviter la multiplication des coûts. C'est le sens du projet <span lang="en">Accessible Backlist Europe Laboratory</span> (ABE Lab) porté par EDRLab en collaboration avec la <span lang="it">Fundazione LIA</span> et la <span lang="nl">Koninklijke Bibliotheek</span> pour apporter des réponses et permettre de chiffrer les solutions au niveau Européen en prenant en compte les différences entre les type d'oeuvres.
+L'outil libre <a href="https://github.com/readium/cli">Readium CLI</a>, enrichi dans le cadre du projet SOLIMAN, extrait ces informations de chaque fichier EPUB, quelle que soit sa version. Il déduit les fonctionnalités d'accessibilité présentes et donne le détail des images (dimensions, poids, empreintes). Les empreintes permettent de repérer les images répétées d'un titre à l'autre, comme les logos, qui peuvent être traitées une seule fois pour tout le fonds. Ces déductions ne rendent pas un fichier accessible, mais elles établissent un état des lieux fiable.
 
-C'est un projet de 18 mois dont les conclusions ont étés mises à disposition en juin 2024. Plusieurs ateliers et événements ont permis de communiquer les résultats.
+### Répartir le fonds en lots
 
-<h3 id="high-impacts">Actions simples à fort impact </h3>
+Les statistiques permettent de regrouper les titres qui ont des besoins semblables. Dans le fonds de FeniXX analysé par le projet SOLIMAN, par exemple&nbsp;:
 
-La mise en accessibilité totale de tous les livres du fonds reste une action complexe qui prendra du temps et restera inachevée si elle est considérée uniquement livre par livre. 
+* près de la moitié des fichiers contenait moins de trois images&nbsp;: une fois la structure et les métadonnées vérifiées, ces livres sont déjà lisibles par une synthèse vocale ou en braille&nbsp;;
+* un quart, avec peu d'images, pouvait être traité rapidement&nbsp;;
+* le dernier quart, avec beaucoup d'images, demandait un effort nettement plus important.
 
-Il existe cependant des possibilités pour traiter certains problèmes à grande échelle. La première consiste à donner des informations sur les fonctionnalités d'accessibilité. Des travaux dans ce sens ont étés initiés par De Marque en 2022, à partir de règles d'analyse et sont développés dans la cadre de la fondation Readium. Une liste des possible actions simples à fort impact a été présentée lors du Digital Publishing Summit 2024. 
+Chaque lot reçoit ensuite le traitement qui lui convient, en commençant par les titres les plus vendus ou les plus demandés.
+
+### Commencer par les actions à fort impact
+
+Certaines corrections peuvent être appliquées automatiquement ou en série à l'ensemble du fonds&nbsp;:
+
+* **ajouter des métadonnées d'accessibilité à tous les titres**, y compris ceux qui ne sont pas encore accessibles. Dans le fonds de FeniXX, 49&nbsp;% des fichiers n'en contenaient pas. Des métadonnées exactes indiquent aux lecteurs ce que le livre permet et ce qui lui manque&nbsp;; elles doivent aussi être transmises dans les notices ONIX (voir <a href="../pages/collecter.html">Renseigner</a>)&nbsp;;
+* **corriger les déclarations de langue**, indispensables pour que la synthèse vocale prononce correctement le texte&nbsp;;
+* **traiter les images répétées**&nbsp;: logos, ornements et images décoratives peuvent être marqués comme tels une fois pour toutes&nbsp;;
+* **identifier les en-têtes des tableaux**, pour qu'ils puissent être parcourus avec un lecteur d'écran.
+
+Les distributeurs peuvent aussi contribuer&nbsp;: De Marque utilise déjà Readium CLI pour enrichir les métadonnées de l'ensemble des fichiers qu'il distribue.
+
+### Remédier titre par titre, par ordre de priorité
+
+Les titres qui restent à traiter, souvent ceux qui comptent beaucoup d'images ou une mise en page complexe, demandent une remédiation plus approfondie&nbsp;: descriptions d'images, structure, navigation. Le projet ABELab a testé plusieurs <a href="https://www.abelab.eu/activities/tools/">outils de remédiation</a> et publié des recommandations pour leurs concepteurs.
+
+Les motifs d'exemption prévus par la loi (modification fondamentale, charge disproportionnée) s'apprécient livre par livre. Les campagnes de déclaration ouvertes à ce jour par l'Arcom portent sur les livres édités depuis le 28 juin 2025&nbsp;; pour les titres du fonds, renseignez-vous auprès de l'<a href="https://www.arcom.fr/nous-connaitre-nos-missions/garantir-le-pluralisme-et-la-cohesion-sociale/accessibilite-du-livre">Arcom</a>. Voir aussi <a href="../pages/loi.html">Ce que dit la loi</a>.
+
+### Vérifier le résultat
+
+Chaque fichier corrigé doit être contrôlé comme une nouveauté&nbsp;: EPUBCheck pour la validité du format, Ace by DAISY pour les tests automatiques, puis une vérification manuelle, par exemple avec la liste de contrôle Qualebook. Voir <a href="../pages/produire.html">Produire</a>.
+
+<h3 id="abelab"> <span lang="en">Accessible Backlist Ebooks Laboratory (ABELab)</span></h3>
+
+Le projet européen ABELab, porté par EDRLab avec la <span lang="it">Fondazione LIA</span> et la <span lang="nl">Koninklijke Bibliotheek</span>, a étudié pendant 18 mois comment chiffrer et organiser la mise en accessibilité des fonds de livres numériques en Europe. Ses conclusions, publiées en 2024, ont montré deux difficultés principales&nbsp;: l'hétérogénéité des fonds, qui oblige à les analyser pour les découper en lots, et le manque d'outils libres et de documentation pour automatiser ce qui peut l'être. Le projet SOLIMAN a ensuite mis ces constats en pratique.
+
+<h3 id="soliman">Le projet SOLIMAN</h3>
+
+Le projet SOLIMAN a appliqué cette méthode au fonds de FeniXX, qui réédite en numérique des livres du XX<sup>e</sup> siècle indisponibles. Il visait à rendre explicitement accessible environ la moitié du fonds et à doter l'autre moitié de métadonnées décrivant ce qui lui manque. Voir le <a href="./soliman">retour d'expérience du projet SOLIMAN</a>.
 
 </div>
 
@@ -42,29 +73,36 @@ Il existe cependant des possibilités pour traiter certains problèmes à grande
 
 <h2>Ressources</h2>
 
-<a href="../ressources/soliman" class="link color_orange">Retour d'expérience de l'analyse du corpus FeniXX (projet Soliman)</a>
+<a href="./soliman" class="link color_orange">Retour d'expérience de l'analyse du fonds FeniXX (projet SOLIMAN)</a>
 
-<a href="https://www.abelab.eu" class="link color_orange">Site du projet européen ABE Lab (en anglais)</a>
+<a href="https://github.com/readium/cli" class="link color_orange">Readium CLI, outil d'analyse des fichiers EPUB (en anglais)</a>
 
-<a href="opds://rawcdn.githack.com/ABELaboratory/publications/5bb58ce9826a9bdce35405e86bf3b243c11b75e3/public-deliverables/feeds/ABELab_deliverables.json
-" class="link color_orange">Charger le catalogue des livrables du projet ABELab (OPDS, en anglais)</a>
+<a href="https://blog.readium.org/accessibility-backlist-cli/" class="link color_orange"><span lang="en">Assessing the accessibility of your backlist with Readium CLI</span>, Readium, 2026 (en anglais)</a>
 
-<a href="https://www.abelab.eu/outcomes/deliverables/#final-public-report" class="link color_orange">Rapport public final du projet ABE Lab (en anglais)</a>
+<a href="https://www.abelab.eu" class="link color_orange">Site du projet européen ABELab (en anglais)</a>
 
-<a href="https://www.abelab.eu/outcomes/deliverables/#guidelines-for-remediation-tools-producers" class="link color_orange">Lignes directrices pour les producteurs d'outils (en anglais)</a>
+<a href="https://www.abelab.eu/outcomes/final_report/" class="link color_orange">Rapport public final du projet ABELab (en anglais)</a>
 
-<a href="https://www.abelab.eu/outcomes/deliverables/#report-on-backlist-data-and-gap-analysis" class="link color_orange">Rapport sur les données des fonds et analyse des manques (en anglais)</a>
+<a href="https://www.abelab.eu/outcomes/guidelines_tools/" class="link color_orange">Lignes directrices pour les producteurs d'outils de remédiation (en anglais)</a>
+
+<a href="https://www.abelab.eu/outcomes/backlist_data/" class="link color_orange">Rapport sur la composition des fonds (en anglais)</a>
+
+<a href="https://www.abelab.eu/outcomes/gap_analysis/" class="link color_orange">Analyse des écarts à combler (en anglais)</a>
 
 <a href="https://www.edrlab.org/events/digital-publishing-summit-2024/#1705884145875-dba73dea-4250" class="link color_orange">Vidéo de la présentation des résultats du projet ABELab (en anglais)</a>
 
-<h3>Outils de remédiation&#8239;:</h3>
+<h3>Outils de remédiation et de vérification&#8239;:</h3>
 
-<a href="https://www.abelab.eu/activities/tools/" class="link color_orange">Liste des outils de remédiation testés dans le cadre du projet ABELab (en anglais)</a>
+<a href="https://www.abelab.eu/activities/tools/" class="link color_orange">Outils de remédiation testés dans le cadre du projet ABELab (en anglais)</a>
 
-<a href="https://ec.europa.eu/eusurvey/runner/7355fb1b-91cf-c7dd-4b27-18f33ad87d04" class="link color_orange">Enquête sur les outils de remédiation (en anglais)</a>
+<a href="https://www.edrlab.org/events/digital-publishing-summit-2024/#1709112159380-98033590-4250" class="link color_orange">Vidéo de la présentation <span lang="en">High impact action items for your accessibility workflow</span> (en anglais)</a>
 
-<a href="https://ec.europa.eu/eusurvey/runner/7355fb1b-91cf-c7dd-4b27-18f33ad87d04" class="link color_orange">Vidéo de la présentation <span lang="en">High impact action items for your accessibility workflow</span> (en anglais)</a>
+<a href="https://daisy.org/activities/software/ace/" class="link color_orange">Ace by DAISY, vérification automatique de l'accessibilité des EPUB (en anglais)</a>
 
-<a href="https://github.com/readium/go-toolkit" class="link color_orange">Dépot Readium Go Toolkit (en anglais)</a>
+<a href="https://qualebook.edrlab.org/fr/" class="link color_orange">Qualebook, liste de contrôle qualité pour les livres numériques (SNE et EDRLab)</a>
+
+<a href="https://www.arcom.fr/nous-connaitre-nos-missions/garantir-le-pluralisme-et-la-cohesion-sociale/accessibilite-du-livre" class="link color_orange">Accessibilité du livre&#8239;: obligations, exemptions et questions fréquentes (Arcom)</a>
+
+<a href="../pages/faq.html" class="link color_orange">Questions fréquentes</a>
 
 </section>

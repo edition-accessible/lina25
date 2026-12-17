@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Concevoir
-date: 2025-08-18
+date: 2026-12-17
 subtitle: des contenus complets
 orientation: fournir des contenus permettant la production de livres numériques accessibles.
 audience: auteurs et éditeurs.
@@ -75,6 +75,10 @@ Consortium pour des livres accessibles (ABC)</a></li>
 <li><a href="https://inclusivepublishing.org/" class ="link color_orange" lang="en">Inclusive publishing <span lang="fr">(en anglais)</span></a></li>
 
 <li><a href="https://daisy.org/webinar-series/" class ="link color_orange">Webinaires du consortium Daisy <span lang="fr">(en anglais)</span></a></li>
+
+<li><a href="https://qualebook.edrlab.org/fr/" class ="link color_orange">Qualebook, liste de contrôle qualité pour les livres numériques (SNE et EDRLab)</a></li>
+
+<li><a href="https://thinkpub.eu/" class ="link color_orange"><span lang="en">ThinkPub</span>, formations pour les professionnels de l'édition (en anglais)</a></li>
 </ul>
 
 ### Alternatives aux images
@@ -85,7 +89,7 @@ Consortium pour des livres accessibles (ABC)</a></li>
 
 <li><a href="https://github.com/benetech/AccessibleImageSampleBook/blob/master/AccessibleImageSampleBookFrench/DIAGRAM_Image-Description-Guidelines_FR.epub?raw=true" class ="link color_orange"><cite>Comment décrire les images&#8239;?</cite> DIAGRAM Center&#8239;; NCAM&#8239;; Association BrailleNet (EPUB, 7.7 Mo) </a></li>
 
-<li class="color_orange"><a href="http://diagramcenter.org/" class ="link color_orange" lang="en">Diagram Center <span lang="fr">(en anglais)</span></a></li>
+<li class="color_orange"><a href="https://www.wgbh.org/ncam-resources/2026-08-19/image-description-guidelines" class ="link color_orange" lang="en">Image Description Guidelines, DIAGRAM Center &amp; NCAM <span lang="fr">(en anglais)</span></a></li>
 
 <li class="color_orange"><a href="https://poet.diagramcenter.org/" class ="link color_orange" lang="en">Poet training tool <span lang="fr">(en anglais)</span></a></li>
 

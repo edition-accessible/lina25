@@ -231,7 +231,13 @@ span {
 #dropdown_button > nav {
   visibility: collapse;
   position: absolute;
-  top: 200px;
+  --menu-top: 200px;
+  top: var(--menu-top);
+  max-height: calc(100vh - var(--menu-top));
+  max-height: calc(100dvh - var(--menu-top));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  box-sizing: border-box;
   right: 0;
   background-color: white;
   text-align: center;
@@ -261,7 +267,7 @@ span {
 }
 @media screen and (max-width: 576px) {
   #dropdown_button > nav {
-    top: 150px;
+    --menu-top: 150px;
   }
 }
 @media screen and (max-width: 500px) {
@@ -617,6 +623,7 @@ footer ul a:hover span {
 .aspects .tab img,
 .aspects .tab svg {
   width: 50px;
+  height: 50px;
   padding-top: 25%;
   padding-bottom: 10%;
 }
@@ -1161,4 +1168,73 @@ img {
 
 .fa-align-left {
   transform: translateX(18px);
-}/*# sourceMappingURL=main.css.map */
+}
+
+/* Sous-entrée du menu mobile (voir layouts/_navigation.scss) */
+#dropdown_button .dropdown_sous {
+  padding-left: 1.5em;
+  margin: 0;
+}
+#dropdown_button .dropdown_sous li {
+  list-style: none;
+}
+/* Glossaire (voir pages/_pages.scss) */
+.glossaire dt {
+  font-weight: 700;
+  color: #5c64b4;
+  margin-top: 1.5em;
+}
+.glossaire dd {
+  margin: 0.4em 0 0 0;
+}
+
+.glossaire_lettres {
+  font-weight: 700;
+}
+.glossaire_lettres a {
+  padding: 0 0.2em;
+}
+
+/* Bandeau « À la une » (voir layouts/_navigation.scss et _data/alaune.yml) */
+.alaune {
+  background-color: #5c64b4;
+  color: white;
+  padding: 12px 5%;
+}
+.alaune p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.5;
+  color: white;
+}
+.alaune span {
+  color: white;
+}
+.alaune .alaune_titre {
+  display: inline-block;
+  margin-right: 0.6em;
+  padding: 0 0.5em;
+  border: 1px solid white;
+  border-radius: 3px;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.alaune a {
+  color: white;
+  font-weight: 700;
+  text-decoration: underline;
+  margin-left: 0.3em;
+}
+.alaune a:hover, .alaune a:focus-visible {
+  text-decoration-thickness: 3px;
+  outline: 2px solid white;
+  outline-offset: 2px;
+}
+
+/* Sauts vers une ancre : compense l'en-tête collant (voir base/_base.scss) */
+[id] {
+  scroll-margin-top: 220px;
+}
+/*# sourceMappingURL=main.css.map */

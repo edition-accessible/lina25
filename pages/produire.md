@@ -1,8 +1,9 @@
 ---
 layout: page
-title: Produire
-date:  2025-08-18
-subtitle: des structures sémantiques riches
+title: Produire & corriger
+banner: Produire
+date:  2026-12-17
+subtitle: un titre et des collections
 orientation: assurer la qualité des fichiers produits et leur conformité avec les exigences de la directive européenne.
 audience: services de production et prestataires techniques des éditeurs
 previous: ./concevoir.html
@@ -66,7 +67,7 @@ epubtest.org donne une visibilité sur la prise en charge des fonctionnalités d
 
 La classe schema.org CreativeWork comprend un ensemble de propriétés utilisées pour identifier les qualités d'accessibilité d'une publication. Ces métadonnées doivent être incluses dans le paquet OPF du fichier EPUB. Le document <cite>Schema.org Accessibility Properties for Discoverability Vocabulary</cite> apporte des précisions et des exemples.
 
-Les métadonnées obligatoires sont <span lang="en">**accessMode**, **accessModeSufficient**, **accessibilityFeature**</span> et <span lang="en">**accessibilityHazard**. **accessibilitySummary**</span> est fortement recommandé. Le nom de ce dernier est trompeur. Il ne s'agit pas d'un résumé complet, mais d'un complément d'information, d'une clarification et d'une amélioration des autres métadonnées d'accessibilité. Lors de la création du résumé d'accessibilité, il faut partir du principe que les autres métadonnées d'accessibilité ont déjà été présentées et que le résumé d'accessibilité sert à améliorer ces métadonnées. Si la publication présente des caractéristiques ou des lacunes qui ne sont pas exprimées dans les autres métadonnées d'accessibilité, le résumé d'accessibilité est l'endroit approprié pour inclure ces informations. Un guide de rédaction de ce résumé est en cours d'élaboration au sein du groupe des éditeurs du W3C.
+Les métadonnées obligatoires sont <span lang="en">**accessMode**, **accessModeSufficient**, **accessibilityFeature**</span> et <span lang="en">**accessibilityHazard**. **accessibilitySummary**</span> est fortement recommandé. Le nom de ce dernier est trompeur. Il ne s'agit pas d'un résumé complet, mais d'un complément d'information, d'une clarification et d'une amélioration des autres métadonnées d'accessibilité. Lors de la création du résumé d'accessibilité, il faut partir du principe que les autres métadonnées d'accessibilité ont déjà été présentées et que le résumé d'accessibilité sert à améliorer ces métadonnées. Si la publication présente des caractéristiques ou des lacunes qui ne sont pas exprimées dans les autres métadonnées d'accessibilité, le résumé d'accessibilité est l'endroit approprié pour inclure ces informations. Un guide de rédaction de ce résumé est publié par le groupe communautaire des éditeurs du W3C.
 
 
 ### Le cas des EPUB Fixed Layout et des PDF
@@ -75,7 +76,22 @@ La directive Européenne exige que le livre numérique utilise _une police de ca
 
 Cette exigence est remplie par le format EPUB redistribuable puisqu'il permet à l'utilisateur de modifier la police, la taille et les espacements. Ce n'est pas le cas des formats fixes tels que l'EPUB Fixed-Layout ou le PDF.
 
-Dans ce cas, il est recommandé de prévoir une version accessible de l'ouvrage au format EPUB redistribuable. Un groupe de travail du W3C dédié à la question de l'accessibilité du Fixed Layout travaille actuellement sur l'élaboration de techniques pour surmonter les difficultés inhérentes au format.
+Dans ce cas, il est recommandé de prévoir une version accessible de l'ouvrage au format EPUB redistribuable. Le W3C a publié en avril 2026 une note sur les difficultés propres au Fixed Layout et les bonnes pratiques pour les limiter&#8239;; un document de techniques est en cours de rédaction.
+
+Le format fixe n'est pas interdit, mais un livre numérique doit respecter l'ensemble des exigences d'accessibilité pour être considéré comme accessible. Si ce n'est pas possible, l'éditeur doit évaluer puis déclarer une exemption auprès de l'ARCOM, titre par titre. Les conditions et le calendrier sont présentés dans la page <a href="./loi.html#declarer-une-exemption">Ce que dit la loi</a>.
+
+### Traiter le fonds
+
+Les livres numériques édités avant le 28 juin 2025 et toujours commercialisés doivent être rendus accessibles **au plus tard le 28 juin 2030**. Pour la plupart des éditeurs, c'est le principal chantier des années à venir.
+
+Un fonds se traite mieux par lots que titre par titre&nbsp;:
+
+1. analyser les fichiers pour mesurer ce qu'ils contiennent (métadonnées, images, tableaux, langues), par exemple avec l'outil libre Readium CLI&nbsp;;
+2. répartir le fonds en lots de titres aux besoins semblables&nbsp;;
+3. appliquer à tout le fonds les corrections à fort impact, à commencer par des métadonnées d'accessibilité exactes&nbsp;;
+4. corriger les titres restants un par un, par ordre de priorité, et vérifier chaque fichier.
+
+<a href="../ressources/traiter" class="link color_orange" target="_self">Lire la démarche détaillée pour traiter le fonds</a>
 
 </div>
 
@@ -84,7 +100,7 @@ Dans ce cas, il est recommandé de prévoir une version accessible de l'ouvrage 
 <h2>Ressources</h2>
 <ul>
 <li>
-<a href="https://w3c.github.io/publ-a11y/" class="link color_orange"><span lang="en">Publishing Community Group</span></a>
+<a href="https://w3c-cg.github.io/publ-a11y/" class="link color_orange"><span lang="en">Publishing Community Group</span></a>
 </li>
 <li>
   <a href="https://edition-accessible.github.io/ePubAccessibleCharteSNE/charte.html#charte-1-1" class="link color_orange">Charte technique pour la production d’EPUBs “textuels” nativement accessibles (SNE)</a>
@@ -95,10 +111,16 @@ Dans ce cas, il est recommandé de prévoir une version accessible de l'ouvrage 
   <a href="https://www.oreilly.com/library/view/accessible-epub-3/9781449329297/" class="link color_orange">Accessible EPUB 3, by Matt Garrish <span lang="fr">(en anglais, ebook publié par O’Reilly, téléchargement gratuit)</span></a>
 </li>
 <li>
-  <a href="https://w3c.github.io/epub-specs/epub33/fxl-a11y/" class="link color_orange">EPUB Fixed Layout Accessibility <span lang="fr">(en anglais, travaux en cours sur l'accessibilité des formats EPUB Fixed Layout)</span></a>
+  <a href="https://www.w3.org/TR/epub-fxl-a11y/" class="link color_orange" lang="en">EPUB Accessibility - Fixed Layout Challenges and Best Practices <span lang="fr">(en anglais, note du W3C, avril 2026)</span></a>
 </li>
 <li>
-  <a href="../ressources/traiter" class="link color_orange" target="_self">Traiter le fond, éviter la disparition d’un grand nombre de livres numériques</a>
+  <a href="https://w3c.github.io/epub-specs/wg-notes/fxl-a11y-tech/" class="link color_orange" lang="en">EPUB Accessibility - Fixed Layout Techniques <span lang="fr">(en anglais, en cours de rédaction)</span></a>
+</li>
+<li>
+  <a href="https://qualebook.edrlab.org/fr/" class="link color_orange">Qualebook, liste de contrôle qualité pour les livres numériques (SNE et EDRLab)</a>
+</li>
+<li>
+  <a href="../ressources/traiter" class="link color_orange" target="_self">Traiter le fonds, éviter la disparition d’un grand nombre de livres numériques</a>
 </li>
 <li>
   <a href="../ressources/soliman" class="link color_orange">Retour d'expérience de l'analyse du corpus FeniXX (projet Soliman)</a>
@@ -111,13 +133,21 @@ Dans ce cas, il est recommandé de prévoir une version accessible de l'ouvrage 
 <li>
 <a href="http://www.edrlab.org/public/sne/TAE_HTML_V3/Techniques_d_Accessibilite_EPUB%201.0.htm" class="link color_orange">Techniques d’Accessibilité EPUB 1.0</a></li>
 <li>
-<a href="https://www.w3.org/Submission/epub-a11y/" class="link color_orange">EPUB Accessibility 1.0 <span lang="fr">(en anglais, version stable)</span></a></li>
+<a href="https://www.w3.org/Submission/epub-a11y/" class="link color_orange">EPUB Accessibility 1.0 <span lang="fr">(en anglais, première version)</span></a></li>
 <li>
-<a href="https://idpf.org/epub/a11y/techniques/" class="link color_orange">EPUB Accessibility Techniques 1.0 <span lang="fr">(en anglais, version stable)</span></a></li>
+<a href="https://idpf.org/epub/a11y/techniques/" class="link color_orange">EPUB Accessibility Techniques 1.0 <span lang="fr">(en anglais, première version)</span></a></li>
 <li>
-<a href="https://www.w3.org/TR/epub-a11y-11/" class="link color_orange">EPUB Accessibility 1.1 <span lang="fr">(en anglais, version en cours de validation)</span></a></li>
+<a href="https://www.w3.org/TR/epub-a11y-11/" class="link color_orange">EPUB Accessibility 1.1 <span lang="fr">(en anglais, version stable, recommandation du W3C)</span></a></li>
 <li>
-<a href="https://www.w3.org/TR/epub-a11y-tech-11/" class="link color_orange">EPUB Accessibility Techniques 1.1 <span lang="fr">(en anglais, version en cours de validation)</span></a></li>
+<a href="https://www.w3.org/TR/epub-a11y-tech-11/" class="link color_orange">EPUB Accessibility Techniques 1.1 <span lang="fr">(en anglais, version stable)</span></a></li>
+<li>
+<a href="https://www.w3.org/TR/epub-a11y-12/" class="link color_orange">EPUB Accessibility 1.2 <span lang="fr">(en anglais, version en cours de validation)</span></a></li>
+<li>
+<a href="https://www.w3.org/TR/epub-a11y-tech-12/" class="link color_orange">EPUB Accessibility Techniques 1.2 <span lang="fr">(en anglais, accompagne la version 1.2)</span></a></li>
+<li>
+<a href="https://www.w3.org/TR/epub-a11y-explain-12/" class="link color_orange">EPUB Accessibility 1.2 Explainer <span lang="fr">(en anglais, présentation de la version 1.2)</span></a></li>
+<li>
+<a href="https://www.w3.org/TR/epub-34/" class="link color_orange">EPUB 3.4 <span lang="fr">(en anglais, version en cours de validation)</span></a></li>
 <li>
 <span lang="en"><a href="https://www.w3.org/TR/epub-ssv/" class="link color_orange">EPUB 3 Structural Semantics Vocabulary 1.1 <span lang="fr">(en anglais)</span></a></span></li>
 <li>
@@ -125,7 +155,7 @@ Dans ce cas, il est recommandé de prévoir une version accessible de l'ouvrage 
 <li>
 <a href="https://www.w3.org/TR/2024/REC-WCAG22-20241212/" class="link color_orange">Web Content Accessibility Guidelines (WCAG) 2.2 <span lang="fr">(en anglais)</span></a></li>
 <li>
-<a href="https://www.w3.org/Translations/WCAG21-fr/" class="link color_orange">Règles pour l’accessibilité des contenus Web (WCAG) 2.1 <span lang="fr">(en anglais, applicables aux pages Web qui constituent les ressources des fichiers EPUB 3)</span></a></li>
+<a href="https://www.w3.org/Translations/WCAG21-fr/" class="link color_orange">Règles pour l’accessibilité des contenus Web (WCAG) 2.1 <span lang="fr">(en français, applicables aux pages Web qui constituent les ressources des fichiers EPUB 3)</span></a></li>
 <li>
 <a href="https://www.w3.org/WAI/ARIA/apg/" class="link color_orange">ARIA Authoring Practices Guide <span lang="fr">(en anglais, applicables aux pages Web qui constituent les ressources des fichiers EPUB 3)</span></a>
 </li>
@@ -174,8 +204,12 @@ Dans ce cas, il est recommandé de prévoir une version accessible de l'ouvrage 
 </li>
 
 <li>
-<span lang="en"><a href="https://w3c.github.io/publ-a11y/epub-a11y-meta-guide/1.0/draft/index.html" class="link color_orange">
-Expressing Accessibility Metadata in the EPUB Package Document - draft <span lang="fr">(en anglais)</span></a></span></li>
+<span lang="en"><a href="https://w3c-cg.github.io/publ-a11y/package-metadata-authoring-guide/latest/" class="link color_orange">
+Expressing Accessibility Metadata in the EPUB Package Document <span lang="fr">(en anglais)</span></a></span></li>
+
+<li>
+<span lang="en"><a href="https://www.w3.org/publishing/a11y/schema-a11y-summary/" class="link color_orange">
+Accessibility Summary Authoring Guidelines for EPUB Publications <span lang="fr">(en anglais, guide de rédaction du résumé d'accessibilité)</span></a></span></li>
 
 </ul>
 

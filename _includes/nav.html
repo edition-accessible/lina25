@@ -20,6 +20,11 @@
                 >Ce que vous devez savoir</a
             >
         </li>
+        <li>
+            <a href='{{ "/pages/faq.html" | relative_url }}' target="_self"
+                >Questions fréquentes</a
+            >
+        </li>
     </ul>
     <div id="dropdown_button">
         <button
@@ -65,28 +70,37 @@
                         <a
                             href='{{ "/pages/produire.html" | relative_url }}'
                             target="_self"
-                            >Produire des structures sémantiques riches</a
+                            >Produire & corriger un titre et des collections</a
                         >
-                    </li>
-                    <li>
-                        <a
-                            href='{{ "/pages/traiter.html" | relative_url }}'
-                            target="_self"
-                            >Traiter le fonds</a
-                        >
+                        <ul class="dropdown_sous">
+                            <li>
+                                <a
+                                    href='{{ "/ressources/traiter" | relative_url }}'
+                                    target="_self"
+                                    >Traiter le fonds</a
+                                >
+                            </li>
+                        </ul>
                     </li>
                     <li>
                         <a
                             href='{{ "/pages/collecter.html" | relative_url }}'
                             target="_self"
-                            >Collecter & référencer des informations précises</a
+                            >Renseigner & référencer des informations précises</a
                         >
                     </li>
                     <li>
                         <a
                             href='{{ "/pages/diffuser.html" | relative_url }}'
                             target="_self"
-                            >Diffuser & distribuer au plus près des besoins</a
+                            >Informer & conseiller au plus près des besoins</a
+                        >
+                    </li>
+                    <li>
+                        <a
+                            href='{{ "/pages/distribuer.html" | relative_url }}'
+                            target="_self"
+                            >Distribuer par la vente ou le prêt</a
                         >
                     </li>
                     <li>
@@ -111,6 +125,13 @@
                         >
                     </li>
                 </ul>
+                <li>
+                    <a
+                        href='{{ "/pages/faq.html" | relative_url }}'
+                        target="_self"
+                        >Questions fréquentes</a
+                    >
+                </li>
             </ul>
         </nav>
     </div>
@@ -118,7 +139,7 @@
 
 <script>
     const btn = document.getElementById("dropdown_button");
-    const buttonElement = document.querySelector("button");
+    const buttonElement = btn.querySelector("button");
 
     btn.addEventListener("click", function () {
         this.classList.toggle("button-open");
@@ -136,16 +157,16 @@
         if (window.pageYOffset > 1) {
             nav.style.height = "75px";
             logo.style.width = "300px";
-            navdpdn.style.top = "75px";
+            navdpdn.style.setProperty("--menu-top", "75px");
         } else if (window.pageYOffset < 1) {
             nav.style.height = "200px";
             logo.style.width = "400px";
-            navdpdn.style.top = "200px";
+            navdpdn.style.setProperty("--menu-top", "200px");
         } else {
             logo.style.width = "400px";
             if (window.screen.width < 1300) {
                 let navdpdn = document.getElementById("nav_dpdn");
-                navdpdn.style.top = "200px";
+                navdpdn.style.setProperty("--menu-top", "200px");
                 nav.style.height = "150px";
             } else {
                 nav.style.height = "200px";
@@ -153,3 +174,5 @@
         }
     };
 </script>
+
+{%- include alaune.html -%}

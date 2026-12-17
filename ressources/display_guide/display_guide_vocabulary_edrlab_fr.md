@@ -2,20 +2,20 @@
 layout: document
 date: 2025-08-18
 title: "Vocabulaire recommandé pour l'affichage des informations d'accessibilité"
-previous: ../pages/diffuser.html
+previous: ../../pages/diffuser.html
 titlePrev: Informer
 draft: false
 ---
 
 Cette page présente, pour information, le vocabulaire en français proposé pour l'affichage des informations d'accessibilité. 
 
-La méthode pour déterminer quelles valeurs déclenchent un affichage déterminée est décrite par le document du W3C <a href="https://www.w3.org/publishing/a11y/metadata-display-guide/guidelines/" target="_self" lang="en">Accessibility Metadata Display Guide for Digital Publications 2.0 </a>(en anglais) et détaillée par les documents techniques &nbsp;:
+La méthode pour déterminer quelles valeurs déclenchent un affichage déterminée est décrite par le document du W3C <a href="https://www.w3.org/publishing/a11y/metadata-display-guide/guidelines/" target="_self" lang="en">Accessibility Metadata Display Guide for Digital Publications 2.1</a> (en anglais) et détaillée par les documents techniques &nbsp;:
 <ul>
 				<li>
-					<p><a href="https://www.w3.org/publishing/a11y/metadata-display-guide/techniques/epub/" spellcheck="false" lang="en">Display Techniques for EPUB Accessibility Metadata 2.0</a> (en anglais)</p>
+					<p><a href="https://www.w3.org/publishing/a11y/metadata-display-guide/techniques/epub/" spellcheck="false" lang="en">Display Techniques for EPUB Accessibility Metadata 2.1</a> (en anglais)</p>
 				</li>
 				<li>
-					<p><a href="https://www.w3.org/publishing/a11y/metadata-display-guide/techniques/onix/" lang="en">Display Techniques for ONIX Accessibility Metadata 2.0</a> (en anglais)</p>
+					<p><a href="https://www.w3.org/publishing/a11y/metadata-display-guide/techniques/onix/" lang="en">Display Techniques for ONIX Accessibility Metadata 2.1</a> (en anglais)</p>
 				</li>
 			</ul>
 
@@ -23,7 +23,7 @@ Pour les besoins des développeurs, le vocabulaire présenté ici, ainsi que les
 
  <section hidden="hidden">
  <select id="json-source-select">
- <option value="https://w3c.github.io/publ-a11y-display-guide-localizations/lang/fr-FR/display_guide_vocabulary_edrlab.json">EDRLab fr-FR</option>
+ <option value="https://w3c-cg.github.io/publ-a11y-display-guide-localizations/lang/fr-FR/display_guide_vocabulary_edrlab.json">EDRLab fr-FR</option>
  </select>
  </section>
  <section id="tables-container"></section>
