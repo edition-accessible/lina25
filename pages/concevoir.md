@@ -85,7 +85,7 @@ Consortium pour des livres accessibles (ABC)</a></li>
 
 <li><a href="https://github.com/benetech/AccessibleImageSampleBook/blob/master/AccessibleImageSampleBookFrench/DIAGRAM_Image-Description-Guidelines_FR.epub?raw=true" class ="link color_orange"><cite>Comment décrire les images&#8239;?</cite> DIAGRAM Center&#8239;; NCAM&#8239;; Association BrailleNet (EPUB, 7.7 Mo) </a></li>
 
-<li class="color_orange"><a href="http://diagramcenter.org/" class ="link color_orange" lang="en">Diagram Center <span lang="fr">(en anglais)</span></a></li>
+<li class="color_orange"><a href="https://www.wgbh.org/ncam-resources/2026-08-19/image-description-guidelines" class ="link color_orange" lang="en">Image Description Guidelines, DIAGRAM Center &amp; NCAM <span lang="fr">(en anglais)</span></a></li>
 
 <li class="color_orange"><a href="https://poet.diagramcenter.org/" class ="link color_orange" lang="en">Poet training tool <span lang="fr">(en anglais)</span></a></li>
 
