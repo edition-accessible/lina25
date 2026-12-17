@@ -1,6 +1,7 @@
 ---
 layout: home
 title: Accueil
+description: "Toutes les ressources pour concevoir, produire, décrire, diffuser et lire des livres numériques accessibles : fiches par métier, textes de loi et guides."
 ---
 
 <div id="savoirs" class="section1">

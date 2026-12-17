@@ -11,6 +11,7 @@ previous: ./lire.html
 next: ../index.html
 titleNext: Accueil
 titlePrev: Lire
+description: "Directive européenne, loi et décrets français : ce que la réglementation impose aux métiers du livre numérique, exemptions comprises."
 ---
 
 <div markdown="1" id="principes">
@@ -39,7 +40,7 @@ spécialisés<sup id="fnref:5" role="doc-noteref"><a href="#fn:5" class="footnot
 
   <p>Un décret et un arrêté d’application, en date du 14 août 2023, et relatifs à l’accessibilité aux personnes handicapées des livres numériques et logiciels nécessaires à leur utilisation, ont parachevé la transposition de la directive 2019/882 dans le droit interne français. Ces deux textes détaillent les exigences spécifiques relatives aux livres numériques nativement accessibles ainsi que les exemptions possibles pour l’ensemble des opérateurs économiques de la chaîne du livre numérique, incluant les éditeurs, ainsi que les distributeurs, diffuseurs et détaillants restituant les fichiers et leurs métadonnées (en vertu de l’article 2 du décret d’application).</p>
 
-  <p>Les exigences d’accessibilité sont en vigueur depuis le 28 juin 2025 pour les livres numériques édités à compter de cette date. Le cas échéant, les éditeurs doivent réaliser une évaluation pour justifier, auprès de l’ARCOM, d’une exemption pour modification fondamentale ou charge disproportionnée. Les livres numériques édités avant le 28 juin 2025 et toujours disponibles sur le marché ne devront répondre aux exigences d’accessibilité qu’à compter du 28 juin 2030, ce qui laisse aux éditeurs un délai supplémentaire de cinq ans pour la remédiation de leurs catalogues.</p>
+  <p>Les exigences d’accessibilité sont en vigueur depuis le 28 juin 2025 pour les livres numériques édités à compter de cette date. Le cas échéant, les éditeurs doivent réaliser une évaluation pour justifier, auprès de l’<abbr title="Autorité de régulation de la communication audiovisuelle et numérique">ARCOM</abbr>, d’une exemption pour modification fondamentale ou charge disproportionnée. Les livres numériques édités avant le 28 juin 2025 et toujours disponibles sur le marché ne devront répondre aux exigences d’accessibilité qu’à compter du 28 juin 2030, ce qui laisse aux éditeurs un délai supplémentaire de cinq ans pour la remédiation de leurs catalogues.</p>
 
 <h3 id="autorit-en-charge-du-contrle">Autorité en charge du contrôle </h3>
 
@@ -113,7 +114,7 @@ de l’<a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI00004397
 Ce dispositif permet à des organismes habilités d’adapter toute œuvre de l’esprit protégée par le droit d’auteur pour répondre aux besoins d’accessibilité d’une personne en situation de handicap, sans avoir ni à demander l’autorisation des titulaires de droits, ni à les rémunérer.</p>
 
 <p>Plus d’informations sur ce dispositif sont disponibles sur <a href="https://www.culture.gouv.fr/thematiques/livre-et-lecture/le-livre-et-la-lecture-en-france2/accessibilite-du-livre-et-de-la-lecture2/l-acces-aux-livres-pour-les-personnes-en-situation-de-handicap">le site</a>
-du ministère de la culture. Les obligations des éditeurs liées à la plateforme PLATON de la BnF sont présentées sur <a href="https://www.arcom.fr/nous-connaitre-nos-missions/garantir-le-pluralisme-et-la-cohesion-sociale/accessibilite-du-livre">le site de l’ARCOM</a>.</p>
+du ministère de la culture. Les obligations des éditeurs liées à la plateforme <abbr title="plateforme sécurisée de transfert des ouvrages numériques aux organismes habilités">PLATON</abbr> de la <abbr title="Bibliothèque nationale de France">BnF</abbr> sont présentées sur <a href="https://www.arcom.fr/nous-connaitre-nos-missions/garantir-le-pluralisme-et-la-cohesion-sociale/accessibilite-du-livre">le site de l’ARCOM</a>.</p>
 
 <hr/>
 <section>

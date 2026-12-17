@@ -5,6 +5,7 @@ subtitle: des termes et sigles de l'accessibilité du livre numérique
 date: 2026-12-17
 previous: ../index.html
 titlePrev: Accueil
+description: "Définitions courtes des termes, sigles et acteurs de l'accessibilité du livre numérique : EPUB, ONIX, WCAG, DAISY, exemption, etc."
 ---
 
 <p>Ce glossaire définit les termes techniques, les sigles et les acteurs cités sur ce site. Les définitions sont volontairement courtes&nbsp;: chacune renvoie, quand c'est utile, à la page du site qui traite le sujet en détail.</p>
@@ -21,16 +22,16 @@ titlePrev: Accueil
 <dt id="accessibilite-native">Accessibilité native</dt>
 <dd>Un livre est nativement accessible lorsqu'il est conçu et produit dès l'origine pour être lu par tous, y compris avec des technologies d'assistance. Elle se distingue de l'adaptation, réalisée après coup pour une personne ou un public donné. Voir <a href="../ressources/accessibile_adapte">Édition accessible et adaptée</a>.</dd>
 
-<dt id="ace"><span lang="en">Ace by DAISY</span></dt>
-<dd>Outil gratuit du consortium DAISY qui vérifie automatiquement une partie des exigences d'accessibilité d'un fichier EPUB et produit un rapport. Il ne remplace pas une vérification humaine&nbsp;: certaines exigences, comme la pertinence des descriptions d'images, ne peuvent pas être testées automatiquement. Voir <a href="./produire.html">Produire</a>.</dd>
+<dt id="ace"><span lang="en">Ace by <abbr title="système d'information numérique accessible (Digital Accessible Information System)" lang="fr">DAISY</abbr></span></dt>
+<dd>Outil gratuit du consortium DAISY qui vérifie automatiquement une partie des exigences d'accessibilité d'un fichier <abbr title="format de publication numérique (electronic publication)">EPUB</abbr> et produit un rapport. Il ne remplace pas une vérification humaine&nbsp;: certaines exigences, comme la pertinence des descriptions d'images, ne peuvent pas être testées automatiquement. Voir <a href="./produire.html">Produire</a>.</dd>
 
 <dt id="acte-europeen-accessibilite">Acte européen d'accessibilité (<abbr lang="en">EAA</abbr>)</dt>
-<dd>Nom courant de la <a href="#directive-2019-882">directive (UE) 2019/882</a>, en anglais <span lang="en">European Accessibility Act</span>.</dd>
+<dd>Nom courant de la <a href="#directive-2019-882">directive (<abbr title="Union européenne">UE</abbr>) 2019/882</a>, en anglais <span lang="en">European Accessibility Act</span>.</dd>
 
 <dt id="afficheur-braille">Afficheur braille</dt>
 <dd>Appareil, aussi appelé plage braille, qui affiche une ligne de texte en braille à l'aide de picots qui se lèvent et s'abaissent. Il fonctionne avec un <a href="#lecteur-ecran">lecteur d'écran</a>.</dd>
 
-<dt id="arcom">Arcom</dt>
+<dt id="arcom"><abbr title="Autorité de régulation de la communication audiovisuelle et numérique">Arcom</abbr></dt>
 <dd>Autorité de régulation de la communication audiovisuelle et numérique. Elle contrôle le respect des obligations d'accessibilité des livres numériques et des logiciels de lecture, reçoit les déclarations d'<a href="#exemption">exemption</a> et les signalements des lecteurs. Voir <a href="./loi.html">Ce que dit la loi</a>.</dd>
 </dl>
 
@@ -48,7 +49,7 @@ titlePrev: Accueil
 
 <dl>
 <dt id="daisy">DAISY</dt>
-<dd>Consortium international qui développe des normes et des outils pour la lecture accessible (<a href="#ace">Ace</a>, <a href="#smart">SMART</a>, base de connaissances). DAISY est aussi le nom d'un ancien format de livre audio structuré, que certaines applications de lecture savent encore ouvrir.</dd>
+<dd>Consortium international qui développe des normes et des outils pour la lecture accessible (<a href="#ace">Ace</a>, <a href="#smart"><abbr title="outil de vérification manuelle (Simple Manual Accessibility Reporting Tool)">SMART</abbr></a>, base de connaissances). DAISY est aussi le nom d'un ancien format de livre audio structuré, que certaines applications de lecture savent encore ouvrir.</dd>
 
 <dt id="description-image">Description d'image</dt>
 <dd>Texte qui transmet l'information portée par une image à une personne qui ne la voit pas. La <a href="#texte-alternatif">description courte</a> tient en une ou deux phrases&nbsp;; une description longue, ou étendue, détaille les images complexes comme les graphiques ou les schémas. Voir <a href="./concevoir.html">Concevoir</a>.</dd>
@@ -59,24 +60,24 @@ titlePrev: Accueil
 <dt id="distributeur">Distributeur, diffuseur, détaillant</dt>
 <dd>Opérateurs de la chaîne du livre numérique situés entre l'éditeur et le lecteur. Le distributeur et le diffuseur transmettent les fichiers et leurs métadonnées aux points de vente&nbsp;; le détaillant (librairie en ligne, plateforme) les vend ou les prête. Aucun ne doit dégrader les fonctionnalités d'accessibilité ni les <a href="#metadonnees-accessibilite">métadonnées d'accessibilité</a>. Voir <a href="./distribuer.html">Distribuer</a>.</dd>
 
-<dt id="drm">DRM, mesure technique de protection (MTP)</dt>
-<dd>Dispositif qui limite la copie et le partage d'un fichier. La loi impose que ces mesures ne bloquent pas les fonctionnalités d'accessibilité, par exemple la lecture par un <a href="#lecteur-ecran">lecteur d'écran</a>. Voir aussi <a href="#lcp">LCP</a>.</dd>
+<dt id="drm"><abbr title="mesures techniques de protection (Digital Rights Management)">DRM</abbr>, mesure technique de protection (MTP)</dt>
+<dd>Dispositif qui limite la copie et le partage d'un fichier. La loi impose que ces mesures ne bloquent pas les fonctionnalités d'accessibilité, par exemple la lecture par un <a href="#lecteur-ecran">lecteur d'écran</a>. Voir aussi <a href="#lcp"><abbr title="protection des contenus sous licence (Licensed Content Protection)">LCP</abbr></a>.</dd>
 </dl>
 
 <h2 id="lettre-e">E</h2>
 
 <dl>
-<dt id="edrlab">EDRLab</dt>
+<dt id="edrlab"><abbr title="laboratoire européen de la lecture numérique (European Digital Reading Lab)">EDRLab</abbr></dt>
 <dd><span lang="en">European Digital Reading Lab</span>, laboratoire européen de la lecture numérique, basé à Paris. Il développe l'application <a href="#thorium">Thorium Reader</a>, la protection <a href="#lcp">LCP</a> et les outils <a href="#readium">Readium</a>, et réalise ce site.</dd>
 
 <dt id="editeur-onix">EDItEUR</dt>
-<dd>Organisation internationale qui maintient la norme <a href="#onix">ONIX</a> et ses listes de codes, dont la <a href="#liste-196">liste 196</a>.</dd>
+<dd>Organisation internationale qui maintient la norme <a href="#onix"><abbr title="norme d'échange d'informations sur les livres (Online Information Exchange)">ONIX</abbr></a> et ses listes de codes, dont la <a href="#liste-196">liste 196</a>.</dd>
 
 <dt id="epub">EPUB</dt>
-<dd>Format ouvert de livre numérique, fondé sur les technologies du Web (HTML, CSS). La version actuelle, EPUB 3, permet de produire des livres nativement accessibles. Un fichier EPUB peut être <a href="#redistribuable">redistribuable</a> ou à <a href="#fxl">mise en page fixe</a>.</dd>
+<dd>Format ouvert de livre numérique, fondé sur les technologies du Web (<abbr title="langage de balisage des pages Web (HyperText Markup Language)">HTML</abbr>, <abbr title="feuilles de style en cascade (Cascading Style Sheets)">CSS</abbr>). La version actuelle, EPUB 3, permet de produire des livres nativement accessibles. Un fichier EPUB peut être <a href="#redistribuable">redistribuable</a> ou à <a href="#fxl">mise en page fixe</a>.</dd>
 
 <dt id="epub-accessibility">EPUB Accessibility</dt>
-<dd>Norme du <a href="#w3c">W3C</a> qui définit à quelles conditions un fichier EPUB est accessible et quelles <a href="#metadonnees-accessibilite">métadonnées d'accessibilité</a> il doit contenir. La version 1.1 est la référence actuelle&nbsp;; elle s'appuie sur les <a href="#wcag">WCAG</a>. Une version 1.2 est en préparation. Voir <a href="./produire.html">Produire</a>.</dd>
+<dd>Norme du <a href="#w3c"><abbr title="consortium qui élabore les normes du Web (World Wide Web Consortium)">W3C</abbr></a> qui définit à quelles conditions un fichier EPUB est accessible et quelles <a href="#metadonnees-accessibilite">métadonnées d'accessibilité</a> il doit contenir. La version 1.1 est la référence actuelle&nbsp;; elle s'appuie sur les <a href="#wcag"><abbr title="règles pour l'accessibilité des contenus Web (Web Content Accessibility Guidelines)">WCAG</abbr></a>. Une version 1.2 est en préparation. Voir <a href="./produire.html">Produire</a>.</dd>
 
 <dt id="epubcheck">EPUBCheck</dt>
 <dd>Outil gratuit du <a href="#w3c">W3C</a> qui vérifie qu'un fichier EPUB respecte la norme du format. Un fichier valide n'est pas forcément accessible, mais un fichier invalide risque de mal fonctionner dans les applications de lecture.</dd>
@@ -105,7 +106,7 @@ titlePrev: Accueil
 <dd>Protection des livres numériques développée par <a href="#edrlab">EDRLab</a> et ouverte à tous les acteurs. Elle permet de vendre ou de prêter des livres protégés sans bloquer les fonctionnalités d'accessibilité. Voir <a href="./diffuser.html">Informer</a>.</dd>
 
 <dt id="lecteur-ecran">Lecteur d'écran</dt>
-<dd>Logiciel qui lit à voix haute, ou affiche en braille, le contenu de l'écran et permet de piloter l'ordinateur ou le téléphone sans la vue. Exemples&nbsp;: NVDA, JAWS et Narrateur sous Windows, VoiceOver sur Mac et iPhone, TalkBack sur Android.</dd>
+<dd>Logiciel qui lit à voix haute, ou affiche en braille, le contenu de l'écran et permet de piloter l'ordinateur ou le téléphone sans la vue. Exemples&nbsp;: <abbr title="lecteur d'écran libre (NonVisual Desktop Access)">NVDA</abbr>, <abbr title="lecteur d'écran commercial (Job Access With Speech)">JAWS</abbr> et Narrateur sous Windows, VoiceOver sur Mac et iPhone, TalkBack sur Android.</dd>
 
 <dt id="liste-196">Liste 196</dt>
 <dd>Liste de codes <a href="#onix">ONIX</a> consacrée à l'accessibilité&nbsp;: conformité, fonctionnalités, résumé et contact. Voir le <a href="../ressources/metadonnees">dictionnaire des métadonnées d'accessibilité</a>.</dd>
@@ -117,7 +118,7 @@ titlePrev: Accueil
 <h2 id="lettre-m">M</h2>
 
 <dl>
-<dt id="mathml">MathML</dt>
+<dt id="mathml"><abbr title="langage de balisage mathématique (Mathematical Markup Language)">MathML</abbr></dt>
 <dd>Langage qui décrit la structure des formules mathématiques. Une formule en MathML peut être lue par une synthèse vocale, affichée en braille et agrandie sans perte, contrairement à une formule en image.</dd>
 
 <dt id="media-overlays">Médias synchronisés (<span lang="en">Media Overlays</span>)</dt>
@@ -139,7 +140,7 @@ titlePrev: Accueil
 <dt id="onix">ONIX</dt>
 <dd>Norme d'échange des informations commerciales sur les livres (titre, prix, disponibilité, etc.) entre éditeurs, distributeurs et libraires, maintenue par <a href="#editeur-onix">EDItEUR</a>. Elle transporte aussi les <a href="#metadonnees-accessibilite">métadonnées d'accessibilité</a>, principalement avec la <a href="#liste-196">liste 196</a>.</dd>
 
-<dt id="opds">OPDS</dt>
+<dt id="opds"><abbr title="format de catalogue de publications en ligne (Open Publication Distribution System)">OPDS</abbr></dt>
 <dd><span lang="en">Open Publication Distribution System</span>&nbsp;: format de catalogue en ligne qui permet à une application de lecture de parcourir et de télécharger des livres, par exemple ceux d'une bibliothèque, directement depuis son interface.</dd>
 
 <dt id="organismes-habilites">Organismes habilités</dt>
@@ -149,7 +150,7 @@ titlePrev: Accueil
 <h2 id="lettre-p">P</h2>
 
 <dl>
-<dt id="platon">PLATON</dt>
+<dt id="platon"><abbr title="plateforme sécurisée de transfert des ouvrages numériques aux organismes habilités">PLATON</abbr></dt>
 <dd>Plateforme sécurisée de la Bibliothèque nationale de France par laquelle les éditeurs transmettent les fichiers de leurs œuvres aux <a href="#organismes-habilites">organismes habilités</a>. Sur demande, l'éditeur a 45 jours pour déposer le fichier&nbsp;; pour les manuels scolaires, le dépôt se fait au plus tard le jour de la publication.</dd>
 </dl>
 
@@ -157,7 +158,7 @@ titlePrev: Accueil
 
 <dl>
 <dt id="readium">Readium</dt>
-<dd>Ensemble de logiciels libres pour la lecture numérique, utilisé par de nombreuses applications et plateformes. Readium CLI, en ligne de commande, aide notamment à analyser l'accessibilité d'un fonds de fichiers EPUB. Voir <a href="../ressources/traiter">Traiter le fonds</a>.</dd>
+<dd>Ensemble de logiciels libres pour la lecture numérique, utilisé par de nombreuses applications et plateformes. Readium <abbr title="interface en ligne de commande (command-line interface)">CLI</abbr>, en ligne de commande, aide notamment à analyser l'accessibilité d'un fonds de fichiers EPUB. Voir <a href="../ressources/traiter">Traiter le fonds</a>.</dd>
 
 <dt id="redistribuable">Redistribuable (<span lang="en">reflowable</span>)</dt>
 <dd>Livre numérique dont le texte s'adapte à la taille de l'écran et aux réglages du lecteur&nbsp;: police, taille, espacements, couleurs. C'est la forme la plus courante d'EPUB et la plus favorable à l'accessibilité.</dd>

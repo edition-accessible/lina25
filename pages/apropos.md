@@ -5,11 +5,12 @@ subtitle:
 date: 2023-01-01
 previous: ../index.html
 titlePrev: Accueil
+description: "Qui réalise et finance le site LINA25, comment il est mis à jour et qui a contribué à ses contenus et illustrations."
 ---
 
 <p><i>Le site LINA25 est mis à jour en fonction des annonces ou de la publication de nouvelles ressources. Si vous souhaitez être informé des ajouts ou modifications de contenus, nous vous proposons un <a class="link color_navy" href="https://ec.europa.eu/eusurvey/runner/fd17005b-558f-0050-4e7f-a3294314708a">formulaire d'inscription à notre liste de contact</a>. Ce même formulaire vous permettra aussi de nous donner votre avis et vos commentaires sur l’intérêt et l'usage de ce site. Merci pour votre participation !</i></p>
 
-<p>Ce site est réalisé par EDRLab avec le soutient financier du service du livre et de la lecture,  direction générale des médias et des industries culturelles (DGMIC),  ministère de la Culture.</p>
+<p>Ce site est réalisé par <abbr title="laboratoire européen de la lecture numérique (European Digital Reading Lab)">EDRLab</abbr> avec le soutient financier du service du livre et de la lecture,  direction générale des médias et des industries culturelles (DGMIC),  ministère de la Culture.</p>
 
 <div style="width: 160px"><img class="logomcc" src="/assets/images/LogoMCHP160.png" alt=""/></div>
 

@@ -4,11 +4,12 @@ title: "Dictionnaire des métadonnées d'accessibilité"
 date: 2026-12-17
 previous: ../pages/collecter.html
 titlePrev: Renseigner
+description: "Dictionnaire des métadonnées d'accessibilité du livre numérique : codes ONIX, signification et conditions d'utilisation."
 ---
 
 Les métadonnées d'accessibilité sont des informations que les éditeurs doivent renseigner lorsqu'ils établissent la fiche d'information de leur ouvrage. Elles viennent compléter les informations bibliographiques et commerciales qui peuvent être établies dans un fichier excel ou le back office d'un système de gestion des publications et peuvent être complétées et enrichies par des prestataires de services de diffusion ou de distribution.
 
-Cette page a pour objectif de fournir un référentiel compréhensible permettant aux différents acteurs confrontés à cette activité de renseigner des informations fiables et complètes. Les informations indiquées ici sont relatives à ONIX. Des tableaux de correspondance permettent de les transposer en UNIMARC et MARC21.
+Cette page a pour objectif de fournir un référentiel compréhensible permettant aux différents acteurs confrontés à cette activité de renseigner des informations fiables et complètes. Les informations indiquées ici sont relatives à <abbr title="norme d'échange d'informations sur les livres (Online Information Exchange)">ONIX</abbr>. Des tableaux de correspondance permettent de les transposer en <abbr title="format universel de catalogage lisible en machine (Universal Machine-Readable Cataloging)">UNIMARC</abbr> et <abbr title="format de catalogage lisible en machine (Machine-Readable Cataloging)">MARC21</abbr>.
 
 Sauf précision contraire, ces informations seront utilisées par les catalogues en lignes pour afficher une information précise au lecteur tel que décrit dans la page [Diffuser de LINA25](https://www.lina25.fr/pages/diffuser.html).
 
@@ -38,7 +39,7 @@ Cas d'usage&nbsp;: lorsque vous activez la fonction lecture audio de votre liseu
 <details><summary>En savoir plus sur les possibilités de modification de la mise en page</summary>
 <ul>
 <li>Exemple&nbsp;: <img alt="Dans l'interface de Thorium, l'aspect du livre est modifié&nbsp;: le fond passe en en sépia puis en noir ; la police est grossie puis modifiée, les espacements des lignes sont agrandis." src="https://raw.githubusercontent.com/edition-accessible/vocabulaire/main/docs/statics/thorium_adjust_txt.gif"></li>
-<li>Définition&nbsp;: Lors de sa lecture, la mise en forme du fichier est adaptée aux besoins de l’utilisateur (taille adaptée à l’écran, police, taille de la police, espacements, etc.) en fonction des possibilités du logiciel de lecture.</li>	<li>Précisions&nbsp;: cela concerne les livres numériques au format EPUB (quand la mise en page n’est pas fixe), Kindle, Books ou HTML.</li>
+<li>Définition&nbsp;: Lors de sa lecture, la mise en forme du fichier est adaptée aux besoins de l’utilisateur (taille adaptée à l’écran, police, taille de la police, espacements, etc.) en fonction des possibilités du logiciel de lecture.</li>	<li>Précisions&nbsp;: cela concerne les livres numériques au format <abbr title="format de publication numérique (electronic publication)">EPUB</abbr> (quand la mise en page n’est pas fixe), Kindle, Books ou <abbr title="langage de balisage des pages Web (HyperText Markup Language)">HTML</abbr>.</li>
 </ul>
 </details>
 
@@ -58,7 +59,7 @@ Cas d'usage&nbsp;: lorsque vous activez la fonction lecture audio de votre liseu
 <a href="https://ns.editeur.org/onix/fr/175/E201">
 ONIX 175 - E201&nbsp;: Format fixe</a>
 
-*Notez que ce code devrait être renseigné même si le format de fichier ne permet pas d'autre options (dans le cas par exemple d'un fichier PDF).*
+*Notez que ce code devrait être renseigné même si le format de fichier ne permet pas d'autre options (dans le cas par exemple d'un fichier <abbr title="format de document portable (Portable Document Format)">PDF</abbr>).*
 
 ### Livres audio accessibles
 
@@ -96,7 +97,7 @@ ONIX permet d'informer sur ces éditions. Si la liste 196 est dédiée à l'acce
 
 ### Navigation
 
-*La norme WCAG indique&nbsp;: [2.4.5 Accès multiples](https://www.w3.org/Translations/WCAG20-fr/#navigation-mechanisms-mult-loc)&nbsp;: une page Web peut être située par plus d'un moyen dans un ensemble de pages Web [...]. (Niveau AA)*
+*La norme <abbr title="règles pour l'accessibilité des contenus Web (Web Content Accessibility Guidelines)">WCAG</abbr> indique&nbsp;: [2.4.5 Accès multiples](https://www.w3.org/Translations/WCAG20-fr/#navigation-mechanisms-mult-loc)&nbsp;: une page Web peut être située par plus d'un moyen dans un ensemble de pages Web [...]. (Niveau AA)*
 
 <table class="zebra">
 <thead>
@@ -150,7 +151,7 @@ ONIX permet d'informer sur ces éditions. Si la liste 196 est dédiée à l'acce
 <td> Ces portions sont vocalisées avec la voix et les intonations correspondantes</td>
 <td><a href="https://ns.editeur.org/onix/en/196/22">196 22 Balisage de la langue fourni</a></td></tr>
 <tr><td>La publication  contient des abréviations, des sigles, une numérotation romaine, ou des onomatopées </td>
-<td>Leur prononciation est optimisée pour la voix de synthèse, par un lexique PLS, SSML ou CSS Speech</td>
+<td>Leur prononciation est optimisée pour la voix de synthèse, par un lexique <abbr title="spécification de lexique de prononciation (Pronunciation Lexicon Specification)">PLS</abbr>, <abbr title="langage de balisage de synthèse vocale (Speech Synthesis Markup Language)">SSML</abbr> ou <abbr title="feuilles de style en cascade (Cascading Style Sheets)">CSS</abbr> Speech</td>
 <td><a href="https://ns.editeur.org/onix/en/196/21">Liste 196 Code 21 Synthèse vocale optimisée</a></td></tr>
 <tr><td>La publication fait appel à des codes couleurs pour identifier des portions ou des ressources</td>
 <td>La couleur n'est pas la seule façon d'identifier ces portions et leur rôle</td>
@@ -159,10 +160,10 @@ ONIX permet d'informer sur ces éditions. Si la liste 196 est dédiée à l'acce
 <td>Le contraste entre le texte et le fond est d'au moins 4,5:1, ou 3:1 pour les grands caractères et les titres</td>
 <td><a href="https://ns.editeur.org/onix/en/196/26">196 26 Usage du contraste haut entre le texte et la couleur d’arrière-plan</a></td></tr>
 <tr><td>La publication contient des formules mathématiques</td>
-<td>Les formules sont lisibles par la voix de synthèse et il est possible de les copier en conservant leur structure (elles sont balisées grâce au langage MathML) </td>
+<td>Les formules sont lisibles par la voix de synthèse et il est possible de les copier en conservant leur structure (elles sont balisées grâce au langage <abbr title="langage de balisage mathématique (Mathematical Markup Language)">MathML</abbr>) </td>
 <td> <a href="https://ns.editeur.org/onix/en/196/17">196 17 Contenu mathématique accessible comme MathML</a></td></tr>
 <tr><td>La publication contient des formules chimiques</td>
-<td>Les formules sont lisibles par la voix de synthèse et il est possible de les copier en conservant leur structure (elles sont balisées grâce au langage ChemML) </td>
+<td>Les formules sont lisibles par la voix de synthèse et il est possible de les copier en conservant leur structure (elles sont balisées grâce au langage <abbr title="langage de balisage de la chimie (Chemical Markup Language)">ChemML</abbr>) </td>
 <td> <a href="https://ns.editeur.org/onix/en/196/18">196 18 Contenu chimique accessible comme ChemML</a></td>
 </tr>
 </table>

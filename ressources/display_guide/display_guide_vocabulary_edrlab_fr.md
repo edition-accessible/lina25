@@ -5,17 +5,18 @@ title: "Vocabulaire recommandé pour l'affichage des informations d'accessibilit
 previous: ../../pages/diffuser.html
 titlePrev: Informer
 draft: false
+description: "Vocabulaire français recommandé pour afficher les informations d'accessibilité des livres numériques."
 ---
 
 Cette page présente, pour information, le vocabulaire en français proposé pour l'affichage des informations d'accessibilité. 
 
-La méthode pour déterminer quelles valeurs déclenchent un affichage déterminée est décrite par le document du W3C <a href="https://www.w3.org/publishing/a11y/metadata-display-guide/guidelines/" target="_self" lang="en">Accessibility Metadata Display Guide for Digital Publications 2.1</a> (en anglais) et détaillée par les documents techniques &nbsp;:
+La méthode pour déterminer quelles valeurs déclenchent un affichage déterminée est décrite par le document du <abbr title="consortium qui élabore les normes du Web (World Wide Web Consortium)">W3C</abbr> <a href="https://www.w3.org/publishing/a11y/metadata-display-guide/guidelines/" target="_self" lang="en">Accessibility Metadata Display Guide for Digital Publications 2.1</a> (en anglais) et détaillée par les documents techniques &nbsp;:
 <ul>
 				<li>
-					<p><a href="https://www.w3.org/publishing/a11y/metadata-display-guide/techniques/epub/" spellcheck="false" lang="en">Display Techniques for EPUB Accessibility Metadata 2.1</a> (en anglais)</p>
+					<p><a href="https://www.w3.org/publishing/a11y/metadata-display-guide/techniques/epub/" spellcheck="false" lang="en">Display Techniques for <abbr title="format de publication numérique (electronic publication)" lang="fr">EPUB</abbr> Accessibility Metadata 2.1</a> (en anglais)</p>
 				</li>
 				<li>
-					<p><a href="https://www.w3.org/publishing/a11y/metadata-display-guide/techniques/onix/" lang="en">Display Techniques for ONIX Accessibility Metadata 2.1</a> (en anglais)</p>
+					<p><a href="https://www.w3.org/publishing/a11y/metadata-display-guide/techniques/onix/" lang="en">Display Techniques for <abbr title="norme d'échange d'informations sur les livres (Online Information Exchange)" lang="fr">ONIX</abbr> Accessibility Metadata 2.1</a> (en anglais)</p>
 				</li>
 			</ul>
 

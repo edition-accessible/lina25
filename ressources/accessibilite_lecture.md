@@ -5,6 +5,7 @@ date:  2026-12-17
 draft: false
 previous: ../pages/lire.html
 titlePrev: lire
+description: "Comparatif de l'accessibilité des applications et appareils de lecture de livres numériques, d'après Inclusive Publishing."
 ---
 
 *Cet article est une traduction française de <a href="https://inclusivepublishing.org/rs-accessibility/" lang="en">Reading Systems Accessibility Support Roundup</a>, publié en anglais par <span lang="en">Inclusive Publishing</span> et mis à jour pour la dernière fois le 18 juin 2025. Les pages vers lesquelles il renvoie sont pour la plupart en anglais.*
@@ -20,7 +21,7 @@ Un «&nbsp;système de lecture&nbsp;» est l'application, l'appareil ou le servi
 
 Avec un tel choix, comment trouver l'application qui vous conviendra le mieux&nbsp;?
 
-Nous présentons ici un tour d'horizon des applications de lecture les plus répandues qui peuvent être utilisées avec des livres au format EPUB. Ces synthèses s'appuient sur des évaluations détaillées de l'accessibilité, réalisées par et avec des personnes empêchées de lire les textes imprimés. Vous trouverez plus d'informations sur notre protocole d'évaluation à la fin de cet article.
+Nous présentons ici un tour d'horizon des applications de lecture les plus répandues qui peuvent être utilisées avec des livres au format <abbr title="format de publication numérique (electronic publication)">EPUB</abbr>. Ces synthèses s'appuient sur des évaluations détaillées de l'accessibilité, réalisées par et avec des personnes empêchées de lire les textes imprimés. Vous trouverez plus d'informations sur notre protocole d'évaluation à la fin de cet article.
 
 Les résultats des évaluations étaient exacts au moment de la publication. Ils peuvent toutefois ne pas refléter toutes les expériences, qui dépendent de la version du système de lecture, des technologies d'assistance ou de la publication lue. Les applications évoluent constamment et les équipes de développement améliorent les fonctionnalités en fonction des retours de nos tests. Les derniers résultats détaillés sont toujours disponibles sur [epubtest.org](https://epubtest.org/).
 
@@ -46,7 +47,7 @@ La librairie d'Apple utilise l'application Apple Books (anciennement iBooks). Si
 
 ### [Colibrio Reader](https://www.colibrio.com/)
 
-Cette application gratuite permet de lire des EPUB, des PDF et des livres audio au format <span lang="en">Web Publication</span>, non protégés, sur smartphone ou tablette.
+Cette application gratuite permet de lire des EPUB, des <abbr title="format de document portable (Portable Document Format)">PDF</abbr> et des livres audio au format <span lang="en">Web Publication</span>, non protégés, sur smartphone ou tablette.
 
 **Les évaluateurs ont aimé&nbsp;:** l'application est développée en mettant fortement l'accent sur la personnalisation et l'accessibilité. Les options d'ajustement visuel sont nombreuses et la lecture à voix haute est bien mise en œuvre. Plusieurs fonctions aident à se déplacer dans les livres&nbsp;: navigation par page, table des matières, signets et historique de navigation. Il est également possible d'ajouter des annotations (notes).
 
@@ -62,7 +63,7 @@ Le logiciel de lecture d'Adobe est très utilisé pour les fichiers PDF, mais il
 
 ### [Dolphin EasyReader](https://yourdolphin.com/EasyReader)
 
-Cette application de lecture gratuite pour Windows, Android, iOS et les tablettes Amazon Fire est conçue pour offrir de nombreuses fonctionnalités nécessaires aux personnes ayant des difficultés de lecture. Plusieurs formats de fichiers sont pris en charge en plus de l'EPUB. Un compte premium payant ajoute des descriptions d'images générées par IA, la synchronisation entre appareils et des voix supplémentaires.
+Cette application de lecture gratuite pour Windows, Android, iOS et les tablettes Amazon Fire est conçue pour offrir de nombreuses fonctionnalités nécessaires aux personnes ayant des difficultés de lecture. Plusieurs formats de fichiers sont pris en charge en plus de l'EPUB. Un compte premium payant ajoute des descriptions d'images générées par <abbr title="intelligence artificielle">IA</abbr>, la synchronisation entre appareils et des voix supplémentaires.
 
 **Les évaluateurs ont aimé&nbsp;:** de nombreuses fonctionnalités utiles sont proposées aux personnes empêchées de lire les textes imprimés, notamment la prise en charge des lecteurs d'écran, plusieurs options d'ajustement visuel et la lecture à voix haute. L'application permet d'ouvrir des livres présents sur votre appareil et se connecte aussi directement aux services de bibliothèques spécialisées de nombreux pays (un compte est nécessaire). Les erreurs de prononciation de la lecture à voix haute peuvent être corrigées. Il est possible d'afficher le texte alternatif sous les images. La lecture à voix haute intégrée sait traiter les expressions mathématiques et propose des options pour la façon de les lire. Une version améliorée de l'application est intégrée à l'appareil BrailleNote Touch de Humanware.
 
@@ -114,11 +115,11 @@ Texthelp Read&Write offre une aide à la lecture et à l'écriture, à l'école 
 
 ### [Thorium Reader](https://thorium.edrlab.org/)
 
-Thorium Reader est une application de lecture de bureau disponible pour Windows, macOS et Linux. Elle est développée en mettant l'accent sur une excellente prise en charge de la norme EPUB et sur une expérience de lecture très accessible. Thorium permet aussi de lire des publications aux formats DAISY et PDF. L'application est gratuite et ne nécessite pas de compte.
+Thorium Reader est une application de lecture de bureau disponible pour Windows, macOS et Linux. Elle est développée en mettant l'accent sur une excellente prise en charge de la norme EPUB et sur une expérience de lecture très accessible. Thorium permet aussi de lire des publications aux formats <abbr title="système d'information numérique accessible (Digital Accessible Information System)">DAISY</abbr> et PDF. L'application est gratuite et ne nécessite pas de compte.
 
 **Les évaluateurs ont aimé&nbsp;:** Thorium offre de nombreuses fonctionnalités et fonctionne bien pour tout le monde, que l'on soit ou non empêché de lire les textes imprimés. L'ajout de livres dans la bibliothèque est simple, et leur organisation est facilitée par les étiquettes et la fonction de recherche. Plusieurs titres peuvent être affichés côte à côte pour les comparer. Les options d'ajustement visuel sont nombreuses, comme le zoom sur les images, les espacements et les marges, et vous pouvez choisir n'importe quelle police installée sur votre système. Thorium Reader prend très bien en charge les lecteurs d'écran, et sa fonction de lecture à voix haute, bien conçue, offre un bon contrôle et plusieurs modes d'affichage. Elle peut annoncer les textes alternatifs et les équations mathématiques.
 
-Thorium Reader prend en charge la protection LCP et permet d'emprunter directement, depuis son interface, des livres numériques dans les bibliothèques publiques. D'autres catalogues peuvent être ajoutés s'ils sont disponibles via le protocole OPDS.
+Thorium Reader prend en charge la protection <abbr title="protection des contenus sous licence (Licensed Content Protection)">LCP</abbr> et permet d'emprunter directement, depuis son interface, des livres numériques dans les bibliothèques publiques. D'autres catalogues peuvent être ajoutés s'ils sont disponibles via le protocole <abbr title="format de catalogue de publications en ligne (Open Publication Distribution System)">OPDS</abbr>.
 
 **Plus d'informations&nbsp;:** [guide de prise en main de Thorium Reader](https://daisy.org/guidance/info-help/guidance-training/reading-systems/thorium-epub-reader-quick-start-guide/)
 
@@ -128,7 +129,7 @@ VitalSource est une plateforme de manuels et d'autres titres éducatifs. Les app
 
 **Les évaluateurs ont aimé&nbsp;:** il s'agit d'un ensemble d'applications de lecture stables, sur de nombreuses plateformes, avec une bonne prise en charge des lecteurs d'écran et des afficheurs braille. Les notes et les surlignages sont synchronisés entre les appareils pour les livres de la boutique VitalSource. Bookshelf propose une lecture à voix haute et la possibilité de modifier les polices, les couleurs, les marges et la hauteur des lignes.
 
-**Attention&nbsp;:** sur Windows, l'application invite les personnes qui utilisent JAWS à télécharger des scripts pour une meilleure expérience.
+**Attention&nbsp;:** sur Windows, l'application invite les personnes qui utilisent <abbr title="lecteur d'écran commercial (Job Access With Speech)">JAWS</abbr> à télécharger des scripts pour une meilleure expérience.
 
 **Plus d'informations&nbsp;:** [guide de démarrage rapide de VitalSource Bookshelf pour Android](https://daisy.org/guidance/info-help/guidance-training/reading-systems/vitalsource-bookshelf-app-for-android-quick-start-guide/) et [guide de démarrage rapide de VitalSource Bookshelf pour iOS](https://daisy.org/guidance/info-help/guidance-training/reading-systems/vitalsource-bookshelf-app-for-ios-quick-start-guide/)
 

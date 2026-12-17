@@ -5,17 +5,18 @@ title: "Methodology and prototype of the French Signposting study (2021-2024)"
 previous: ../pages/diffuser.html
 titlePrev: Informer
 draft: false
+description: "Methodology, results and prototype of the French study on signposting the accessibility of digital books, 2021-2024."
 ---
 
-From 2021 to 2024, EDRLab was funded by french ministry of culture to make a study on the subject of information about digital book accessibility by online bookshop in order to make publishers efforts visible and ensure that people will find the book fitting theirs needs.
+From 2021 to 2024, <abbr title="European Digital Reading Lab">EDRLab</abbr> was funded by french ministry of culture to make a study on the subject of information about digital book accessibility by online bookshop in order to make publishers efforts visible and ensure that people will find the book fitting theirs needs.
 
-The study happened in french context but because a reader can buy an ebook anywhere on the planet we extend our implication by monitoring projects in other national contexts and participate actively to the international standardisation efforts, mainly at W3C.
+The study happened in french context but because a reader can buy an ebook anywhere on the planet we extend our implication by monitoring projects in other national contexts and participate actively to the international standardisation efforts, mainly at <abbr title="World Wide Web Consortium">W3C</abbr>.
 
 ## Context
 
 Directive (EU) 2019/882 article 13.2: Service providers shall prepare the necessary information in accordance (…) and shall explain how the services meet the applicable accessibility requirements. The information shall be made available to the public in written and oral format, including in a manner which is accessible to persons with disabilities. Service providers shall keep that information for as long as the service is in operation.
 
-Some online retailers already display information about digital book accessibility functions ([NNELS](https://nnels.ca/items/mirror-lake), [ePagine](https://www.epagine.fr/ebook/9782221256923-le-fils-du-pecheur-sacha-sperling/), [LIA](https://catalogo.fondazionelia.org/content/mrs-march-la-moglie-dello-scrittore-9788830542082), [Vitalsource](https://benetechaccessiblebooks.vitalsource.com/products/college-transfer-success-making-a-smooth-donna-d-housman-alyssa-b-v9781533938695), [Cantook](https://user-images.githubusercontent.com/90989/115377146-a268a000-a1cf-11eb-8ca1-656552d3230d.png), [Amazon](https://www.amazon.fr/Invisible-Voices-English-Danny-Wilson-ebook/dp/B00WGDDEJI/ref=sr_1_1?keywords=invisible+voices&qid=1669298752&qu=eyJxc2MiOiIxLjAyIiwicXNhIjoiMC4wMCIsInFzcCI6IjAuMDAifQ%3D%3D&sr=8-1)) in very different ways.
+Some online retailers already display information about digital book accessibility functions ([<abbr title="National Network for Equitable Library Service">NNELS</abbr>](https://nnels.ca/items/mirror-lake), [ePagine](https://www.epagine.fr/ebook/9782221256923-le-fils-du-pecheur-sacha-sperling/), [<abbr title="Libri Italiani Accessibili">LIA</abbr>](https://catalogo.fondazionelia.org/content/mrs-march-la-moglie-dello-scrittore-9788830542082), [Vitalsource](https://benetechaccessiblebooks.vitalsource.com/products/college-transfer-success-making-a-smooth-donna-d-housman-alyssa-b-v9781533938695), [Cantook](https://user-images.githubusercontent.com/90989/115377146-a268a000-a1cf-11eb-8ca1-656552d3230d.png), [Amazon](https://www.amazon.fr/Invisible-Voices-English-Danny-Wilson-ebook/dp/B00WGDDEJI/ref=sr_1_1?keywords=invisible+voices&qid=1669298752&qu=eyJxc2MiOiIxLjAyIiwicXNhIjoiMC4wMCIsInFzcCI6IjAuMDAifQ%3D%3D&sr=8-1)) in very different ways.
 
 In september 2021 [Publishing Community Group @W3C](https://www.w3.org/community/publishingcg/) proposed a recommendation on the subject ([Display Guide sept.2021](https://www.w3.org/2021/09/UX-Guide-metadata-1.0/principles/)) and asked for feedbacks. Discussions are taking place on the [Accessibility task force issue tracker](https://github.com/w3c/publ-a11y/).
 
@@ -26,7 +27,7 @@ Our goal was to provide online booksellers and national lending websites with to
 - usability defines as information put online to help the reader choose the book that fits their needs;
 - feasibility defines as the level of transparency and intelligibility of provided information.
 
-In practice, we created [prototypes of book information pages as fully accessible HTML webpages](https://edition-accessible.github.io/signalement/en/livre1en.html). We based those prototypes on the existing guide, proposed by the World Wide Web Consortium (W3C).
+In practice, we created [prototypes of book information pages as fully accessible <abbr title="HyperText Markup Language">HTML</abbr> webpages](https://edition-accessible.github.io/signalement/en/livre1en.html). We based those prototypes on the existing guide, proposed by the World Wide Web Consortium (W3C).
 
 An invitation was sent to 70 selected persons all actors of the eBook ecosystem, including organisations representing peoples with disabilities (blind, visually impaired and dys), libraries serving persons with print disabilities and public libraries. 51 persons responded ([see the list of participants](https://edition-accessible.github.io/signalement/projet/EDRLab-workshops-metadata-2021.html "EDRLab-workshops-metadata-2021.html")). They were asked to manipulate the prototypes and participate in two workshops to discuss and respond to the two following questions:
 
@@ -53,16 +54,16 @@ From the initial phase, a synthesis of participants reactions was established. I
 2. the user experience should be more inclusive;
 3. recommendations about the filtering user experience should be detailed;
 4. important books characteristics are missing;
-5. no mapping from MARC available.
+5. no mapping from <abbr title="Machine-Readable Cataloging">MARC</abbr> available.
 
 Point 1 was addressed by an extension of the project to propose a localized wording as described in the Methodology.
 
 Point 2 to 5 were detailed and used to trigger actions to the relevant actors:
 
 - a [feedback paper sent to the W3C Publishing Working Group](https://edition-accessible.github.io/signalement/documents/EDRLab-Signalement_lettreW3C_EN.pdf) that led to an ongoing complete rewriting of the User Experience Guide;
-- recommendations to ÉDItEUR, responsible of ONIX metadata standards, and to the MARC committee that are considered for next releases;
+- recommendations to ÉDItEUR, responsible of <abbr title="Online Information Exchange">ONIX</abbr> metadata standards, and to the MARC committee that are considered for next releases;
 
-The discussion and rewriting of the Display guide has started at W3C PCG A11Y with mains topics on [organizing metadata](https://github.com/w3c/publ-a11y/issues/136), [adding important information](https://github.com/w3c/publ-a11y/issues/137) and [precisions about conformity](https://github.com/w3c/publ-a11y/issues/138).
+The discussion and rewriting of the Display guide has started at W3C <abbr title="Publishing Community Group">PCG</abbr> A11Y with mains topics on [organizing metadata](https://github.com/w3c/publ-a11y/issues/136), [adding important information](https://github.com/w3c/publ-a11y/issues/137) and [precisions about conformity](https://github.com/w3c/publ-a11y/issues/138).
 
 In France the work has followed with the building of Use cases ([Cas d’usage (Français)](https://edition-accessible.github.io/vocabulaire/posts/fonctions/)) and a national survey about understandable vocabulary ([Enquêtes](https://edition-accessible.github.io/vocabulaire/posts/enqueteJuin2022/)), this allowed us to build a [Prototype 3](https://edition-accessible.github.io/signalement/prototypes/protoype2/livre1.html).
 

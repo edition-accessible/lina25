@@ -5,14 +5,15 @@ date:  2023-03-06
 previous: ../pages/lire.html
 titlePrev: lire
 draft: true
+description: "Comparaison des fonctionnalités de base des appareils de lecture spécialisés pour les livres numériques accessibles."
 ---
 
 ## Fonctionnalités de base
 
 
 |Fonctionnalité|[EVO E10](https://www.vin-vision.com/html/daisy_player/e10_player/2016-09-23/185.html)|[Victor Stream 2](https://support.humanware.com/fr-canada/support/victor_reader_stream_2)|||||
-|Permet de lire un EPUB3|||||
-|Accepte les contenus protégés par LCP|||||
+|Permet de lire un <abbr title="format de publication numérique (electronic publication)">EPUB3</abbr>|||||
+|Accepte les contenus protégés par <abbr title="protection des contenus sous licence (Licensed Content Protection)">LCP</abbr>|||||
 | Accessibilité du système d'exploitation/de la plate-forme (fichier-010)|||||
 |    Le système de lecture peut être activé indépendamment (fichier-110)|||||
 |    Ouvrir le contenu (fichier-210)|||||

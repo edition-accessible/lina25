@@ -10,6 +10,7 @@ previous: ../pages/produire.html
 next: ../pages/collecter.html
 titleNext: Renseigner
 titlePrev: Produire
+description: "Rendre accessible un fonds de livres numériques avant le 28 juin 2030 : analyser, prioriser, corriger ou déclarer une exemption."
 ---
 
 <div markdown="1" id="principes">
@@ -24,9 +25,9 @@ Les retours d'expérience montrent qu'un fonds se traite mieux par lots que titr
 
 ### Analyser le fonds avant d'agir
 
-Un fonds de livres numériques n'est pas homogène&nbsp;: les fichiers ont été produits à des époques, avec des outils et des prestataires différents. Avant d'engager des moyens, il faut mesurer ce qu'il contient&nbsp;: versions d'EPUB, présence de métadonnées d'accessibilité, nombre et nature des images, tableaux, déclarations de langue, etc.
+Un fonds de livres numériques n'est pas homogène&nbsp;: les fichiers ont été produits à des époques, avec des outils et des prestataires différents. Avant d'engager des moyens, il faut mesurer ce qu'il contient&nbsp;: versions d'<abbr title="format de publication numérique (electronic publication)">EPUB</abbr>, présence de métadonnées d'accessibilité, nombre et nature des images, tableaux, déclarations de langue, etc.
 
-L'outil libre <a href="https://github.com/readium/cli">Readium CLI</a>, enrichi dans le cadre du projet SOLIMAN, extrait ces informations de chaque fichier EPUB, quelle que soit sa version. Il déduit les fonctionnalités d'accessibilité présentes et donne le détail des images (dimensions, poids, empreintes). Les empreintes permettent de repérer les images répétées d'un titre à l'autre, comme les logos, qui peuvent être traitées une seule fois pour tout le fonds. Ces déductions ne rendent pas un fichier accessible, mais elles établissent un état des lieux fiable.
+L'outil libre <a href="https://github.com/readium/cli">Readium <abbr title="interface en ligne de commande (command-line interface)">CLI</abbr></a>, enrichi dans le cadre du projet SOLIMAN, extrait ces informations de chaque fichier EPUB, quelle que soit sa version. Il déduit les fonctionnalités d'accessibilité présentes et donne le détail des images (dimensions, poids, empreintes). Les empreintes permettent de repérer les images répétées d'un titre à l'autre, comme les logos, qui peuvent être traitées une seule fois pour tout le fonds. Ces déductions ne rendent pas un fichier accessible, mais elles établissent un état des lieux fiable.
 
 ### Répartir le fonds en lots
 
@@ -42,7 +43,7 @@ Chaque lot reçoit ensuite le traitement qui lui convient, en commençant par le
 
 Certaines corrections peuvent être appliquées automatiquement ou en série à l'ensemble du fonds&nbsp;:
 
-* **ajouter des métadonnées d'accessibilité à tous les titres**, y compris ceux qui ne sont pas encore accessibles. Dans le fonds de FeniXX, 49&nbsp;% des fichiers n'en contenaient pas. Des métadonnées exactes indiquent aux lecteurs ce que le livre permet et ce qui lui manque&nbsp;; elles doivent aussi être transmises dans les notices ONIX (voir <a href="../pages/collecter.html">Renseigner</a>)&nbsp;;
+* **ajouter des métadonnées d'accessibilité à tous les titres**, y compris ceux qui ne sont pas encore accessibles. Dans le fonds de FeniXX, 49&nbsp;% des fichiers n'en contenaient pas. Des métadonnées exactes indiquent aux lecteurs ce que le livre permet et ce qui lui manque&nbsp;; elles doivent aussi être transmises dans les notices <abbr title="norme d'échange d'informations sur les livres (Online Information Exchange)">ONIX</abbr> (voir <a href="../pages/collecter.html">Renseigner</a>)&nbsp;;
 * **corriger les déclarations de langue**, indispensables pour que la synthèse vocale prononce correctement le texte&nbsp;;
 * **traiter les images répétées**&nbsp;: logos, ornements et images décoratives peuvent être marqués comme tels une fois pour toutes&nbsp;;
 * **identifier les en-têtes des tableaux**, pour qu'ils puissent être parcourus avec un lecteur d'écran.
@@ -53,15 +54,15 @@ Les distributeurs peuvent aussi contribuer&nbsp;: De Marque utilise déjà Readi
 
 Les titres qui restent à traiter, souvent ceux qui comptent beaucoup d'images ou une mise en page complexe, demandent une remédiation plus approfondie&nbsp;: descriptions d'images, structure, navigation. Le projet ABELab a testé plusieurs <a href="https://www.abelab.eu/activities/tools/">outils de remédiation</a> et publié des recommandations pour leurs concepteurs.
 
-Les motifs d'exemption prévus par la loi (modification fondamentale, charge disproportionnée) s'apprécient livre par livre. Les campagnes de déclaration ouvertes à ce jour par l'Arcom portent sur les livres édités depuis le 28 juin 2025&nbsp;; pour les titres du fonds, renseignez-vous auprès de l'<a href="https://www.arcom.fr/nous-connaitre-nos-missions/garantir-le-pluralisme-et-la-cohesion-sociale/accessibilite-du-livre">Arcom</a>. Voir aussi <a href="../pages/loi.html">Ce que dit la loi</a>.
+Les motifs d'exemption prévus par la loi (modification fondamentale, charge disproportionnée) s'apprécient livre par livre. Les campagnes de déclaration ouvertes à ce jour par l'<abbr title="Autorité de régulation de la communication audiovisuelle et numérique">Arcom</abbr> portent sur les livres édités depuis le 28 juin 2025&nbsp;; pour les titres du fonds, renseignez-vous auprès de l'<a href="https://www.arcom.fr/nous-connaitre-nos-missions/garantir-le-pluralisme-et-la-cohesion-sociale/accessibilite-du-livre">Arcom</a>. Voir aussi <a href="../pages/loi.html">Ce que dit la loi</a>.
 
 ### Vérifier le résultat
 
-Chaque fichier corrigé doit être contrôlé comme une nouveauté&nbsp;: EPUBCheck pour la validité du format, Ace by DAISY pour les tests automatiques, puis une vérification manuelle, par exemple avec la liste de contrôle Qualebook. Voir <a href="../pages/produire.html">Produire</a>.
+Chaque fichier corrigé doit être contrôlé comme une nouveauté&nbsp;: EPUBCheck pour la validité du format, Ace by <abbr title="système d'information numérique accessible (Digital Accessible Information System)">DAISY</abbr> pour les tests automatiques, puis une vérification manuelle, par exemple avec la liste de contrôle Qualebook. Voir <a href="../pages/produire.html">Produire</a>.
 
 <h3 id="abelab"> <span lang="en">Accessible Backlist Ebooks Laboratory (ABELab)</span></h3>
 
-Le projet européen ABELab, porté par EDRLab avec la <span lang="it">Fondazione LIA</span> et la <span lang="nl">Koninklijke Bibliotheek</span>, a étudié pendant 18 mois comment chiffrer et organiser la mise en accessibilité des fonds de livres numériques en Europe. Ses conclusions, publiées en 2024, ont montré deux difficultés principales&nbsp;: l'hétérogénéité des fonds, qui oblige à les analyser pour les découper en lots, et le manque d'outils libres et de documentation pour automatiser ce qui peut l'être. Le projet SOLIMAN a ensuite mis ces constats en pratique.
+Le projet européen ABELab, porté par <abbr title="laboratoire européen de la lecture numérique (European Digital Reading Lab)">EDRLab</abbr> avec la <span lang="it">Fondazione <abbr title="fondation italienne pour le livre accessible (Libri Italiani Accessibili)">LIA</abbr></span> et la <span lang="nl">Koninklijke Bibliotheek</span>, a étudié pendant 18 mois comment chiffrer et organiser la mise en accessibilité des fonds de livres numériques en Europe. Ses conclusions, publiées en 2024, ont montré deux difficultés principales&nbsp;: l'hétérogénéité des fonds, qui oblige à les analyser pour les découper en lots, et le manque d'outils libres et de documentation pour automatiser ce qui peut l'être. Le projet SOLIMAN a ensuite mis ces constats en pratique.
 
 <h3 id="soliman">Le projet SOLIMAN</h3>
 
@@ -99,7 +100,7 @@ Le projet SOLIMAN a appliqué cette méthode au fonds de FeniXX, qui réédite e
 
 <a href="https://daisy.org/activities/software/ace/" class="link color_orange">Ace by DAISY, vérification automatique de l'accessibilité des EPUB (en anglais)</a>
 
-<a href="https://qualebook.edrlab.org/fr/" class="link color_orange">Qualebook, liste de contrôle qualité pour les livres numériques (SNE et EDRLab)</a>
+<a href="https://qualebook.edrlab.org/fr/" class="link color_orange">Qualebook, liste de contrôle qualité pour les livres numériques (<abbr title="Syndicat national de l'édition">SNE</abbr> et EDRLab)</a>
 
 <a href="https://www.arcom.fr/nous-connaitre-nos-missions/garantir-le-pluralisme-et-la-cohesion-sociale/accessibilite-du-livre" class="link color_orange">Accessibilité du livre&#8239;: obligations, exemptions et questions fréquentes (Arcom)</a>
 

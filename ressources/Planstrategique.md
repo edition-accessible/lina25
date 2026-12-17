@@ -6,6 +6,7 @@ développement d’une offre de livres numériques accessibles aux
 personnes en situation de handicap"
 previous: ../index.html
 titlePrev: Accueil
+description: "Plan stratégique du comité de pilotage interministériel pour développer une offre de livres numériques accessibles en France."
 ---
 
 De nombreuses personnes souffrent aujourd’hui en France d’une difficulté d’accès à l’écrit du fait d’un
@@ -29,13 +30,13 @@ pour les personnes handicapées. La numérisation rétrospective est également 
 promesses dès lors qu’elle est opérée suivant les standards de l’industrie, comme c’est le cas
 pour le programme français de numérisation des livres indisponibles.
 Historiquement, l’édition de livres numériques accessibles s’est appuyée sur des formats
-spécifiques, tels que le format Daisy. Aujourd’hui, le format EPUB 3 intègre des fonctions
+spécifiques, tels que le format Daisy. Aujourd’hui, le format <abbr title="format de publication numérique (electronic publication)">EPUB</abbr> 3 intègre des fonctions
 d’accessibilité multiples tout en répondant aux conditions d’une diffusion auprès du grand
 public. Son interopérabilité lui permet d’être pris en charge tant par des outils de lecture grand
 public que par des équipements dédiés aux personnes en situation de handicap. Ainsi, les
 livres numériques au format EPUB 3 peuvent être automatiquement vocalisés, retranscrits en
 braille éphémère, agrandis et modulés dans leur présentation. Les travaux menés au niveau
-international par des acteurs comme le W3C, le consortium Daisy ou EDRLab, offrent
+international par des acteurs comme le <abbr title="consortium qui élabore les normes du Web (World Wide Web Consortium)">W3C</abbr>, le consortium Daisy ou <abbr title="laboratoire européen de la lecture numérique (European Digital Reading Lab)">EDRLab</abbr>, offrent
 désormais un socle technique abouti pour le développement d’une offre de livres numériques
 accessibles pour les ouvrages à maquette simple et faiblement illustrés (littérature générale,
 essais, sciences humaines, etc.).
@@ -258,7 +259,7 @@ personnes en situation de handicap.
 
 ### Organismes professionnels du secteur du livre numérique&#8239;:
 
--   Le Syndicat national de l’édition (SNE)
+-   Le Syndicat national de l’édition (<abbr title="Syndicat national de l'édition">SNE</abbr>)
 -   Le Syndicat de la librairie française (SLF)
 -   Le Syndicat des loisirs culturels (SDLC)
 -   La Fédération du e-commerce et de la vente à distance (FEVAD)
@@ -271,4 +272,4 @@ personnes en situation de handicap.
 [1]« Les structures ayant une activité d’adaptation des œuvres au bénéfice des personnes en situation de
 handicap – réalités observées et perspectives », rapport établi par Pierre Naves, inspecteur général des affaires sociales, Isabelle Neuschwander, inspectrice général des affaires culturelles et Stéphane Pellet, inspecteur général de l’administration de l’éducation nationale, décembre 2016, p. 33.
 
-Télécharger le [plan stratégique du comité de pilotage interministériel (PDF)](https://www.culture.gouv.fr/content/download/206507/pdf_file/20190215_Publication%20strat%C3%A9gie%20livre%20num%C3%A9rique.pdf?inLanguage=fre-FR)
+Télécharger le [plan stratégique du comité de pilotage interministériel (<abbr title="format de document portable (Portable Document Format)">PDF</abbr>)](https://www.culture.gouv.fr/content/download/206507/pdf_file/20190215_Publication%20strat%C3%A9gie%20livre%20num%C3%A9rique.pdf?inLanguage=fre-FR)

@@ -5,6 +5,7 @@ subtitle: "Traduction française non officielle"
 date: 2026-12-17
 previous: ../pages/diffuser.html
 titlePrev: Informer
+description: "Traduction française non officielle du guide du W3C pour l'affichage des métadonnées d'accessibilité, version 2.1."
 ---
 
 <style>
@@ -14,7 +15,7 @@ titlePrev: Informer
 </style>
 
 <div class="note" role="note" markdown="1">
-**Ce document est une traduction française non officielle**, réalisée par EDRLab, du rapport [Accessibility Metadata Display Guide for Digital Publications 2.1](https://www.w3.org/publishing/a11y/metadata-display-guide/guidelines/){:lang="en"}, publié en anglais par le Publishing Community Group du W3C le 22 décembre 2025. Elle peut contenir des erreurs&nbsp;: **seule la version originale en anglais fait référence**.
+**Ce document est une traduction française non officielle**, réalisée par <abbr title="laboratoire européen de la lecture numérique (European Digital Reading Lab)">EDRLab</abbr>, du rapport [Accessibility Metadata Display Guide for Digital Publications 2.1](https://www.w3.org/publishing/a11y/metadata-display-guide/guidelines/){:lang="en"}, publié en anglais par le Publishing Community Group du <abbr title="consortium qui élabore les normes du Web (World Wide Web Consortium)">W3C</abbr> le 22 décembre 2025. Elle peut contenir des erreurs&nbsp;: **seule la version originale en anglais fait référence**.
 
 Les libellés à afficher ne sont pas traduits littéralement. Ils sont repris tels quels du [vocabulaire français établi par EDRLab](https://w3c-cg.github.io/publ-a11y-display-guide-localizations/lang/fr-FR/display_guide_vocabulary_edrlab.json), qui a été adapté au contexte français. Les documents vers lesquels renvoie cette page sont pour la plupart en anglais.
 
@@ -34,9 +35,9 @@ Dernière version de travail&nbsp;:
 
 Responsables de la rédaction&nbsp;:
 : Charles LaPierre ([Benetech](https://benetech.org/))
-: Gregorio Pellegrino ([Fondazione LIA](https://www.fondazionelia.org/))
+: Gregorio Pellegrino ([Fondazione <abbr title="fondation italienne pour le livre accessible (Libri Italiani Accessibili)">LIA</abbr>](https://www.fondazionelia.org/))
 : Gautier Chomel ([EDRLab](https://www.edrlab.org/))
-: George Kerscher ([DAISY Consortium](https://daisy.org/))
+: George Kerscher ([<abbr title="système d'information numérique accessible (Digital Accessible Information System)">DAISY</abbr> Consortium](https://daisy.org/))
 
 Retours&nbsp;:
 : [GitHub w3c/publ-a11y](https://github.com/w3c-cg/publ-a11y/) ([demandes d'intégration](https://github.com/w3c-cg/publ-a11y/pulls), [nouveau ticket](https://github.com/w3c-cg/publ-a11y/issues/new/choose), [tickets ouverts](https://github.com/w3c-cg/publ-a11y/issues))
@@ -69,7 +70,7 @@ Imaginons maintenant que la personne est aveugle et qu'elle dépend d'une techno
 
 La bonne nouvelle est que de plus en plus de maisons d'édition créent des publications numériques nativement accessibles (c'est-à-dire accessibles dès la conception, et non corrigées après coup) et font valider ou auditer leur accessibilité par des organisations indépendantes.
 
-Ces lignes directrices aident celles et ceux qui souhaitent présenter directement les métadonnées d'accessibilité au public à comprendre comment restituer, dans une interface et une expérience utilisateur (UI/UX) conviviales, les déclarations d'accessibilité contenues dans des métadonnées lisibles par machine. Ce document s'adresse aux responsables de la mise en œuvre&nbsp;: librairies, bibliothèques, détaillants, distributeurs, etc. Les créateurs et créatrices de contenus auront intérêt à lire ces lignes directrices et sont encouragés à suivre la [section sur les exigences de conformité et de découvrabilité d'EPUB Accessibility 1.1 et ses techniques](https://www.w3.org/TR/epub-a11y-11/).
+Ces lignes directrices aident celles et ceux qui souhaitent présenter directement les métadonnées d'accessibilité au public à comprendre comment restituer, dans une interface et une expérience utilisateur (UI/UX) conviviales, les déclarations d'accessibilité contenues dans des métadonnées lisibles par machine. Ce document s'adresse aux responsables de la mise en œuvre&nbsp;: librairies, bibliothèques, détaillants, distributeurs, etc. Les créateurs et créatrices de contenus auront intérêt à lire ces lignes directrices et sont encouragés à suivre la [section sur les exigences de conformité et de découvrabilité d'<abbr title="format de publication numérique (electronic publication)">EPUB</abbr> Accessibility 1.1 et ses techniques](https://www.w3.org/TR/epub-a11y-11/).
 
 <div class="note" role="note" markdown="1">
 **Note**
@@ -96,10 +97,10 @@ Le schéma suivant montre comment ces lignes directrices s'articulent avec les t
 <div class="note" role="note" markdown="1">
 **Note**
 
-L'intégration des formats PDF et MARC est en cours. Le schéma et le texte de cette section seront mis à jour dans de prochaines versions, au fur et à mesure que les documents correspondants seront finalisés.
+L'intégration des formats <abbr title="format de document portable (Portable Document Format)">PDF</abbr> et <abbr title="format de catalogage lisible en machine (Machine-Readable Cataloging)">MARC</abbr> est en cours. Le schéma et le texte de cette section seront mis à jour dans de prochaines versions, au fur et à mesure que les documents correspondants seront finalisés.
 </div>
 
-Le schéma distingue deux façons dont les métadonnées accompagnent une publication. La première concerne les formats de publication numérique qui intègrent directement des métadonnées d'accessibilité (EPUB et PDF). La seconde concerne les formats de notices externes (ONIX et MARC), qui accompagnent la publication numérique tout au long de la chaîne d'approvisionnement.
+Le schéma distingue deux façons dont les métadonnées accompagnent une publication. La première concerne les formats de publication numérique qui intègrent directement des métadonnées d'accessibilité (EPUB et PDF). La seconde concerne les formats de notices externes (<abbr title="norme d'échange d'informations sur les livres (Online Information Exchange)">ONIX</abbr> et MARC), qui accompagnent la publication numérique tout au long de la chaîne d'approvisionnement.
 
 Dans certains cas, une publication numérique peut comporter à la fois des métadonnées internes et externes (par exemple, un EPUB peut contenir des métadonnées d'accessibilité dans son document de paquetage et être fourni à un revendeur avec une notice ONIX). Les revendeurs et les équipes qui développent les systèmes de lecture déterminent alors eux-mêmes quel jeu de métadonnées ils afficheront.
 
@@ -218,7 +219,7 @@ Les métadonnées qui servent à déterminer l'accessibilité d'une publication 
 
 En particulier, les informations suivantes devraient toujours être affichées&nbsp;:
 
-- Format de fichier (EPUB 2 ou 3, PDF, MP3, Audiobook, etc.)&nbsp;: le format de fichier donne une forte indication de l'accessibilité. Un PDF ne permet pas de modifier la typographie, l'EPUB 2 est déprécié, un EPUB 3 prend en charge la navigation par page et une meilleure sémantique structurelle, un livre audio au format MP3 sera moins structuré qu'un Audiobook, etc.
+- Format de fichier (EPUB 2 ou 3, PDF, <abbr title="format audio compressé (MPEG-1/2 Audio Layer III)">MP3</abbr>, Audiobook, etc.)&nbsp;: le format de fichier donne une forte indication de l'accessibilité. Un PDF ne permet pas de modifier la typographie, l'EPUB 2 est déprécié, un EPUB 3 prend en charge la navigation par page et une meilleure sémantique structurelle, un livre audio au format MP3 sera moins structuré qu'un Audiobook, etc.
 - Mesure de protection, ou absence de mesure de protection&nbsp;: la mesure de protection peut bloquer les technologies d'assistance telles que les lecteurs d'écran. De plus, de nombreux appareils de lecture spécialisés, comme les lecteurs DAISY ou les blocs-notes braille, ne sont pas équipés pour lire des fichiers chiffrés.
 - Nom de la maison d'édition&nbsp;: il peut mettre en évidence les efforts qu'elle a faits en matière d'accessibilité.
 - Langue principale du contenu&nbsp;: elle permet d'avoir l'assurance de pouvoir lire avec une technologie d'assistance qui utilise une voix de synthèse ou une table de transcription braille correspondant à cette langue.
@@ -414,7 +415,7 @@ Ce champ doit être affiché même en l'absence de métadonnées.
 
 Indique si la publication numérique déclare respecter des normes de conformité en matière d'accessibilité reconnues internationalement.
 
-Les métadonnées de conformité emploient souvent une terminologie que la plupart des gens ne comprendront pas. Il convient donc de fournir des [énoncés simples](#conf-statements) lorsque les niveaux EPUB Accessibility et WCAG sont identifiés.
+Les métadonnées de conformité emploient souvent une terminologie que la plupart des gens ne comprendront pas. Il convient donc de fournir des [énoncés simples](#conf-statements) lorsque les niveaux EPUB Accessibility et <abbr title="règles pour l'accessibilité des contenus Web (Web Content Accessibility Guidelines)">WCAG</abbr> sont identifiés.
 
 Si la publication ne comporte pas de déclaration de conformité, l'énoncé doit indiquer qu'aucune information n'est disponible.
 
@@ -469,7 +470,7 @@ Si l'organisme certificateur a une accréditation&nbsp;:
 <div class="note" role="note" markdown="1">
 **Note**
 
-Si la valeur de la métadonnée est un badge textuel ou une accréditation, seul le texte est affiché. Si le badge ou l'accréditation est exprimé par une URL, celle-ci peut devenir un lien. L'affichage de logos ou de badges sous forme d'images fait généralement l'objet d'un accord entre l'organisme certificateur et le distributeur. Il revient au distributeur de reconnaître le texte de l'accréditation et de le remplacer par l'image.
+Si la valeur de la métadonnée est un badge textuel ou une accréditation, seul le texte est affiché. Si le badge ou l'accréditation est exprimé par une <abbr title="adresse Web (Uniform Resource Locator)">URL</abbr>, celle-ci peut devenir un lien. L'affichage de logos ou de badges sous forme d'images fait généralement l'objet d'un accord entre l'organisme certificateur et le distributeur. Il revient au distributeur de reconnaître le texte de l'accréditation et de le remplacer par l'image.
 </div>
 
 ##### 3.2.1.2 Conformité détaillée {#detailed-conformance-information}
@@ -645,7 +646,7 @@ Indique la présence de mathématiques, de formules chimiques et de descriptions
 
 Les énoncés compacts et descriptifs pour les contenus spécifiques sont les suivants.
 
-Si les mathématiques sont balisées en MathML&nbsp;:
+Si les mathématiques sont balisées en <abbr title="langage de balisage mathématique (Mathematical Markup Language)">MathML</abbr>&nbsp;:
 : *Compact*&nbsp;: Mathématiques en MathML
 : *Descriptif*&nbsp;: Formules mathématiques en format accessible (MathML)
 
@@ -869,7 +870,7 @@ Ce champ doit être masqué si les métadonnées sont absentes.
 Avertissement&nbsp;: rien dans ce document ne peut être interprété comme un avis juridique fourni par le W3C ou par les groupes ou les personnes qui y ont contribué. Demandez toujours l'avis de votre service juridique ou de votre conseil pour évaluer la conformité légale et les risques.
 </div>
 
-Dans certaines juridictions, les maisons d'édition peuvent se prévaloir d'une exemption à l'obligation de fournir des publications accessibles, y compris des métadonnées d'accessibilité. Ce point doit toujours être clarifié avec un conseil juridique pour chaque juridiction. Au moment de la rédaction, la directive européenne sur l'accessibilité (<span lang="en">European Accessibility Act</span>, EAA) en donne un exemple, lorsque la maison d'édition est une microentreprise (c'est-à-dire une entreprise qui emploie moins de 10 personnes et dont le chiffre d'affaires annuel ou le total du bilan n'excède pas 2 millions d'euros).
+Dans certaines juridictions, les maisons d'édition peuvent se prévaloir d'une exemption à l'obligation de fournir des publications accessibles, y compris des métadonnées d'accessibilité. Ce point doit toujours être clarifié avec un conseil juridique pour chaque juridiction. Au moment de la rédaction, la directive européenne sur l'accessibilité (<span lang="en">European Accessibility Act</span>, <abbr title="acte européen d'accessibilité (European Accessibility Act)">EAA</abbr>) en donne un exemple, lorsque la maison d'édition est une microentreprise (c'est-à-dire une entreprise qui emploie moins de 10 personnes et dont le chiffre d'affaires annuel ou le total du bilan n'excède pas 2 millions d'euros).
 
 D'autres considérations juridiques actuellement prévues par l'EAA peuvent concerner des exceptions pour certaines versions d'un titre&nbsp;: la juridiction n'exige pas que le titre soit accessible si cela suppose une modification fondamentale du contenu ou si cela impose une charge disproportionnée à la maison d'édition. (Cela peut varier dans d'autres juridictions.)
 
@@ -942,7 +943,7 @@ Les énoncés compacts et descriptifs pour les informations complémentaires son
 De nombreuses caractéristiques peuvent être présentes. Seules certaines d'entre elles sont indiquées ici. Les techniques en donnent la liste complète.
 </div>
 
-S'il y a des rôles ARIA&nbsp;:
+S'il y a des rôles <abbr title="applications Web riches accessibles (Accessible Rich Internet Applications)">ARIA</abbr>&nbsp;:
 : *Compact*&nbsp;: Information enrichie pour les technologies d'assistances
 : *Descriptif*&nbsp;: La structure est enrichi de rôles ARIA afin d'optimiser l'organisation et de faciliter la navigation via les technologies d'assistances
 
@@ -1107,7 +1108,7 @@ Les membres suivants du Publishing Community Group ont contribué à l'élaborat
 <dt id="bib-epub-a11y-tech-11">[epub-a11y-tech-11]</dt>
 <dd><a href="https://www.w3.org/TR/epub-a11y-tech-11/" lang="en">EPUB Accessibility Techniques 1.1</a>. Matt Garrish&nbsp;; George Kerscher&nbsp;; Charles LaPierre&nbsp;; Gregorio Pellegrino&nbsp;; Avneesh Singh. W3C. 13 mars 2025. Note de groupe de travail du W3C.</dd>
 <dt id="bib-iso14289-1">[iso14289-1]</dt>
-<dd><a href="https://www.iso.org/standard/82278.html" lang="en">ISO 14289-1:2024: Document management applications — Electronic document file format enhancement for accessibility — Part 1: Use of ISO 32000-1 (PDF/UA-1)</a>. ISO.</dd>
+<dd><a href="https://www.iso.org/standard/82278.html" lang="en"><abbr title="Organisation internationale de normalisation" lang="fr">ISO</abbr> 14289-1:2024: Document management applications — Electronic document file format enhancement for accessibility — Part 1: Use of ISO 32000-1 (PDF/UA-1)</a>. ISO.</dd>
 <dt id="bib-iso14289-2">[iso14289-2]</dt>
 <dd><a href="https://www.iso.org/standard/64599.html" lang="en">ISO 14289-2:2024: Document management applications — Electronic document file format enhancement for accessibility — Part 2: Use of ISO 32000-2 (PDF/UA-2)</a>. ISO.</dd>
 <dt id="bib-onix">[onix]</dt>
